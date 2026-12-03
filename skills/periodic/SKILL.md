@@ -76,7 +76,7 @@ The full reference is in [references/syntax.md](references/syntax.md); recipes f
 
 ## How the shape works
 
-- The renderer picks the periodic silhouette that fits your element count: two tall columns on the left, a lower middle block with the famous gap above it, a block of right-hand columns and a full last column.
+- The renderer picks the periodic silhouette that fits your element count: two tall columns on the left, a lower middle block with the famous gap above it, a block of right-hand columns and a full last column. Under about 19 elements there is no middle block, so the table looks like the first three rows of the real one; under 8 it becomes a plain grid.
 - Elements fill it column by column in your order, so each group becomes a coloured band of whole columns. That is why the group order matters more than anything else: neighbouring groups end up next to each other.
 - The legend and a key tile (the first element again, with each field labelled) go in the gap when they fit, otherwise below the table.
 - Group sizes shape the picture. A group of 2 next to a group of 14 reads as a stray colour; merge tiny groups or give them more elements (`check` notes `balance`).
