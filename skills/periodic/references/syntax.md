@@ -59,6 +59,7 @@ Lines starting with `//` are ignored, as are `<!-- … -->` blocks and code fenc
 | `symbol` | warn / note | Two elements share a symbol (warn; the message suggests free ones), or a symbol-like first word such as `Au Gold` was read as part of the name (note). |
 | `name` | warn | A name is cut off at the tile edge. |
 | `note` | warn | A note is cut off at the tile edge. |
+| `value` | warn | A value is cut off in the top-right corner. |
 | `empty-group` | warn | A group has no elements. |
 | `groups` | warn / note | More than 12 groups, or only one. |
 | `size` | warn / note | More than 118 (note) or 150 (warn) elements. |

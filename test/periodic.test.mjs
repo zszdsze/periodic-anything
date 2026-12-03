@@ -89,6 +89,10 @@ test('long notes and names are reported, short ones are not', () => {
   const bad = compile('## G\n- Ab Alpha | this note is far too long for a tile\n- Supercalifragilisticexpialidocious\n');
   assert.ok(bad.diagnostics.some((d) => d.code === 'note' && d.level === 'warn'));
   assert.ok(bad.diagnostics.some((d) => d.code === 'name' && d.level === 'warn'));
+  const val = compile('## G\n- Ab Abc | note | 12,345 GitHub stars\n- Bc Bcd | note | 2024\n');
+  assert.deepEqual(val.diagnostics.filter((d) => d.code === 'value').map((d) => d.line), [2]);
+  const zh = compile('## 组\n- 量 量子 | 很长的中文注释会被截断吗\n');
+  assert.ok(zh.diagnostics.some((d) => d.code === 'note' && /Chinese characters/.test(d.message)));
 });
 
 test('language follows the words and drives the credit and page', () => {

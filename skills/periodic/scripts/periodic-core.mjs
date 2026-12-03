@@ -379,9 +379,15 @@ export function layout(doc, opts = {}) {
       let text = el.note;
       if (textWidth(text, nf) > inner) {
         text = ellipsize(text, nf, inner);
-        warn('note', `The note of "${el.name.replace(/\n/g, ' ')}" is cut off at the tile edge ("${text}"). Keep notes under about ${Math.floor(inner / (nf * 0.55))} characters.`, el.ln);
+        const cjk = /[\u3400-\u9fff]/u.test(el.note);
+        const limit = cjk ? `${Math.floor(inner / nf)} Chinese characters` : `${Math.floor(inner / (nf * 0.55))} characters`;
+        warn('note', `The note of "${el.name.replace(/\n/g, ' ')}" is cut off at the tile edge ("${text}"). Keep notes under about ${limit}.`, el.ln);
       }
       if (room) t.note = { text, fs: nf };
+    }
+    // value: the top-right corner holds about 62% of the tile width (see drawTile)
+    if (el.value && textWidth(el.value, T * 0.095) > T * 0.62) {
+      warn('value', `The value of "${el.name.replace(/\n/g, ' ')}" ("${el.value}") is cut off in the corner. Keep values short (12k rather than 12,345 stars) and put the unit in "key:".`, el.ln);
     }
     // symbol: shrink long symbols
     let sfs = SYM_FS;
