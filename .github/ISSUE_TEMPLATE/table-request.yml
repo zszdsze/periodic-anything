@@ -1,0 +1,23 @@
+name: Request a table
+description: Suggest a topic for the gallery. Good ones get made and added to the examples.
+title: "[Table] "
+labels: ["table request"]
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: Topic
+      description: What should become a periodic table?
+      placeholder: The building blocks of Kubernetes / every Claude Code feature / Pokémon types
+    validations:
+      required: true
+  - type: textarea
+    id: groups
+    attributes:
+      label: Groups and elements (optional)
+      description: Which families should the elements fall into?
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language of the labels
+      options: [English, 中文, Other]

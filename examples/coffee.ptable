@@ -1,0 +1,67 @@
+# The Periodic Table of Coffee
+> From the bean to the cup
+
+theme: paper
+key: none
+footnote: Drinks and methods as most cafés and roasters use the words. Recipes vary.
+
+## Beans [brown] | The plant
+- Ar Arabica | sweet, complex
+- Ro Robusta | bold, bitter
+- Lb Liberica | rare, smoky
+- Gc Green coffee | before roasting
+- Ch Cherry | the fruit
+- Sg Single origin | one farm or region
+
+## Processing [orange] | From fruit to bean
+- Wa Washed | clean and bright
+- Na Natural | dried in the fruit
+- Ho Honey | some fruit left on
+- An Anaerobic | sealed fermentation
+- Dc Decaf | caffeine removed
+
+## Roast [red] | Heat and time
+- Lr Light roast | fruity, acidic
+- Mr Medium roast | balanced
+- Dr Dark roast | smoky, bitter
+- Fc First crack | the beans pop
+- Rd Roast date | brew within weeks
+
+## Brewing [green] | Water meets coffee
+- Po Pour-over | slow and clear
+- Fp French press | full-bodied
+- Ae AeroPress | quick, forgiving
+- Mk Moka pot | stovetop strength
+- Cb Cold brew | steeped for hours
+- Sp Siphon | vacuum theatre
+- Tu Turkish coffee | unfiltered, fine
+- Dp Drip machine | the office classic
+
+## Espresso drinks [purple] | Built on a shot
+- Es Espresso | the base shot
+- Ri Ristretto | shorter, sweeter
+- Lu Lungo | longer pull
+- Am Americano | espresso and water
+- Mc Macchiato | marked with foam
+- Co Cortado | equal milk
+- Fw Flat white | thin microfoam
+- Cp Cappuccino | foam on top
+- La Latte | mostly milk
+- Mo Mocha | with chocolate
+- Af Affogato | over ice cream
+
+## Gear [blue] | Tools of the trade
+- Gr Grinder | burrs, not blades
+- Sc Scale | weigh everything
+- Kt Gooseneck kettle | steady pour
+- Ta Tamper | press the puck
+- Pf Portafilter | holds the coffee
+- Fi Filter paper | catches the oils
+
+## Craft [teal] | Getting it right
+- Rt Ratio | coffee to water
+- Gs Grind size | fine to coarse
+- Bt Brew time | when to stop
+- Wt Water temperature | just off the boil
+- Bl Bloom | let the gas out
+- Ex Extraction | sour to bitter

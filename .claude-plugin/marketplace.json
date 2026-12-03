@@ -1,0 +1,14 @@
+{
+  "name": "periodic-anything",
+  "description": "Turn anything into a periodic table: the building blocks of any topic as a classic periodic-table poster.",
+  "owner": { "name": "zszdsze", "url": "https://github.com/zszdsze" },
+  "plugins": [
+    {
+      "name": "periodic",
+      "source": "./",
+      "description": "Turn anything into a periodic table. The agent writes a short .ptable file; a bundled zero-dependency renderer draws SVG, interactive HTML and PNG.",
+      "version": "0.1.0",
+      "category": "visualization"
+    }
+  ]
+}

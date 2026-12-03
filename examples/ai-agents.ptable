@@ -1,0 +1,81 @@
+# The Periodic Table of AI Agents
+> Every building block of an agent, grouped by what it does
+
+footnote: Years are when the idea was published or launched. Concepts, not products.
+
+## Models [blue] | The reasoning engine
+- Tf Transformer | attention is all | 2017
+- Ll LLM | large language model
+- Sl SLM | small, fast, cheap
+- Vl VLM | sees images too
+- Rm Reasoning model | thinks first
+- Mo Mixture of Experts | sparse experts
+- Em Embeddings | text as vectors
+- Ft Fine-tuning | adapt the weights
+- Lo LoRA | low-rank adapters | 2021
+
+## Prompting [orange] | Telling it what to do
+- Sp System prompt | sets the role
+- Fs Few-shot | learn from examples | 2020
+- Ct Chain of thought | step by step | 2022
+- Sc Self-consistency | vote over samples | 2022
+- So Structured output | answers as JSON
+- Pc Prompt caching | reuse the prefix
+- Cx Context engineering | curate the window
+
+## Memory [green] | What it knows
+- Cw Context window | working memory
+- Rg RAG | retrieve, then write | 2020
+- Vd Vector database | nearest neighbours
+- Ch Chunking | split the documents
+- Rr Reranking | best results first
+- Kg Knowledge graph | entities and links
+- Lm Long-term memory | across sessions
+- Cm Compaction | summarise old turns
+- Ag AGENTS.md | rules for the repo | 2025
+
+## Tools [red] | How it acts
+- Fc Function calling | typed tool use | 2023
+- Mc MCP | plug in any tool | 2024
+- Cu Computer use | sees and clicks | 2024
+- Ce Code execution | runs code safely
+- Ws Web search | fresh facts
+- Br Browser | reads the web
+- Fi File system | reads and edits files
+- Sh Shell | runs commands
+- Sk Agent Skills | folders of know-how | 2025
+
+## Planning [purple] | How it thinks ahead
+- Re ReAct | reason, act, observe | 2022
+- Pe Plan-and-execute | plan first
+- Rf Reflection | critique, then retry
+- Tt Tree of Thoughts | search over ideas | 2023
+- Td Task decomposition | break it down
+- Lp Agent loop | until the goal is met
+
+## Multi-agent [teal] | Working together
+- Or Orchestrator | hands out the work
+- Sa Subagent | a focused helper
+- Ho Handoff | passes the baton
+- Cr Critic | reviews the work
+- Db Debate | agents argue it out
+- Sw Swarm | many small agents
+- Aa A2A | agents talk to agents | 2025
+
+## Safety [pink] | Keeping it in bounds
+- Gr Guardrails | filter in and out
+- Sb Sandbox | contains the blast
+- Hl Human in the loop | approves risky steps
+- Pm Permissions | what it may touch
+- Pi Prompt injection | the top threat
+- Ca Constitutional AI | principles as feedback | 2022
+- Rt Red teaming | attack it first
+
+## Ops [yellow] | Running it for real
+- Ev Evals | test the behaviour
+- Tr Tracing | see every step
+- Lj LLM-as-judge | models grade models | 2023
+- Bu Token budget | cost per task
+- La Latency | time to first token
+- Fb Fallbacks | plan B model
+key: Year

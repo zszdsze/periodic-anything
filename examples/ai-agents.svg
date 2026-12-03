@@ -1,0 +1,614 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="ptable" viewBox="0 0 1816 958" width="1816" height="958" font-family='"Helvetica Neue", Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif'>
+<metadata id="periodic-source" data-generator="periodic-anything 0.1.0"><![CDATA[# The Periodic Table of AI Agents
+> Every building block of an agent, grouped by what it does
+
+footnote: Years are when the idea was published or launched. Concepts, not products.
+
+## Models [blue] | The reasoning engine
+- Tf Transformer | attention is all | 2017
+- Ll LLM | large language model
+- Sl SLM | small, fast, cheap
+- Vl VLM | sees images too
+- Rm Reasoning model | thinks first
+- Mo Mixture of Experts | sparse experts
+- Em Embeddings | text as vectors
+- Ft Fine-tuning | adapt the weights
+- Lo LoRA | low-rank adapters | 2021
+
+## Prompting [orange] | Telling it what to do
+- Sp System prompt | sets the role
+- Fs Few-shot | learn from examples | 2020
+- Ct Chain of thought | step by step | 2022
+- Sc Self-consistency | vote over samples | 2022
+- So Structured output | answers as JSON
+- Pc Prompt caching | reuse the prefix
+- Cx Context engineering | curate the window
+
+## Memory [green] | What it knows
+- Cw Context window | working memory
+- Rg RAG | retrieve, then write | 2020
+- Vd Vector database | nearest neighbours
+- Ch Chunking | split the documents
+- Rr Reranking | best results first
+- Kg Knowledge graph | entities and links
+- Lm Long-term memory | across sessions
+- Cm Compaction | summarise old turns
+- Ag AGENTS.md | rules for the repo | 2025
+
+## Tools [red] | How it acts
+- Fc Function calling | typed tool use | 2023
+- Mc MCP | plug in any tool | 2024
+- Cu Computer use | sees and clicks | 2024
+- Ce Code execution | runs code safely
+- Ws Web search | fresh facts
+- Br Browser | reads the web
+- Fi File system | reads and edits files
+- Sh Shell | runs commands
+- Sk Agent Skills | folders of know-how | 2025
+
+## Planning [purple] | How it thinks ahead
+- Re ReAct | reason, act, observe | 2022
+- Pe Plan-and-execute | plan first
+- Rf Reflection | critique, then retry
+- Tt Tree of Thoughts | search over ideas | 2023
+- Td Task decomposition | break it down
+- Lp Agent loop | until the goal is met
+
+## Multi-agent [teal] | Working together
+- Or Orchestrator | hands out the work
+- Sa Subagent | a focused helper
+- Ho Handoff | passes the baton
+- Cr Critic | reviews the work
+- Db Debate | agents argue it out
+- Sw Swarm | many small agents
+- Aa A2A | agents talk to agents | 2025
+
+## Safety [pink] | Keeping it in bounds
+- Gr Guardrails | filter in and out
+- Sb Sandbox | contains the blast
+- Hl Human in the loop | approves risky steps
+- Pm Permissions | what it may touch
+- Pi Prompt injection | the top threat
+- Ca Constitutional AI | principles as feedback | 2022
+- Rt Red teaming | attack it first
+
+## Ops [yellow] | Running it for real
+- Ev Evals | test the behaviour
+- Tr Tracing | see every step
+- Lj LLM-as-judge | models grade models | 2023
+- Bu Token budget | cost per task
+- La Latency | time to first token
+- Fb Fallbacks | plan B model
+key: Year
+]]></metadata>
+<style>
+.ptable .tile rect{stroke-width:1.5}
+.ptable .num{font-size:11.9px;fill:#1B1B1F;opacity:.72}
+.ptable .val{font-size:10.3px;fill:#6F7079}
+.ptable .sym{font-weight:700;letter-spacing:-.01em}
+.ptable .nm{font-weight:600;fill:#1B1B1F}
+.ptable .nt{fill:#6F7079}
+.ptable .ttl{font-family:"Helvetica Neue", Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif;font-weight:700;fill:#1B1B1F}
+.ptable .sub{fill:#6F7079}
+.ptable .lgn{font-weight:700;fill:#1B1B1F}
+.ptable .lgd{fill:#6F7079}
+.ptable .ft{fill:#6F7079}
+.ptable .tile,.ptable .lgi{transition:opacity .18s ease}
+.ptable.focus .tile:not(.on),.ptable.focus .lgi:not(.on){opacity:.16}
+</style>
+<rect width="1816" height="958" fill="#FFFFFF"/>
+<text class="ttl" x="56" y="99" font-size="43">The Periodic Table of AI Agents</text>
+<text class="sub" x="56" y="135.5" font-size="18">Every building block of an agent, grouped by what it does</text>
+<g class="tiles">
+<g class="tile" data-group="0"><title>1 Tf · Transformer · attention is all · 2017 · Models</title>
+<rect x="56" y="176.8" width="108" height="108" rx="7.6" fill="#DEE8F9" stroke="#97B7ED"/>
+<text class="num" x="64.1" y="193">1</text>
+<text class="val" x="155.9" y="193" text-anchor="end">2017</text>
+<text class="sym" x="110" y="229.1" text-anchor="middle" font-size="35.6" fill="#22509E">Tf</text>
+<text class="nm" x="110" y="251.8" text-anchor="middle" font-size="12.1">Transformer</text>
+<text class="nt" x="110" y="273.4" text-anchor="middle" font-size="9.5">attention is all</text>
+</g>
+<g class="tile" data-group="0"><title>2 Ll · LLM · large language model · Models</title>
+<rect x="56" y="290.8" width="108" height="108" rx="7.6" fill="#DEE8F9" stroke="#97B7ED"/>
+<text class="num" x="64.1" y="307">2</text>
+<text class="sym" x="110" y="343.1" text-anchor="middle" font-size="35.6" fill="#22509E">Ll</text>
+<text class="nm" x="110" y="365.8" text-anchor="middle" font-size="12.1">LLM</text>
+<text class="nt" x="110" y="387.4" text-anchor="middle" font-size="9.5">large language model</text>
+</g>
+<g class="tile" data-group="0"><title>3 Sl · SLM · small, fast, cheap · Models</title>
+<rect x="56" y="404.8" width="108" height="108" rx="7.6" fill="#DEE8F9" stroke="#97B7ED"/>
+<text class="num" x="64.1" y="421">3</text>
+<text class="sym" x="110" y="457.1" text-anchor="middle" font-size="35.6" fill="#22509E">Sl</text>
+<text class="nm" x="110" y="479.8" text-anchor="middle" font-size="12.1">SLM</text>
+<text class="nt" x="110" y="501.4" text-anchor="middle" font-size="9.5">small, fast, cheap</text>
+</g>
+<g class="tile" data-group="0"><title>4 Vl · VLM · sees images too · Models</title>
+<rect x="56" y="518.8" width="108" height="108" rx="7.6" fill="#DEE8F9" stroke="#97B7ED"/>
+<text class="num" x="64.1" y="535">4</text>
+<text class="sym" x="110" y="571.1" text-anchor="middle" font-size="35.6" fill="#22509E">Vl</text>
+<text class="nm" x="110" y="593.8" text-anchor="middle" font-size="12.1">VLM</text>
+<text class="nt" x="110" y="615.4" text-anchor="middle" font-size="9.5">sees images too</text>
+</g>
+<g class="tile" data-group="0"><title>5 Rm · Reasoning model · thinks first · Models</title>
+<rect x="56" y="632.8" width="108" height="108" rx="7.6" fill="#DEE8F9" stroke="#97B7ED"/>
+<text class="num" x="64.1" y="649">5</text>
+<text class="sym" x="110" y="685.1" text-anchor="middle" font-size="35.6" fill="#22509E">Rm</text>
+<text class="nm" x="110" y="703.5" text-anchor="middle" font-size="12.1">Reasoning</text>
+<text class="nm" x="110" y="717" text-anchor="middle" font-size="12.1">model</text>
+<text class="nt" x="110" y="729.4" text-anchor="middle" font-size="9.5">thinks first</text>
+</g>
+<g class="tile" data-group="0"><title>6 Mo · Mixture of Experts · sparse experts · Models</title>
+<rect x="56" y="746.8" width="108" height="108" rx="7.6" fill="#DEE8F9" stroke="#97B7ED"/>
+<text class="num" x="64.1" y="763">6</text>
+<text class="sym" x="110" y="799.1" text-anchor="middle" font-size="35.6" fill="#22509E">Mo</text>
+<text class="nm" x="110" y="817.5" text-anchor="middle" font-size="12.1">Mixture of</text>
+<text class="nm" x="110" y="831" text-anchor="middle" font-size="12.1">Experts</text>
+<text class="nt" x="110" y="843.4" text-anchor="middle" font-size="9.5">sparse experts</text>
+</g>
+<g class="tile" data-group="0"><title>7 Em · Embeddings · text as vectors · Models</title>
+<rect x="170" y="290.8" width="108" height="108" rx="7.6" fill="#DEE8F9" stroke="#97B7ED"/>
+<text class="num" x="178.1" y="307">7</text>
+<text class="sym" x="224" y="343.1" text-anchor="middle" font-size="35.6" fill="#22509E">Em</text>
+<text class="nm" x="224" y="365.8" text-anchor="middle" font-size="12.1">Embeddings</text>
+<text class="nt" x="224" y="387.4" text-anchor="middle" font-size="9.5">text as vectors</text>
+</g>
+<g class="tile" data-group="0"><title>8 Ft · Fine-tuning · adapt the weights · Models</title>
+<rect x="170" y="404.8" width="108" height="108" rx="7.6" fill="#DEE8F9" stroke="#97B7ED"/>
+<text class="num" x="178.1" y="421">8</text>
+<text class="sym" x="224" y="457.1" text-anchor="middle" font-size="35.6" fill="#22509E">Ft</text>
+<text class="nm" x="224" y="479.8" text-anchor="middle" font-size="12.1">Fine-tuning</text>
+<text class="nt" x="224" y="501.4" text-anchor="middle" font-size="9.5">adapt the weights</text>
+</g>
+<g class="tile" data-group="0"><title>9 Lo · LoRA · low-rank adapters · 2021 · Models</title>
+<rect x="170" y="518.8" width="108" height="108" rx="7.6" fill="#DEE8F9" stroke="#97B7ED"/>
+<text class="num" x="178.1" y="535">9</text>
+<text class="val" x="269.9" y="535" text-anchor="end">2021</text>
+<text class="sym" x="224" y="571.1" text-anchor="middle" font-size="35.6" fill="#22509E">Lo</text>
+<text class="nm" x="224" y="593.8" text-anchor="middle" font-size="12.1">LoRA</text>
+<text class="nt" x="224" y="615.4" text-anchor="middle" font-size="9.5">low-rank adapters</text>
+</g>
+<g class="tile" data-group="1"><title>10 Sp · System prompt · sets the role · Prompting</title>
+<rect x="170" y="632.8" width="108" height="108" rx="7.6" fill="#FDECD6" stroke="#F8C580"/>
+<text class="num" x="178.1" y="649">10</text>
+<text class="sym" x="224" y="685.1" text-anchor="middle" font-size="35.6" fill="#AD6300">Sp</text>
+<text class="nm" x="224" y="707.8" text-anchor="middle" font-size="12.1">System prompt</text>
+<text class="nt" x="224" y="729.4" text-anchor="middle" font-size="9.5">sets the role</text>
+</g>
+<g class="tile" data-group="1"><title>11 Fs · Few-shot · learn from examples · 2020 · Prompting</title>
+<rect x="170" y="746.8" width="108" height="108" rx="7.6" fill="#FDECD6" stroke="#F8C580"/>
+<text class="num" x="178.1" y="763">11</text>
+<text class="val" x="269.9" y="763" text-anchor="end">2020</text>
+<text class="sym" x="224" y="799.1" text-anchor="middle" font-size="35.6" fill="#AD6300">Fs</text>
+<text class="nm" x="224" y="821.8" text-anchor="middle" font-size="12.1">Few-shot</text>
+<text class="nt" x="224" y="843.4" text-anchor="middle" font-size="9.5">learn from examples</text>
+</g>
+<g class="tile" data-group="1"><title>12 Ct · Chain of thought · step by step · 2022 · Prompting</title>
+<rect x="284" y="518.8" width="108" height="108" rx="7.6" fill="#FDECD6" stroke="#F8C580"/>
+<text class="num" x="292.1" y="535">12</text>
+<text class="val" x="383.9" y="535" text-anchor="end">2022</text>
+<text class="sym" x="338" y="571.1" text-anchor="middle" font-size="35.6" fill="#AD6300">Ct</text>
+<text class="nm" x="338" y="593.8" text-anchor="middle" font-size="12.1">Chain of thought</text>
+<text class="nt" x="338" y="615.4" text-anchor="middle" font-size="9.5">step by step</text>
+</g>
+<g class="tile" data-group="1"><title>13 Sc · Self-consistency · vote over samples · 2022 · Prompting</title>
+<rect x="284" y="632.8" width="108" height="108" rx="7.6" fill="#FDECD6" stroke="#F8C580"/>
+<text class="num" x="292.1" y="649">13</text>
+<text class="val" x="383.9" y="649" text-anchor="end">2022</text>
+<text class="sym" x="338" y="685.1" text-anchor="middle" font-size="35.6" fill="#AD6300">Sc</text>
+<text class="nm" x="338" y="707.8" text-anchor="middle" font-size="11.6">Self-consistency</text>
+<text class="nt" x="338" y="729.4" text-anchor="middle" font-size="9.5">vote over samples</text>
+</g>
+<g class="tile" data-group="1"><title>14 So · Structured output · answers as JSON · Prompting</title>
+<rect x="284" y="746.8" width="108" height="108" rx="7.6" fill="#FDECD6" stroke="#F8C580"/>
+<text class="num" x="292.1" y="763">14</text>
+<text class="sym" x="338" y="799.1" text-anchor="middle" font-size="35.6" fill="#AD6300">So</text>
+<text class="nm" x="338" y="817.5" text-anchor="middle" font-size="12.1">Structured</text>
+<text class="nm" x="338" y="831" text-anchor="middle" font-size="12.1">output</text>
+<text class="nt" x="338" y="843.4" text-anchor="middle" font-size="9.5">answers as JSON</text>
+</g>
+<g class="tile" data-group="1"><title>15 Pc · Prompt caching · reuse the prefix · Prompting</title>
+<rect x="398" y="518.8" width="108" height="108" rx="7.6" fill="#FDECD6" stroke="#F8C580"/>
+<text class="num" x="406.1" y="535">15</text>
+<text class="sym" x="452" y="571.1" text-anchor="middle" font-size="35.6" fill="#AD6300">Pc</text>
+<text class="nm" x="452" y="593.8" text-anchor="middle" font-size="12.1">Prompt caching</text>
+<text class="nt" x="452" y="615.4" text-anchor="middle" font-size="9.5">reuse the prefix</text>
+</g>
+<g class="tile" data-group="1"><title>16 Cx · Context engineering · curate the window · Prompting</title>
+<rect x="398" y="632.8" width="108" height="108" rx="7.6" fill="#FDECD6" stroke="#F8C580"/>
+<text class="num" x="406.1" y="649">16</text>
+<text class="sym" x="452" y="685.1" text-anchor="middle" font-size="35.6" fill="#AD6300">Cx</text>
+<text class="nm" x="452" y="703.5" text-anchor="middle" font-size="12.1">Context</text>
+<text class="nm" x="452" y="717" text-anchor="middle" font-size="12.1">engineering</text>
+<text class="nt" x="452" y="729.4" text-anchor="middle" font-size="9.5">curate the window</text>
+</g>
+<g class="tile" data-group="2"><title>17 Cw · Context window · working memory · Memory</title>
+<rect x="398" y="746.8" width="108" height="108" rx="7.6" fill="#D9F0E5" stroke="#8AD0AD"/>
+<text class="num" x="406.1" y="763">17</text>
+<text class="sym" x="452" y="799.1" text-anchor="middle" font-size="35.6" fill="#0E7341">Cw</text>
+<text class="nm" x="452" y="821.8" text-anchor="middle" font-size="12.1">Context window</text>
+<text class="nt" x="452" y="843.4" text-anchor="middle" font-size="9.5">working memory</text>
+</g>
+<g class="tile" data-group="2"><title>18 Rg · RAG · retrieve, then write · 2020 · Memory</title>
+<rect x="512" y="518.8" width="108" height="108" rx="7.6" fill="#D9F0E5" stroke="#8AD0AD"/>
+<text class="num" x="520.1" y="535">18</text>
+<text class="val" x="611.9" y="535" text-anchor="end">2020</text>
+<text class="sym" x="566" y="571.1" text-anchor="middle" font-size="35.6" fill="#0E7341">Rg</text>
+<text class="nm" x="566" y="593.8" text-anchor="middle" font-size="12.1">RAG</text>
+<text class="nt" x="566" y="615.4" text-anchor="middle" font-size="9.5">retrieve, then write</text>
+</g>
+<g class="tile" data-group="2"><title>19 Vd · Vector database · nearest neighbours · Memory</title>
+<rect x="512" y="632.8" width="108" height="108" rx="7.6" fill="#D9F0E5" stroke="#8AD0AD"/>
+<text class="num" x="520.1" y="649">19</text>
+<text class="sym" x="566" y="685.1" text-anchor="middle" font-size="35.6" fill="#0E7341">Vd</text>
+<text class="nm" x="566" y="707.8" text-anchor="middle" font-size="12.1">Vector database</text>
+<text class="nt" x="566" y="729.4" text-anchor="middle" font-size="9.5">nearest neighbours</text>
+</g>
+<g class="tile" data-group="2"><title>20 Ch · Chunking · split the documents · Memory</title>
+<rect x="512" y="746.8" width="108" height="108" rx="7.6" fill="#D9F0E5" stroke="#8AD0AD"/>
+<text class="num" x="520.1" y="763">20</text>
+<text class="sym" x="566" y="799.1" text-anchor="middle" font-size="35.6" fill="#0E7341">Ch</text>
+<text class="nm" x="566" y="821.8" text-anchor="middle" font-size="12.1">Chunking</text>
+<text class="nt" x="566" y="843.4" text-anchor="middle" font-size="9.5">split the documents</text>
+</g>
+<g class="tile" data-group="2"><title>21 Rr · Reranking · best results first · Memory</title>
+<rect x="626" y="518.8" width="108" height="108" rx="7.6" fill="#D9F0E5" stroke="#8AD0AD"/>
+<text class="num" x="634.1" y="535">21</text>
+<text class="sym" x="680" y="571.1" text-anchor="middle" font-size="35.6" fill="#0E7341">Rr</text>
+<text class="nm" x="680" y="593.8" text-anchor="middle" font-size="12.1">Reranking</text>
+<text class="nt" x="680" y="615.4" text-anchor="middle" font-size="9.5">best results first</text>
+</g>
+<g class="tile" data-group="2"><title>22 Kg · Knowledge graph · entities and links · Memory</title>
+<rect x="626" y="632.8" width="108" height="108" rx="7.6" fill="#D9F0E5" stroke="#8AD0AD"/>
+<text class="num" x="634.1" y="649">22</text>
+<text class="sym" x="680" y="685.1" text-anchor="middle" font-size="35.6" fill="#0E7341">Kg</text>
+<text class="nm" x="680" y="703.5" text-anchor="middle" font-size="12.1">Knowledge</text>
+<text class="nm" x="680" y="717" text-anchor="middle" font-size="12.1">graph</text>
+<text class="nt" x="680" y="729.4" text-anchor="middle" font-size="9.5">entities and links</text>
+</g>
+<g class="tile" data-group="2"><title>23 Lm · Long-term memory · across sessions · Memory</title>
+<rect x="626" y="746.8" width="108" height="108" rx="7.6" fill="#D9F0E5" stroke="#8AD0AD"/>
+<text class="num" x="634.1" y="763">23</text>
+<text class="sym" x="680" y="799.1" text-anchor="middle" font-size="35.6" fill="#0E7341">Lm</text>
+<text class="nm" x="680" y="817.5" text-anchor="middle" font-size="12.1">Long-term</text>
+<text class="nm" x="680" y="831" text-anchor="middle" font-size="12.1">memory</text>
+<text class="nt" x="680" y="843.4" text-anchor="middle" font-size="9.5">across sessions</text>
+</g>
+<g class="tile" data-group="2"><title>24 Cm · Compaction · summarise old turns · Memory</title>
+<rect x="740" y="518.8" width="108" height="108" rx="7.6" fill="#D9F0E5" stroke="#8AD0AD"/>
+<text class="num" x="748.1" y="535">24</text>
+<text class="sym" x="794" y="571.1" text-anchor="middle" font-size="35.6" fill="#0E7341">Cm</text>
+<text class="nm" x="794" y="593.8" text-anchor="middle" font-size="12.1">Compaction</text>
+<text class="nt" x="794" y="615.4" text-anchor="middle" font-size="9.5">summarise old turns</text>
+</g>
+<g class="tile" data-group="2"><title>25 Ag · AGENTS.md · rules for the repo · 2025 · Memory</title>
+<rect x="740" y="632.8" width="108" height="108" rx="7.6" fill="#D9F0E5" stroke="#8AD0AD"/>
+<text class="num" x="748.1" y="649">25</text>
+<text class="val" x="839.9" y="649" text-anchor="end">2025</text>
+<text class="sym" x="794" y="685.1" text-anchor="middle" font-size="35.6" fill="#0E7341">Ag</text>
+<text class="nm" x="794" y="707.8" text-anchor="middle" font-size="12.1">AGENTS.md</text>
+<text class="nt" x="794" y="729.4" text-anchor="middle" font-size="9.5">rules for the repo</text>
+</g>
+<g class="tile" data-group="3"><title>26 Fc · Function calling · typed tool use · 2023 · Tools</title>
+<rect x="740" y="746.8" width="108" height="108" rx="7.6" fill="#FAE1DE" stroke="#F1A097"/>
+<text class="num" x="748.1" y="763">26</text>
+<text class="val" x="839.9" y="763" text-anchor="end">2023</text>
+<text class="sym" x="794" y="799.1" text-anchor="middle" font-size="35.6" fill="#A32F21">Fc</text>
+<text class="nm" x="794" y="821.8" text-anchor="middle" font-size="12.1">Function calling</text>
+<text class="nt" x="794" y="843.4" text-anchor="middle" font-size="9.5">typed tool use</text>
+</g>
+<g class="tile" data-group="3"><title>27 Mc · MCP · plug in any tool · 2024 · Tools</title>
+<rect x="854" y="518.8" width="108" height="108" rx="7.6" fill="#FAE1DE" stroke="#F1A097"/>
+<text class="num" x="862.1" y="535">27</text>
+<text class="val" x="953.9" y="535" text-anchor="end">2024</text>
+<text class="sym" x="908" y="571.1" text-anchor="middle" font-size="35.6" fill="#A32F21">Mc</text>
+<text class="nm" x="908" y="593.8" text-anchor="middle" font-size="12.1">MCP</text>
+<text class="nt" x="908" y="615.4" text-anchor="middle" font-size="9.5">plug in any tool</text>
+</g>
+<g class="tile" data-group="3"><title>28 Cu · Computer use · sees and clicks · 2024 · Tools</title>
+<rect x="854" y="632.8" width="108" height="108" rx="7.6" fill="#FAE1DE" stroke="#F1A097"/>
+<text class="num" x="862.1" y="649">28</text>
+<text class="val" x="953.9" y="649" text-anchor="end">2024</text>
+<text class="sym" x="908" y="685.1" text-anchor="middle" font-size="35.6" fill="#A32F21">Cu</text>
+<text class="nm" x="908" y="707.8" text-anchor="middle" font-size="12.1">Computer use</text>
+<text class="nt" x="908" y="729.4" text-anchor="middle" font-size="9.5">sees and clicks</text>
+</g>
+<g class="tile" data-group="3"><title>29 Ce · Code execution · runs code safely · Tools</title>
+<rect x="854" y="746.8" width="108" height="108" rx="7.6" fill="#FAE1DE" stroke="#F1A097"/>
+<text class="num" x="862.1" y="763">29</text>
+<text class="sym" x="908" y="799.1" text-anchor="middle" font-size="35.6" fill="#A32F21">Ce</text>
+<text class="nm" x="908" y="821.8" text-anchor="middle" font-size="12.1">Code execution</text>
+<text class="nt" x="908" y="843.4" text-anchor="middle" font-size="9.5">runs code safely</text>
+</g>
+<g class="tile" data-group="3"><title>30 Ws · Web search · fresh facts · Tools</title>
+<rect x="968" y="518.8" width="108" height="108" rx="7.6" fill="#FAE1DE" stroke="#F1A097"/>
+<text class="num" x="976.1" y="535">30</text>
+<text class="sym" x="1022" y="571.1" text-anchor="middle" font-size="35.6" fill="#A32F21">Ws</text>
+<text class="nm" x="1022" y="593.8" text-anchor="middle" font-size="12.1">Web search</text>
+<text class="nt" x="1022" y="615.4" text-anchor="middle" font-size="9.5">fresh facts</text>
+</g>
+<g class="tile" data-group="3"><title>31 Br · Browser · reads the web · Tools</title>
+<rect x="968" y="632.8" width="108" height="108" rx="7.6" fill="#FAE1DE" stroke="#F1A097"/>
+<text class="num" x="976.1" y="649">31</text>
+<text class="sym" x="1022" y="685.1" text-anchor="middle" font-size="35.6" fill="#A32F21">Br</text>
+<text class="nm" x="1022" y="707.8" text-anchor="middle" font-size="12.1">Browser</text>
+<text class="nt" x="1022" y="729.4" text-anchor="middle" font-size="9.5">reads the web</text>
+</g>
+<g class="tile" data-group="3"><title>32 Fi · File system · reads and edits files · Tools</title>
+<rect x="968" y="746.8" width="108" height="108" rx="7.6" fill="#FAE1DE" stroke="#F1A097"/>
+<text class="num" x="976.1" y="763">32</text>
+<text class="sym" x="1022" y="799.1" text-anchor="middle" font-size="35.6" fill="#A32F21">Fi</text>
+<text class="nm" x="1022" y="821.8" text-anchor="middle" font-size="12.1">File system</text>
+<text class="nt" x="1022" y="843.4" text-anchor="middle" font-size="9.5">reads and edits files</text>
+</g>
+<g class="tile" data-group="3"><title>33 Sh · Shell · runs commands · Tools</title>
+<rect x="1082" y="632.8" width="108" height="108" rx="7.6" fill="#FAE1DE" stroke="#F1A097"/>
+<text class="num" x="1090.1" y="649">33</text>
+<text class="sym" x="1136" y="685.1" text-anchor="middle" font-size="35.6" fill="#A32F21">Sh</text>
+<text class="nm" x="1136" y="707.8" text-anchor="middle" font-size="12.1">Shell</text>
+<text class="nt" x="1136" y="729.4" text-anchor="middle" font-size="9.5">runs commands</text>
+</g>
+<g class="tile" data-group="3"><title>34 Sk · Agent Skills · folders of know-how · 2025 · Tools</title>
+<rect x="1082" y="746.8" width="108" height="108" rx="7.6" fill="#FAE1DE" stroke="#F1A097"/>
+<text class="num" x="1090.1" y="763">34</text>
+<text class="val" x="1181.9" y="763" text-anchor="end">2025</text>
+<text class="sym" x="1136" y="799.1" text-anchor="middle" font-size="35.6" fill="#A32F21">Sk</text>
+<text class="nm" x="1136" y="821.8" text-anchor="middle" font-size="12.1">Agent Skills</text>
+<text class="nt" x="1136" y="843.4" text-anchor="middle" font-size="9.5">folders of know-how</text>
+</g>
+<g class="tile" data-group="4"><title>35 Re · ReAct · reason, act, observe · 2022 · Planning</title>
+<rect x="1196" y="290.8" width="108" height="108" rx="7.6" fill="#ECE3F6" stroke="#C5A7E4"/>
+<text class="num" x="1204.1" y="307">35</text>
+<text class="val" x="1295.9" y="307" text-anchor="end">2022</text>
+<text class="sym" x="1250" y="343.1" text-anchor="middle" font-size="35.6" fill="#633990">Re</text>
+<text class="nm" x="1250" y="365.8" text-anchor="middle" font-size="12.1">ReAct</text>
+<text class="nt" x="1250" y="387.4" text-anchor="middle" font-size="9.5">reason, act, observe</text>
+</g>
+<g class="tile" data-group="4"><title>36 Pe · Plan-and-execute · plan first · Planning</title>
+<rect x="1196" y="404.8" width="108" height="108" rx="7.6" fill="#ECE3F6" stroke="#C5A7E4"/>
+<text class="num" x="1204.1" y="421">36</text>
+<text class="sym" x="1250" y="457.1" text-anchor="middle" font-size="35.6" fill="#633990">Pe</text>
+<text class="nm" x="1250" y="479.8" text-anchor="middle" font-size="11.1">Plan-and-execute</text>
+<text class="nt" x="1250" y="501.4" text-anchor="middle" font-size="9.5">plan first</text>
+</g>
+<g class="tile" data-group="4"><title>37 Rf · Reflection · critique, then retry · Planning</title>
+<rect x="1196" y="518.8" width="108" height="108" rx="7.6" fill="#ECE3F6" stroke="#C5A7E4"/>
+<text class="num" x="1204.1" y="535">37</text>
+<text class="sym" x="1250" y="571.1" text-anchor="middle" font-size="35.6" fill="#633990">Rf</text>
+<text class="nm" x="1250" y="593.8" text-anchor="middle" font-size="12.1">Reflection</text>
+<text class="nt" x="1250" y="615.4" text-anchor="middle" font-size="9.5">critique, then retry</text>
+</g>
+<g class="tile" data-group="4"><title>38 Tt · Tree of Thoughts · search over ideas · 2023 · Planning</title>
+<rect x="1196" y="632.8" width="108" height="108" rx="7.6" fill="#ECE3F6" stroke="#C5A7E4"/>
+<text class="num" x="1204.1" y="649">38</text>
+<text class="val" x="1295.9" y="649" text-anchor="end">2023</text>
+<text class="sym" x="1250" y="685.1" text-anchor="middle" font-size="35.6" fill="#633990">Tt</text>
+<text class="nm" x="1250" y="703.5" text-anchor="middle" font-size="12.1">Tree of</text>
+<text class="nm" x="1250" y="717" text-anchor="middle" font-size="12.1">Thoughts</text>
+<text class="nt" x="1250" y="729.4" text-anchor="middle" font-size="9.5">search over ideas</text>
+</g>
+<g class="tile" data-group="4"><title>39 Td · Task decomposition · break it down · Planning</title>
+<rect x="1196" y="746.8" width="108" height="108" rx="7.6" fill="#ECE3F6" stroke="#C5A7E4"/>
+<text class="num" x="1204.1" y="763">39</text>
+<text class="sym" x="1250" y="799.1" text-anchor="middle" font-size="35.6" fill="#633990">Td</text>
+<text class="nm" x="1250" y="817.5" text-anchor="middle" font-size="12.1">Task</text>
+<text class="nm" x="1250" y="831" text-anchor="middle" font-size="12.1">decomposition</text>
+<text class="nt" x="1250" y="843.4" text-anchor="middle" font-size="9.5">break it down</text>
+</g>
+<g class="tile" data-group="4"><title>40 Lp · Agent loop · until the goal is met · Planning</title>
+<rect x="1310" y="290.8" width="108" height="108" rx="7.6" fill="#ECE3F6" stroke="#C5A7E4"/>
+<text class="num" x="1318.1" y="307">40</text>
+<text class="sym" x="1364" y="343.1" text-anchor="middle" font-size="35.6" fill="#633990">Lp</text>
+<text class="nm" x="1364" y="365.8" text-anchor="middle" font-size="12.1">Agent loop</text>
+<text class="nt" x="1364" y="387.4" text-anchor="middle" font-size="9.5">until the goal is met</text>
+</g>
+<g class="tile" data-group="5"><title>41 Or · Orchestrator · hands out the work · Multi-agent</title>
+<rect x="1310" y="404.8" width="108" height="108" rx="7.6" fill="#D8F0EF" stroke="#87CFCD"/>
+<text class="num" x="1318.1" y="421">41</text>
+<text class="sym" x="1364" y="457.1" text-anchor="middle" font-size="35.6" fill="#0A726F">Or</text>
+<text class="nm" x="1364" y="479.8" text-anchor="middle" font-size="12.1">Orchestrator</text>
+<text class="nt" x="1364" y="501.4" text-anchor="middle" font-size="9.5">hands out the work</text>
+</g>
+<g class="tile" data-group="5"><title>42 Sa · Subagent · a focused helper · Multi-agent</title>
+<rect x="1310" y="518.8" width="108" height="108" rx="7.6" fill="#D8F0EF" stroke="#87CFCD"/>
+<text class="num" x="1318.1" y="535">42</text>
+<text class="sym" x="1364" y="571.1" text-anchor="middle" font-size="35.6" fill="#0A726F">Sa</text>
+<text class="nm" x="1364" y="593.8" text-anchor="middle" font-size="12.1">Subagent</text>
+<text class="nt" x="1364" y="615.4" text-anchor="middle" font-size="9.5">a focused helper</text>
+</g>
+<g class="tile" data-group="5"><title>43 Ho · Handoff · passes the baton · Multi-agent</title>
+<rect x="1310" y="632.8" width="108" height="108" rx="7.6" fill="#D8F0EF" stroke="#87CFCD"/>
+<text class="num" x="1318.1" y="649">43</text>
+<text class="sym" x="1364" y="685.1" text-anchor="middle" font-size="35.6" fill="#0A726F">Ho</text>
+<text class="nm" x="1364" y="707.8" text-anchor="middle" font-size="12.1">Handoff</text>
+<text class="nt" x="1364" y="729.4" text-anchor="middle" font-size="9.5">passes the baton</text>
+</g>
+<g class="tile" data-group="5"><title>44 Cr · Critic · reviews the work · Multi-agent</title>
+<rect x="1310" y="746.8" width="108" height="108" rx="7.6" fill="#D8F0EF" stroke="#87CFCD"/>
+<text class="num" x="1318.1" y="763">44</text>
+<text class="sym" x="1364" y="799.1" text-anchor="middle" font-size="35.6" fill="#0A726F">Cr</text>
+<text class="nm" x="1364" y="821.8" text-anchor="middle" font-size="12.1">Critic</text>
+<text class="nt" x="1364" y="843.4" text-anchor="middle" font-size="9.5">reviews the work</text>
+</g>
+<g class="tile" data-group="5"><title>45 Db · Debate · agents argue it out · Multi-agent</title>
+<rect x="1424" y="290.8" width="108" height="108" rx="7.6" fill="#D8F0EF" stroke="#87CFCD"/>
+<text class="num" x="1432.1" y="307">45</text>
+<text class="sym" x="1478" y="343.1" text-anchor="middle" font-size="35.6" fill="#0A726F">Db</text>
+<text class="nm" x="1478" y="365.8" text-anchor="middle" font-size="12.1">Debate</text>
+<text class="nt" x="1478" y="387.4" text-anchor="middle" font-size="9.5">agents argue it out</text>
+</g>
+<g class="tile" data-group="5"><title>46 Sw · Swarm · many small agents · Multi-agent</title>
+<rect x="1424" y="404.8" width="108" height="108" rx="7.6" fill="#D8F0EF" stroke="#87CFCD"/>
+<text class="num" x="1432.1" y="421">46</text>
+<text class="sym" x="1478" y="457.1" text-anchor="middle" font-size="35.6" fill="#0A726F">Sw</text>
+<text class="nm" x="1478" y="479.8" text-anchor="middle" font-size="12.1">Swarm</text>
+<text class="nt" x="1478" y="501.4" text-anchor="middle" font-size="9.5">many small agents</text>
+</g>
+<g class="tile" data-group="5"><title>47 Aa · A2A · agents talk to agents · 2025 · Multi-agent</title>
+<rect x="1424" y="518.8" width="108" height="108" rx="7.6" fill="#D8F0EF" stroke="#87CFCD"/>
+<text class="num" x="1432.1" y="535">47</text>
+<text class="val" x="1523.9" y="535" text-anchor="end">2025</text>
+<text class="sym" x="1478" y="571.1" text-anchor="middle" font-size="35.6" fill="#0A726F">Aa</text>
+<text class="nm" x="1478" y="593.8" text-anchor="middle" font-size="12.1">A2A</text>
+<text class="nt" x="1478" y="615.4" text-anchor="middle" font-size="9.5">agents talk to agents</text>
+</g>
+<g class="tile" data-group="6"><title>48 Gr · Guardrails · filter in and out · Safety</title>
+<rect x="1424" y="632.8" width="108" height="108" rx="7.6" fill="#FAE4EF" stroke="#F0ABCD"/>
+<text class="num" x="1432.1" y="649">48</text>
+<text class="sym" x="1478" y="685.1" text-anchor="middle" font-size="35.6" fill="#A13E70">Gr</text>
+<text class="nm" x="1478" y="707.8" text-anchor="middle" font-size="12.1">Guardrails</text>
+<text class="nt" x="1478" y="729.4" text-anchor="middle" font-size="9.5">filter in and out</text>
+</g>
+<g class="tile" data-group="6"><title>49 Sb · Sandbox · contains the blast · Safety</title>
+<rect x="1424" y="746.8" width="108" height="108" rx="7.6" fill="#FAE4EF" stroke="#F0ABCD"/>
+<text class="num" x="1432.1" y="763">49</text>
+<text class="sym" x="1478" y="799.1" text-anchor="middle" font-size="35.6" fill="#A13E70">Sb</text>
+<text class="nm" x="1478" y="821.8" text-anchor="middle" font-size="12.1">Sandbox</text>
+<text class="nt" x="1478" y="843.4" text-anchor="middle" font-size="9.5">contains the blast</text>
+</g>
+<g class="tile" data-group="6"><title>50 Hl · Human in the loop · approves risky steps · Safety</title>
+<rect x="1538" y="290.8" width="108" height="108" rx="7.6" fill="#FAE4EF" stroke="#F0ABCD"/>
+<text class="num" x="1546.1" y="307">50</text>
+<text class="sym" x="1592" y="343.1" text-anchor="middle" font-size="35.6" fill="#A13E70">Hl</text>
+<text class="nm" x="1592" y="361.5" text-anchor="middle" font-size="12.1">Human in</text>
+<text class="nm" x="1592" y="375" text-anchor="middle" font-size="12.1">the loop</text>
+<text class="nt" x="1592" y="387.4" text-anchor="middle" font-size="9.5">approves risky steps</text>
+</g>
+<g class="tile" data-group="6"><title>51 Pm · Permissions · what it may touch · Safety</title>
+<rect x="1538" y="404.8" width="108" height="108" rx="7.6" fill="#FAE4EF" stroke="#F0ABCD"/>
+<text class="num" x="1546.1" y="421">51</text>
+<text class="sym" x="1592" y="457.1" text-anchor="middle" font-size="35.6" fill="#A13E70">Pm</text>
+<text class="nm" x="1592" y="479.8" text-anchor="middle" font-size="12.1">Permissions</text>
+<text class="nt" x="1592" y="501.4" text-anchor="middle" font-size="9.5">what it may touch</text>
+</g>
+<g class="tile" data-group="6"><title>52 Pi · Prompt injection · the top threat · Safety</title>
+<rect x="1538" y="518.8" width="108" height="108" rx="7.6" fill="#FAE4EF" stroke="#F0ABCD"/>
+<text class="num" x="1546.1" y="535">52</text>
+<text class="sym" x="1592" y="571.1" text-anchor="middle" font-size="35.6" fill="#A13E70">Pi</text>
+<text class="nm" x="1592" y="589.5" text-anchor="middle" font-size="12.1">Prompt</text>
+<text class="nm" x="1592" y="603" text-anchor="middle" font-size="12.1">injection</text>
+<text class="nt" x="1592" y="615.4" text-anchor="middle" font-size="9.5">the top threat</text>
+</g>
+<g class="tile" data-group="6"><title>53 Ca · Constitutional AI · principles as feedback · 2022 · Safety</title>
+<rect x="1538" y="632.8" width="108" height="108" rx="7.6" fill="#FAE4EF" stroke="#F0ABCD"/>
+<text class="num" x="1546.1" y="649">53</text>
+<text class="val" x="1637.9" y="649" text-anchor="end">2022</text>
+<text class="sym" x="1592" y="685.1" text-anchor="middle" font-size="35.6" fill="#A13E70">Ca</text>
+<text class="nm" x="1592" y="703.5" text-anchor="middle" font-size="12.1">Constitutional</text>
+<text class="nm" x="1592" y="717" text-anchor="middle" font-size="12.1">AI</text>
+<text class="nt" x="1592" y="729.4" text-anchor="middle" font-size="9.5">principles as feedback</text>
+</g>
+<g class="tile" data-group="6"><title>54 Rt · Red teaming · attack it first · Safety</title>
+<rect x="1538" y="746.8" width="108" height="108" rx="7.6" fill="#FAE4EF" stroke="#F0ABCD"/>
+<text class="num" x="1546.1" y="763">54</text>
+<text class="sym" x="1592" y="799.1" text-anchor="middle" font-size="35.6" fill="#A13E70">Rt</text>
+<text class="nm" x="1592" y="821.8" text-anchor="middle" font-size="12.1">Red teaming</text>
+<text class="nt" x="1592" y="843.4" text-anchor="middle" font-size="9.5">attack it first</text>
+</g>
+<g class="tile" data-group="7"><title>55 Ev · Evals · test the behaviour · Ops</title>
+<rect x="1652" y="176.8" width="108" height="108" rx="7.6" fill="#FBF3D6" stroke="#F4D880"/>
+<text class="num" x="1660.1" y="193">55</text>
+<text class="sym" x="1706" y="229.1" text-anchor="middle" font-size="35.6" fill="#A77F00">Ev</text>
+<text class="nm" x="1706" y="251.8" text-anchor="middle" font-size="12.1">Evals</text>
+<text class="nt" x="1706" y="273.4" text-anchor="middle" font-size="9.5">test the behaviour</text>
+</g>
+<g class="tile" data-group="7"><title>56 Tr · Tracing · see every step · Ops</title>
+<rect x="1652" y="290.8" width="108" height="108" rx="7.6" fill="#FBF3D6" stroke="#F4D880"/>
+<text class="num" x="1660.1" y="307">56</text>
+<text class="sym" x="1706" y="343.1" text-anchor="middle" font-size="35.6" fill="#A77F00">Tr</text>
+<text class="nm" x="1706" y="365.8" text-anchor="middle" font-size="12.1">Tracing</text>
+<text class="nt" x="1706" y="387.4" text-anchor="middle" font-size="9.5">see every step</text>
+</g>
+<g class="tile" data-group="7"><title>57 Lj · LLM-as-judge · models grade models · 2023 · Ops</title>
+<rect x="1652" y="404.8" width="108" height="108" rx="7.6" fill="#FBF3D6" stroke="#F4D880"/>
+<text class="num" x="1660.1" y="421">57</text>
+<text class="val" x="1751.9" y="421" text-anchor="end">2023</text>
+<text class="sym" x="1706" y="457.1" text-anchor="middle" font-size="35.6" fill="#A77F00">Lj</text>
+<text class="nm" x="1706" y="479.8" text-anchor="middle" font-size="12.1">LLM-as-judge</text>
+<text class="nt" x="1706" y="501.4" text-anchor="middle" font-size="9.5">models grade models</text>
+</g>
+<g class="tile" data-group="7"><title>58 Bu · Token budget · cost per task · Ops</title>
+<rect x="1652" y="518.8" width="108" height="108" rx="7.6" fill="#FBF3D6" stroke="#F4D880"/>
+<text class="num" x="1660.1" y="535">58</text>
+<text class="sym" x="1706" y="571.1" text-anchor="middle" font-size="35.6" fill="#A77F00">Bu</text>
+<text class="nm" x="1706" y="593.8" text-anchor="middle" font-size="12.1">Token budget</text>
+<text class="nt" x="1706" y="615.4" text-anchor="middle" font-size="9.5">cost per task</text>
+</g>
+<g class="tile" data-group="7"><title>59 La · Latency · time to first token · Ops</title>
+<rect x="1652" y="632.8" width="108" height="108" rx="7.6" fill="#FBF3D6" stroke="#F4D880"/>
+<text class="num" x="1660.1" y="649">59</text>
+<text class="sym" x="1706" y="685.1" text-anchor="middle" font-size="35.6" fill="#A77F00">La</text>
+<text class="nm" x="1706" y="707.8" text-anchor="middle" font-size="12.1">Latency</text>
+<text class="nt" x="1706" y="729.4" text-anchor="middle" font-size="9.5">time to first token</text>
+</g>
+<g class="tile" data-group="7"><title>60 Fb · Fallbacks · plan B model · Ops</title>
+<rect x="1652" y="746.8" width="108" height="108" rx="7.6" fill="#FBF3D6" stroke="#F4D880"/>
+<text class="num" x="1660.1" y="763">60</text>
+<text class="sym" x="1706" y="799.1" text-anchor="middle" font-size="35.6" fill="#A77F00">Fb</text>
+<text class="nm" x="1706" y="821.8" text-anchor="middle" font-size="12.1">Fallbacks</text>
+<text class="nt" x="1706" y="843.4" text-anchor="middle" font-size="9.5">plan B model</text>
+</g>
+</g>
+<g class="key">
+<g class="tile keytile" data-group="0"><title>1 Tf · Transformer · attention is all · 2017 · Models</title>
+<rect x="968" y="391.8" width="108" height="108" rx="7.6" fill="#DEE8F9" stroke="#97B7ED"/>
+<text class="num" x="976.1" y="408">1</text>
+<text class="val" x="1067.9" y="408" text-anchor="end">2017</text>
+<text class="sym" x="1022" y="444.2" text-anchor="middle" font-size="35.6" fill="#22509E">Tf</text>
+<text class="nm" x="1022" y="466.9" text-anchor="middle" font-size="12.1">Transformer</text>
+<text class="nt" x="1022" y="488.5" text-anchor="middle" font-size="9.5">attention is all</text>
+</g>
+<line x1="1079" y1="403.8" x2="1088.3" y2="403.8" stroke="#6F7079" stroke-width="1" opacity=".6"/>
+<text class="ft" x="1093.3" y="408" font-size="12">Number</text>
+<line x1="1079" y1="429.2" x2="1088.3" y2="429.2" stroke="#6F7079" stroke-width="1" opacity=".6"/>
+<text class="ft" x="1093.3" y="433.4" font-size="12">Symbol</text>
+<line x1="1079" y1="462.7" x2="1088.3" y2="462.7" stroke="#6F7079" stroke-width="1" opacity=".6"/>
+<text class="ft" x="1093.3" y="466.9" font-size="12">Name</text>
+<line x1="1079" y1="484.3" x2="1088.3" y2="484.3" stroke="#6F7079" stroke-width="1" opacity=".6"/>
+<text class="ft" x="1093.3" y="488.5" font-size="12">Note</text>
+<text class="ft" x="1076" y="385.8" font-size="12" text-anchor="end">Year ↴</text>
+</g>
+<g class="legend">
+<g class="lgi" data-group="0">
+<rect x="300.2" y="182.9" width="15.8" height="15.8" rx="3.5" fill="#DEE8F9" stroke="#97B7ED" stroke-width="1.5"/>
+<text class="lgn" x="324" y="196.4" font-size="15">Models</text>
+<text class="lgd" x="324" y="213.5" font-size="12">The reasoning engine</text>
+</g>
+<g class="lgi" data-group="1">
+<rect x="457.7" y="182.9" width="15.8" height="15.8" rx="3.5" fill="#FDECD6" stroke="#F8C580" stroke-width="1.5"/>
+<text class="lgn" x="481.5" y="196.4" font-size="15">Prompting</text>
+<text class="lgd" x="481.5" y="213.5" font-size="12">Telling it what to do</text>
+</g>
+<g class="lgi" data-group="2">
+<rect x="608.6" y="182.9" width="15.8" height="15.8" rx="3.5" fill="#D9F0E5" stroke="#8AD0AD" stroke-width="1.5"/>
+<text class="lgn" x="632.4" y="196.4" font-size="15">Memory</text>
+<text class="lgd" x="632.4" y="213.5" font-size="12">What it knows</text>
+</g>
+<g class="lgi" data-group="3">
+<rect x="727.8" y="182.9" width="15.8" height="15.8" rx="3.5" fill="#FAE1DE" stroke="#F1A097" stroke-width="1.5"/>
+<text class="lgn" x="751.5" y="196.4" font-size="15">Tools</text>
+<text class="lgd" x="751.5" y="213.5" font-size="12">How it acts</text>
+</g>
+<g class="lgi" data-group="4">
+<rect x="831.9" y="182.9" width="15.8" height="15.8" rx="3.5" fill="#ECE3F6" stroke="#C5A7E4" stroke-width="1.5"/>
+<text class="lgn" x="855.6" y="196.4" font-size="15">Planning</text>
+<text class="lgd" x="855.6" y="213.5" font-size="12">How it thinks ahead</text>
+</g>
+<g class="lgi" data-group="5">
+<rect x="981.5" y="182.9" width="15.8" height="15.8" rx="3.5" fill="#D8F0EF" stroke="#87CFCD" stroke-width="1.5"/>
+<text class="lgn" x="1005.2" y="196.4" font-size="15">Multi-agent</text>
+<text class="lgd" x="1005.2" y="213.5" font-size="12">Working together</text>
+</g>
+<g class="lgi" data-group="6">
+<rect x="300.2" y="237.3" width="15.8" height="15.8" rx="3.5" fill="#FAE4EF" stroke="#F0ABCD" stroke-width="1.5"/>
+<text class="lgn" x="324" y="250.8" font-size="15">Safety</text>
+<text class="lgd" x="324" y="267.9" font-size="12">Keeping it in bounds</text>
+</g>
+<g class="lgi" data-group="7">
+<rect x="451.4" y="237.3" width="15.8" height="15.8" rx="3.5" fill="#FBF3D6" stroke="#F4D880" stroke-width="1.5"/>
+<text class="lgn" x="475.1" y="250.8" font-size="15">Ops</text>
+<text class="lgd" x="475.1" y="267.9" font-size="12">Running it for real</text>
+</g>
+</g>
+<text class="ft" x="56" y="918.8" font-size="12">Years are when the idea was published or launched. Concepts, not products.</text>
+<text class="ft" x="1760" y="918.8" font-size="12" text-anchor="end" opacity="0.8">made with periodic-anything</text>
+</svg>

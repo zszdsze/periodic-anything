@@ -1,0 +1,49 @@
+{
+  "name": "periodic-anything",
+  "version": "0.1.0",
+  "description": "Turn anything into a periodic table. An agent skill and a zero-dependency renderer for periodic-table posters (SVG, interactive HTML, PNG).",
+  "type": "module",
+  "bin": {
+    "periodic-anything": "skills/periodic/scripts/periodic.mjs",
+    "periodic": "skills/periodic/scripts/periodic.mjs"
+  },
+  "exports": {
+    ".": "./skills/periodic/scripts/periodic-core.mjs",
+    "./templates": "./skills/periodic/scripts/templates.mjs"
+  },
+  "files": [
+    "skills/",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/periodic.test.mjs",
+    "examples": "node scripts/build-examples.mjs",
+    "check": "node scripts/build-examples.mjs --check"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "codex",
+    "periodic-table",
+    "infographic",
+    "cheat-sheet",
+    "visualization",
+    "poster",
+    "svg",
+    "llm"
+  ],
+  "author": "zszdsze (https://github.com/zszdsze)",
+  "homepage": "https://github.com/zszdsze/periodic-anything",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zszdsze/periodic-anything.git"
+  },
+  "bugs": "https://github.com/zszdsze/periodic-anything/issues",
+  "license": "MIT"
+}
