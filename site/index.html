@@ -329,8 +329,11 @@ function render() {
     const sizeChanged = Math.abs(view.w - res.scene.W) > 40 || Math.abs(view.h - res.scene.H) > 40;
     view.w = res.scene.W; view.h = res.scene.H;
     if (view.auto || sizeChanged) fit(); else applyView();
-    const rows = res.diagnostics.map((d) => `<div class="${d.level === 'error' ? 'e' : d.level === 'warn' ? 'w' : ''}">${d.level}${d.line ? ` · line ${d.line}` : ''} · ${escapeHTML(d.message)}</div>`);
-    diag.innerHTML = rows.length ? rows.join('') : `<div class="ok">✓ ${t('ok')} · ${res.stats.elements} elements · ${res.stats.groups} groups</div>`;
+    const zh = lang === 'zh';
+    const lvl = (l) => (zh ? { error: '错误', warn: '警告', info: '提示' }[l] : l === 'info' ? 'note' : l);
+    const rows = res.diagnostics.map((d) => `<div class="${d.level === 'error' ? 'e' : d.level === 'warn' ? 'w' : ''}">${lvl(d.level)}${d.line ? (zh ? ` · 第 ${d.line} 行` : ` · line ${d.line}`) : ''} · ${escapeHTML(d.message)}</div>`);
+    const stats = zh ? `${res.stats.elements} 个元素 · ${res.stats.groups} 个分组` : `${res.stats.elements} elements · ${res.stats.groups} groups`;
+    diag.innerHTML = rows.length ? rows.join('') : `<div class="ok">✓ ${t('ok')} · ${stats}</div>`;
     try { localStorage.setItem('periodic-draft', src.value); } catch { /* storage unavailable */ }
   } catch (err) {
     diag.innerHTML = `<div class="e">${escapeHTML(String(err && err.stack || err))}</div>`;
@@ -344,7 +347,7 @@ src.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(re
 src.addEventListener('keydown', (e) => { if (e.key === 'Tab') { e.preventDefault(); const p = src.selectionStart; src.setRangeText('  ', p, src.selectionEnd, 'end'); } });
 $('theme').onchange = render;
 $('example').onchange = (e) => { const v = e.target.value; if (v.startsWith('ex:')) loadExample(v.slice(3)); else loadTemplate(v.slice(4)); };
-$('lang').onclick = () => { lang = lang === 'zh' ? 'en' : 'zh'; try { localStorage.setItem('periodic-lang', lang); } catch { /* ignore */ } applyLang(); };
+$('lang').onclick = () => { lang = lang === 'zh' ? 'en' : 'zh'; try { localStorage.setItem('periodic-lang', lang); } catch { /* ignore */ } applyLang(); if (last) render(); };
 
 const fileName = () => ((last && last.scene && last.scene.doc.title) || 'periodic-table').replace(/[^\w一-鿿-]+/g, '-').replace(/^-+|-+$/g, '').toLowerCase() || 'periodic-table';
 function download(blob, ext) { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `${fileName()}.${ext}`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 3000); }
