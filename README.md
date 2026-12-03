@@ -218,6 +218,10 @@ Nothing is downloaded, uploaded or sent anywhere, and the generated HTML page ma
     <td width="42%"><a href="https://github.com/zszdsze/metro-anything"><img src="https://raw.githubusercontent.com/zszdsze/metro-anything/main/examples/ai-history.png" alt="The AI Metro, a subway map of the history of AI drawn with metro-anything."></a></td>
     <td><b><a href="https://github.com/zszdsze/metro-anything">metro-anything</a></b>: turn anything into a subway map. Learning paths, codebases, roadmaps, histories and stories drawn as transit maps, with the same zero-dependency, agent-first design.</td>
   </tr>
+  <tr>
+    <td width="42%"><a href="https://github.com/zszdsze/iceberg-anything"><img src="https://raw.githubusercontent.com/zszdsze/iceberg-anything/main/examples/llm.webp" alt="The LLM Iceberg, made with iceberg-anything."></a></td>
+    <td><b><a href="https://github.com/zszdsze/iceberg-anything">iceberg-anything</a></b>: turn anything into an iceberg chart. What everyone knows on the tip and the deep cuts in the abyss, with an explanation and a source for every item and the same zero-dependency, agent-first design.</td>
+  </tr>
 </table>
 
 ## Contributing

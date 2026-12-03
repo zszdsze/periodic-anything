@@ -208,6 +208,10 @@ periodic themes
     <td width="42%"><a href="https://github.com/zszdsze/metro-anything"><img src="https://raw.githubusercontent.com/zszdsze/metro-anything/main/examples/journey-to-the-west.zh.png" alt="用 metro-anything 绘制的西游记取经线路图。"></a></td>
     <td><b><a href="https://github.com/zszdsze/metro-anything">metro-anything</a></b>：万物皆可画成地铁图。学习路线、代码库、产品路线图、历史和故事都能画成地铁线路图，同样零依赖、为 AI 助手而设计。</td>
   </tr>
+  <tr>
+    <td width="42%"><a href="https://github.com/zszdsze/iceberg-anything"><img src="https://raw.githubusercontent.com/zszdsze/iceberg-anything/main/examples/llm.zh.webp" alt="用 iceberg-anything 画的大模型冰山。"></a></td>
+    <td><b><a href="https://github.com/zszdsze/iceberg-anything">iceberg-anything</a></b>：万物皆可画成冰山图。人人都知道的浮在水面上，越冷门的沉得越深，每一条都带解释和出处，同样零依赖、为 AI 助手而设计。</td>
+  </tr>
 </table>
 
 ## 参与贡献
