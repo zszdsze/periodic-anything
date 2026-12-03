@@ -1,0 +1,667 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="ptable" viewBox="0 0 1702 1072" width="1702" height="1072" font-family='"Helvetica Neue", Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif'>
+<metadata id="periodic-source" data-generator="periodic-anything 0.1.0"><![CDATA[# 西游记人物元素周期表
+> 吴承恩《西游记》里的七十位人物，按八大阵营排列
+
+theme: paper
+footnote: 据百回本《西游记》原著整理，符号取自人物名号
+
+// 阵营按列从左到右填充。大小尽量凑满整列：check 会列出每一列的高度
+
+## 取经五众 [orange] | 师徒四人与白龙马
+- 悟 孙悟空 | 齐天大圣
+- 唐 唐僧 | 金蝉子转世
+- 猪 猪八戒 | 原天蓬元帅
+- 沙 沙悟净 | 原卷帘大将
+- 龙 白龙马 | 西海龙王之子
+
+## 人间 [green] | 大唐君臣与沿途凡人
+- 宗 唐太宗 | 拜唐僧为御弟
+- 魏 魏征 | 梦斩泾河龙王
+- 袁 袁守诚 | 与泾河龙王赌雨
+- 刘 刘伯钦 | 镇山太保
+- 翠 高翠兰 | 八戒之妻
+- 乌 乌鸡国王 | 被推入井三年
+- 女 女儿国国王 | 欲招唐僧为夫
+- 寇 寇员外 | 发愿斋僧一万
+
+## 地府 [grey] | 掌管生死轮回
+- 藏 地藏王菩萨 | 幽冥教主
+- 冥 十代冥王 | 生死簿被勾
+- 判 崔判官 | 为唐太宗添寿
+- 谛 谛听 | 听出真假猴王
+
+## 龙宫 [teal] | 四海龙王与江河龙族
+- 东 东海龙王 | 敖广·金箍棒出处
+- 南 南海龙王 | 敖钦·送紫金冠
+- 西 西海龙王 | 敖闰·白龙马之父
+- 北 北海龙王 | 敖顺·送步云履
+- 泾 泾河龙王 | 刻减雨数被斩
+- 鼍 小鼍龙 | 泾河龙王第九子
+- 昂 摩昂太子 | 擒拿小鼍龙
+- 万 万圣龙王 | 九头虫的岳父
+
+## 天庭 [purple] | 玉帝群臣与各路神仙
+- 玉 玉皇大帝 | 坐镇灵霄宝殿
+- 母 王母娘娘 | 设蟠桃胜会
+- 老 太上老君 | 八卦炉炼大圣
+- 白 太白金星 | 两度招安大圣
+- 塔 托塔李天王 | 降魔大元帅
+- 吒 哪吒三太子 | 三坛海会大神
+- 郎 二郎真君 | 小圣施威降大圣
+- 巨 巨灵神 | 征花果山先锋
+- 眼 千里眼 | 望见石猴金光
+- 昴 昴日星官 | 啼死蝎子精
+- 祖 须菩提祖师 | 传悟空七十二变
+- 镇 镇元大仙 | 五庄观人参果
+
+## 灵山 [yellow] | 如来与诸佛菩萨
+- 佛 如来佛祖 | 五指化五行山
+- 观 观音菩萨 | 授唐僧紧箍咒
+- 灯 燃灯古佛 | 令白雄尊者夺经
+- 弥 弥勒佛 | 人种袋的主人
+- 文 文殊菩萨 | 坐骑青狮下界
+- 普 普贤菩萨 | 坐骑白象下界
+- 吉 灵吉菩萨 | 飞龙杖擒黄风怪
+- 傩 阿傩 | 传经索要人事
+
+## 有后台的妖 [blue] | 神佛门下，多被领回
+- 袍 黄袍怪 | 奎木狼下界
+- 金 金角大王 | 老君看金炉童子
+- 银 银角大王 | 老君看银炉童子
+- 红 红孩儿 | 后为善财童子
+- 灵 灵感大王 | 观音池中金鱼
+- 兕 独角兕大王 | 老君坐骑青牛
+- 眉 黄眉大王 | 弥勒司磬童儿
+- 狮 青狮精 | 狮驼岭大大王
+- 象 白象精 | 狮驼岭二大王
+- 鹏 大鹏金翅雕 | 与如来沾亲
+- 鼠 老鼠精 | 李天王义女
+- 兔 玉兔精 | 广寒宫捣药玉兔
+
+## 没后台的妖 [red] | 无人撑腰，多被打死
+- 混 混世魔王 | 悟空出师首战
+- 寅 寅将军 | 西行首遇之妖
+- 骨 白骨夫人 | 三戏唐三藏
+- 虎 虎力大仙 | 赌砍头丧命
+- 鹿 鹿力大仙 | 赌剖腹剜心
+- 羊 羊力大仙 | 赌下滚油锅
+- 蝎 蝎子精 | 曾蜇伤如来
+- 猕 六耳猕猴 | 真假美猴王
+- 牛 牛魔王 | 平天大圣
+- 扇 铁扇公主 | 芭蕉扇主人
+- 虫 九头虫 | 盗祭赛国舍利
+- 蛛 蜘蛛精 | 盘丝洞七姐妹
+- 黄 黄狮精 | 虚设钉钯宴
+]]></metadata>
+<style>
+.ptable .tile rect{stroke-width:1.5}
+.ptable .num{font-size:11.9px;fill:#2A2520;opacity:.72}
+.ptable .val{font-size:10.3px;fill:#7C705F}
+.ptable .sym{font-weight:700;letter-spacing:-.01em}
+.ptable .nm{font-weight:600;fill:#2A2520}
+.ptable .nt{fill:#7C705F}
+.ptable .ttl{font-family:Georgia, "Times New Roman", "Songti SC", STSong, "Noto Serif CJK SC", "Noto Serif SC", serif;font-weight:700;fill:#2A2520}
+.ptable .sub{fill:#7C705F}
+.ptable .lgn{font-weight:700;fill:#2A2520}
+.ptable .lgd{fill:#7C705F}
+.ptable .ft{fill:#7C705F}
+.ptable .tile,.ptable .lgi{transition:opacity .18s ease}
+.ptable.focus .tile:not(.on),.ptable.focus .lgi:not(.on){opacity:.16}
+</style>
+<rect width="1702" height="1072" fill="#F4EEE1"/>
+<text class="ttl" x="56" y="99" font-size="43">西游记人物元素周期表</text>
+<text class="sub" x="56" y="135.5" font-size="18">吴承恩《西游记》里的七十位人物，按八大阵营排列</text>
+<g class="tiles">
+<g class="tile" data-group="0"><title>1 悟 · 孙悟空 · 齐天大圣 · 取经五众</title>
+<rect x="56" y="176.8" width="108" height="108" rx="7.6" fill="#EBCFAE" stroke="#E0A86F"/>
+<text class="num" x="64.1" y="193">1</text>
+<text class="sym" x="110" y="229.1" text-anchor="middle" font-size="35.6" fill="#A45C16">悟</text>
+<text class="nm" x="110" y="251.8" text-anchor="middle" font-size="12.1">孙悟空</text>
+<text class="nt" x="110" y="273.4" text-anchor="middle" font-size="10.3">齐天大圣</text>
+</g>
+<g class="tile" data-group="0"><title>2 唐 · 唐僧 · 金蝉子转世 · 取经五众</title>
+<rect x="56" y="290.8" width="108" height="108" rx="7.6" fill="#EBCFAE" stroke="#E0A86F"/>
+<text class="num" x="64.1" y="307">2</text>
+<text class="sym" x="110" y="343.1" text-anchor="middle" font-size="35.6" fill="#A45C16">唐</text>
+<text class="nm" x="110" y="365.8" text-anchor="middle" font-size="12.1">唐僧</text>
+<text class="nt" x="110" y="387.4" text-anchor="middle" font-size="10.3">金蝉子转世</text>
+</g>
+<g class="tile" data-group="0"><title>3 猪 · 猪八戒 · 原天蓬元帅 · 取经五众</title>
+<rect x="56" y="404.8" width="108" height="108" rx="7.6" fill="#EBCFAE" stroke="#E0A86F"/>
+<text class="num" x="64.1" y="421">3</text>
+<text class="sym" x="110" y="457.1" text-anchor="middle" font-size="35.6" fill="#A45C16">猪</text>
+<text class="nm" x="110" y="479.8" text-anchor="middle" font-size="12.1">猪八戒</text>
+<text class="nt" x="110" y="501.4" text-anchor="middle" font-size="10.3">原天蓬元帅</text>
+</g>
+<g class="tile" data-group="0"><title>4 沙 · 沙悟净 · 原卷帘大将 · 取经五众</title>
+<rect x="56" y="518.8" width="108" height="108" rx="7.6" fill="#EBCFAE" stroke="#E0A86F"/>
+<text class="num" x="64.1" y="535">4</text>
+<text class="sym" x="110" y="571.1" text-anchor="middle" font-size="35.6" fill="#A45C16">沙</text>
+<text class="nm" x="110" y="593.8" text-anchor="middle" font-size="12.1">沙悟净</text>
+<text class="nt" x="110" y="615.4" text-anchor="middle" font-size="10.3">原卷帘大将</text>
+</g>
+<g class="tile" data-group="0"><title>5 龙 · 白龙马 · 西海龙王之子 · 取经五众</title>
+<rect x="56" y="632.8" width="108" height="108" rx="7.6" fill="#EBCFAE" stroke="#E0A86F"/>
+<text class="num" x="64.1" y="649">5</text>
+<text class="sym" x="110" y="685.1" text-anchor="middle" font-size="35.6" fill="#A45C16">龙</text>
+<text class="nm" x="110" y="707.8" text-anchor="middle" font-size="12.1">白龙马</text>
+<text class="nt" x="110" y="729.4" text-anchor="middle" font-size="10.3">西海龙王之子</text>
+</g>
+<g class="tile" data-group="1"><title>6 宗 · 唐太宗 · 拜唐僧为御弟 · 人间</title>
+<rect x="56" y="746.8" width="108" height="108" rx="7.6" fill="#C4D4BB" stroke="#89B48C"/>
+<text class="num" x="64.1" y="763">6</text>
+<text class="sym" x="110" y="799.1" text-anchor="middle" font-size="35.6" fill="#2E6C3D">宗</text>
+<text class="nm" x="110" y="821.8" text-anchor="middle" font-size="12.1">唐太宗</text>
+<text class="nt" x="110" y="843.4" text-anchor="middle" font-size="10.3">拜唐僧为御弟</text>
+</g>
+<g class="tile" data-group="1"><title>7 魏 · 魏征 · 梦斩泾河龙王 · 人间</title>
+<rect x="56" y="860.8" width="108" height="108" rx="7.6" fill="#C4D4BB" stroke="#89B48C"/>
+<text class="num" x="64.1" y="877">7</text>
+<text class="sym" x="110" y="913.1" text-anchor="middle" font-size="35.6" fill="#2E6C3D">魏</text>
+<text class="nm" x="110" y="935.8" text-anchor="middle" font-size="12.1">魏征</text>
+<text class="nt" x="110" y="957.4" text-anchor="middle" font-size="10.3">梦斩泾河龙王</text>
+</g>
+<g class="tile" data-group="1"><title>8 袁 · 袁守诚 · 与泾河龙王赌雨 · 人间</title>
+<rect x="170" y="290.8" width="108" height="108" rx="7.6" fill="#C4D4BB" stroke="#89B48C"/>
+<text class="num" x="178.1" y="307">8</text>
+<text class="sym" x="224" y="343.1" text-anchor="middle" font-size="35.6" fill="#2E6C3D">袁</text>
+<text class="nm" x="224" y="365.8" text-anchor="middle" font-size="12.1">袁守诚</text>
+<text class="nt" x="224" y="387.4" text-anchor="middle" font-size="10.3">与泾河龙王赌雨</text>
+</g>
+<g class="tile" data-group="1"><title>9 刘 · 刘伯钦 · 镇山太保 · 人间</title>
+<rect x="170" y="404.8" width="108" height="108" rx="7.6" fill="#C4D4BB" stroke="#89B48C"/>
+<text class="num" x="178.1" y="421">9</text>
+<text class="sym" x="224" y="457.1" text-anchor="middle" font-size="35.6" fill="#2E6C3D">刘</text>
+<text class="nm" x="224" y="479.8" text-anchor="middle" font-size="12.1">刘伯钦</text>
+<text class="nt" x="224" y="501.4" text-anchor="middle" font-size="10.3">镇山太保</text>
+</g>
+<g class="tile" data-group="1"><title>10 翠 · 高翠兰 · 八戒之妻 · 人间</title>
+<rect x="170" y="518.8" width="108" height="108" rx="7.6" fill="#C4D4BB" stroke="#89B48C"/>
+<text class="num" x="178.1" y="535">10</text>
+<text class="sym" x="224" y="571.1" text-anchor="middle" font-size="35.6" fill="#2E6C3D">翠</text>
+<text class="nm" x="224" y="593.8" text-anchor="middle" font-size="12.1">高翠兰</text>
+<text class="nt" x="224" y="615.4" text-anchor="middle" font-size="10.3">八戒之妻</text>
+</g>
+<g class="tile" data-group="1"><title>11 乌 · 乌鸡国王 · 被推入井三年 · 人间</title>
+<rect x="170" y="632.8" width="108" height="108" rx="7.6" fill="#C4D4BB" stroke="#89B48C"/>
+<text class="num" x="178.1" y="649">11</text>
+<text class="sym" x="224" y="685.1" text-anchor="middle" font-size="35.6" fill="#2E6C3D">乌</text>
+<text class="nm" x="224" y="707.8" text-anchor="middle" font-size="12.1">乌鸡国王</text>
+<text class="nt" x="224" y="729.4" text-anchor="middle" font-size="10.3">被推入井三年</text>
+</g>
+<g class="tile" data-group="1"><title>12 女 · 女儿国国王 · 欲招唐僧为夫 · 人间</title>
+<rect x="170" y="746.8" width="108" height="108" rx="7.6" fill="#C4D4BB" stroke="#89B48C"/>
+<text class="num" x="178.1" y="763">12</text>
+<text class="sym" x="224" y="799.1" text-anchor="middle" font-size="35.6" fill="#2E6C3D">女</text>
+<text class="nm" x="224" y="821.8" text-anchor="middle" font-size="12.1">女儿国国王</text>
+<text class="nt" x="224" y="843.4" text-anchor="middle" font-size="10.3">欲招唐僧为夫</text>
+</g>
+<g class="tile" data-group="1"><title>13 寇 · 寇员外 · 发愿斋僧一万 · 人间</title>
+<rect x="170" y="860.8" width="108" height="108" rx="7.6" fill="#C4D4BB" stroke="#89B48C"/>
+<text class="num" x="178.1" y="877">13</text>
+<text class="sym" x="224" y="913.1" text-anchor="middle" font-size="35.6" fill="#2E6C3D">寇</text>
+<text class="nm" x="224" y="935.8" text-anchor="middle" font-size="12.1">寇员外</text>
+<text class="nt" x="224" y="957.4" text-anchor="middle" font-size="10.3">发愿斋僧一万</text>
+</g>
+<g class="tile" data-group="2"><title>14 藏 · 地藏王菩萨 · 幽冥教主 · 地府</title>
+<rect x="284" y="518.8" width="108" height="108" rx="7.6" fill="#DAD3C6" stroke="#B9B2A5"/>
+<text class="num" x="292.1" y="535">14</text>
+<text class="sym" x="338" y="571.1" text-anchor="middle" font-size="35.6" fill="#70695F">藏</text>
+<text class="nm" x="338" y="593.8" text-anchor="middle" font-size="12.1">地藏王菩萨</text>
+<text class="nt" x="338" y="615.4" text-anchor="middle" font-size="10.3">幽冥教主</text>
+</g>
+<g class="tile" data-group="2"><title>15 冥 · 十代冥王 · 生死簿被勾 · 地府</title>
+<rect x="284" y="632.8" width="108" height="108" rx="7.6" fill="#DAD3C6" stroke="#B9B2A5"/>
+<text class="num" x="292.1" y="649">15</text>
+<text class="sym" x="338" y="685.1" text-anchor="middle" font-size="35.6" fill="#70695F">冥</text>
+<text class="nm" x="338" y="707.8" text-anchor="middle" font-size="12.1">十代冥王</text>
+<text class="nt" x="338" y="729.4" text-anchor="middle" font-size="10.3">生死簿被勾</text>
+</g>
+<g class="tile" data-group="2"><title>16 判 · 崔判官 · 为唐太宗添寿 · 地府</title>
+<rect x="284" y="746.8" width="108" height="108" rx="7.6" fill="#DAD3C6" stroke="#B9B2A5"/>
+<text class="num" x="292.1" y="763">16</text>
+<text class="sym" x="338" y="799.1" text-anchor="middle" font-size="35.6" fill="#70695F">判</text>
+<text class="nm" x="338" y="821.8" text-anchor="middle" font-size="12.1">崔判官</text>
+<text class="nt" x="338" y="843.4" text-anchor="middle" font-size="10.3">为唐太宗添寿</text>
+</g>
+<g class="tile" data-group="2"><title>17 谛 · 谛听 · 听出真假猴王 · 地府</title>
+<rect x="284" y="860.8" width="108" height="108" rx="7.6" fill="#DAD3C6" stroke="#B9B2A5"/>
+<text class="num" x="292.1" y="877">17</text>
+<text class="sym" x="338" y="913.1" text-anchor="middle" font-size="35.6" fill="#70695F">谛</text>
+<text class="nm" x="338" y="935.8" text-anchor="middle" font-size="12.1">谛听</text>
+<text class="nt" x="338" y="957.4" text-anchor="middle" font-size="10.3">听出真假猴王</text>
+</g>
+<g class="tile" data-group="3"><title>18 东 · 东海龙王 · 敖广·金箍棒出处 · 龙宫</title>
+<rect x="398" y="518.8" width="108" height="108" rx="7.6" fill="#BDD7CB" stroke="#7ABAAF"/>
+<text class="num" x="406.1" y="535">18</text>
+<text class="sym" x="452" y="571.1" text-anchor="middle" font-size="35.6" fill="#1A736C">东</text>
+<text class="nm" x="452" y="593.8" text-anchor="middle" font-size="12.1">东海龙王</text>
+<text class="nt" x="452" y="615.4" text-anchor="middle" font-size="10.3">敖广·金箍棒出处</text>
+</g>
+<g class="tile" data-group="3"><title>19 南 · 南海龙王 · 敖钦·送紫金冠 · 龙宫</title>
+<rect x="398" y="632.8" width="108" height="108" rx="7.6" fill="#BDD7CB" stroke="#7ABAAF"/>
+<text class="num" x="406.1" y="649">19</text>
+<text class="sym" x="452" y="685.1" text-anchor="middle" font-size="35.6" fill="#1A736C">南</text>
+<text class="nm" x="452" y="707.8" text-anchor="middle" font-size="12.1">南海龙王</text>
+<text class="nt" x="452" y="729.4" text-anchor="middle" font-size="10.3">敖钦·送紫金冠</text>
+</g>
+<g class="tile" data-group="3"><title>20 西 · 西海龙王 · 敖闰·白龙马之父 · 龙宫</title>
+<rect x="398" y="746.8" width="108" height="108" rx="7.6" fill="#BDD7CB" stroke="#7ABAAF"/>
+<text class="num" x="406.1" y="763">20</text>
+<text class="sym" x="452" y="799.1" text-anchor="middle" font-size="35.6" fill="#1A736C">西</text>
+<text class="nm" x="452" y="821.8" text-anchor="middle" font-size="12.1">西海龙王</text>
+<text class="nt" x="452" y="843.4" text-anchor="middle" font-size="10.3">敖闰·白龙马之父</text>
+</g>
+<g class="tile" data-group="3"><title>21 北 · 北海龙王 · 敖顺·送步云履 · 龙宫</title>
+<rect x="398" y="860.8" width="108" height="108" rx="7.6" fill="#BDD7CB" stroke="#7ABAAF"/>
+<text class="num" x="406.1" y="877">21</text>
+<text class="sym" x="452" y="913.1" text-anchor="middle" font-size="35.6" fill="#1A736C">北</text>
+<text class="nm" x="452" y="935.8" text-anchor="middle" font-size="12.1">北海龙王</text>
+<text class="nt" x="452" y="957.4" text-anchor="middle" font-size="10.3">敖顺·送步云履</text>
+</g>
+<g class="tile" data-group="3"><title>22 泾 · 泾河龙王 · 刻减雨数被斩 · 龙宫</title>
+<rect x="512" y="518.8" width="108" height="108" rx="7.6" fill="#BDD7CB" stroke="#7ABAAF"/>
+<text class="num" x="520.1" y="535">22</text>
+<text class="sym" x="566" y="571.1" text-anchor="middle" font-size="35.6" fill="#1A736C">泾</text>
+<text class="nm" x="566" y="593.8" text-anchor="middle" font-size="12.1">泾河龙王</text>
+<text class="nt" x="566" y="615.4" text-anchor="middle" font-size="10.3">刻减雨数被斩</text>
+</g>
+<g class="tile" data-group="3"><title>23 鼍 · 小鼍龙 · 泾河龙王第九子 · 龙宫</title>
+<rect x="512" y="632.8" width="108" height="108" rx="7.6" fill="#BDD7CB" stroke="#7ABAAF"/>
+<text class="num" x="520.1" y="649">23</text>
+<text class="sym" x="566" y="685.1" text-anchor="middle" font-size="35.6" fill="#1A736C">鼍</text>
+<text class="nm" x="566" y="707.8" text-anchor="middle" font-size="12.1">小鼍龙</text>
+<text class="nt" x="566" y="729.4" text-anchor="middle" font-size="10.3">泾河龙王第九子</text>
+</g>
+<g class="tile" data-group="3"><title>24 昂 · 摩昂太子 · 擒拿小鼍龙 · 龙宫</title>
+<rect x="512" y="746.8" width="108" height="108" rx="7.6" fill="#BDD7CB" stroke="#7ABAAF"/>
+<text class="num" x="520.1" y="763">24</text>
+<text class="sym" x="566" y="799.1" text-anchor="middle" font-size="35.6" fill="#1A736C">昂</text>
+<text class="nm" x="566" y="821.8" text-anchor="middle" font-size="12.1">摩昂太子</text>
+<text class="nt" x="566" y="843.4" text-anchor="middle" font-size="10.3">擒拿小鼍龙</text>
+</g>
+<g class="tile" data-group="3"><title>25 万 · 万圣龙王 · 九头虫的岳父 · 龙宫</title>
+<rect x="512" y="860.8" width="108" height="108" rx="7.6" fill="#BDD7CB" stroke="#7ABAAF"/>
+<text class="num" x="520.1" y="877">25</text>
+<text class="sym" x="566" y="913.1" text-anchor="middle" font-size="35.6" fill="#1A736C">万</text>
+<text class="nm" x="566" y="935.8" text-anchor="middle" font-size="12.1">万圣龙王</text>
+<text class="nt" x="566" y="957.4" text-anchor="middle" font-size="10.3">九头虫的岳父</text>
+</g>
+<g class="tile" data-group="4"><title>26 玉 · 玉皇大帝 · 坐镇灵霄宝殿 · 天庭</title>
+<rect x="626" y="518.8" width="108" height="108" rx="7.6" fill="#D8C4D4" stroke="#B78FC3"/>
+<text class="num" x="634.1" y="535">26</text>
+<text class="sym" x="680" y="571.1" text-anchor="middle" font-size="35.6" fill="#6C3B88">玉</text>
+<text class="nm" x="680" y="593.8" text-anchor="middle" font-size="12.1">玉皇大帝</text>
+<text class="nt" x="680" y="615.4" text-anchor="middle" font-size="10.3">坐镇灵霄宝殿</text>
+</g>
+<g class="tile" data-group="4"><title>27 母 · 王母娘娘 · 设蟠桃胜会 · 天庭</title>
+<rect x="626" y="632.8" width="108" height="108" rx="7.6" fill="#D8C4D4" stroke="#B78FC3"/>
+<text class="num" x="634.1" y="649">27</text>
+<text class="sym" x="680" y="685.1" text-anchor="middle" font-size="35.6" fill="#6C3B88">母</text>
+<text class="nm" x="680" y="707.8" text-anchor="middle" font-size="12.1">王母娘娘</text>
+<text class="nt" x="680" y="729.4" text-anchor="middle" font-size="10.3">设蟠桃胜会</text>
+</g>
+<g class="tile" data-group="4"><title>28 老 · 太上老君 · 八卦炉炼大圣 · 天庭</title>
+<rect x="626" y="746.8" width="108" height="108" rx="7.6" fill="#D8C4D4" stroke="#B78FC3"/>
+<text class="num" x="634.1" y="763">28</text>
+<text class="sym" x="680" y="799.1" text-anchor="middle" font-size="35.6" fill="#6C3B88">老</text>
+<text class="nm" x="680" y="821.8" text-anchor="middle" font-size="12.1">太上老君</text>
+<text class="nt" x="680" y="843.4" text-anchor="middle" font-size="10.3">八卦炉炼大圣</text>
+</g>
+<g class="tile" data-group="4"><title>29 白 · 太白金星 · 两度招安大圣 · 天庭</title>
+<rect x="626" y="860.8" width="108" height="108" rx="7.6" fill="#D8C4D4" stroke="#B78FC3"/>
+<text class="num" x="634.1" y="877">29</text>
+<text class="sym" x="680" y="913.1" text-anchor="middle" font-size="35.6" fill="#6C3B88">白</text>
+<text class="nm" x="680" y="935.8" text-anchor="middle" font-size="12.1">太白金星</text>
+<text class="nt" x="680" y="957.4" text-anchor="middle" font-size="10.3">两度招安大圣</text>
+</g>
+<g class="tile" data-group="4"><title>30 塔 · 托塔李天王 · 降魔大元帅 · 天庭</title>
+<rect x="740" y="518.8" width="108" height="108" rx="7.6" fill="#D8C4D4" stroke="#B78FC3"/>
+<text class="num" x="748.1" y="535">30</text>
+<text class="sym" x="794" y="571.1" text-anchor="middle" font-size="35.6" fill="#6C3B88">塔</text>
+<text class="nm" x="794" y="593.8" text-anchor="middle" font-size="12.1">托塔李天王</text>
+<text class="nt" x="794" y="615.4" text-anchor="middle" font-size="10.3">降魔大元帅</text>
+</g>
+<g class="tile" data-group="4"><title>31 吒 · 哪吒三太子 · 三坛海会大神 · 天庭</title>
+<rect x="740" y="632.8" width="108" height="108" rx="7.6" fill="#D8C4D4" stroke="#B78FC3"/>
+<text class="num" x="748.1" y="649">31</text>
+<text class="sym" x="794" y="685.1" text-anchor="middle" font-size="35.6" fill="#6C3B88">吒</text>
+<text class="nm" x="794" y="707.8" text-anchor="middle" font-size="12.1">哪吒三太子</text>
+<text class="nt" x="794" y="729.4" text-anchor="middle" font-size="10.3">三坛海会大神</text>
+</g>
+<g class="tile" data-group="4"><title>32 郎 · 二郎真君 · 小圣施威降大圣 · 天庭</title>
+<rect x="740" y="746.8" width="108" height="108" rx="7.6" fill="#D8C4D4" stroke="#B78FC3"/>
+<text class="num" x="748.1" y="763">32</text>
+<text class="sym" x="794" y="799.1" text-anchor="middle" font-size="35.6" fill="#6C3B88">郎</text>
+<text class="nm" x="794" y="821.8" text-anchor="middle" font-size="12.1">二郎真君</text>
+<text class="nt" x="794" y="843.4" text-anchor="middle" font-size="10.3">小圣施威降大圣</text>
+</g>
+<g class="tile" data-group="4"><title>33 巨 · 巨灵神 · 征花果山先锋 · 天庭</title>
+<rect x="740" y="860.8" width="108" height="108" rx="7.6" fill="#D8C4D4" stroke="#B78FC3"/>
+<text class="num" x="748.1" y="877">33</text>
+<text class="sym" x="794" y="913.1" text-anchor="middle" font-size="35.6" fill="#6C3B88">巨</text>
+<text class="nm" x="794" y="935.8" text-anchor="middle" font-size="12.1">巨灵神</text>
+<text class="nt" x="794" y="957.4" text-anchor="middle" font-size="10.3">征花果山先锋</text>
+</g>
+<g class="tile" data-group="4"><title>34 眼 · 千里眼 · 望见石猴金光 · 天庭</title>
+<rect x="854" y="518.8" width="108" height="108" rx="7.6" fill="#D8C4D4" stroke="#B78FC3"/>
+<text class="num" x="862.1" y="535">34</text>
+<text class="sym" x="908" y="571.1" text-anchor="middle" font-size="35.6" fill="#6C3B88">眼</text>
+<text class="nm" x="908" y="593.8" text-anchor="middle" font-size="12.1">千里眼</text>
+<text class="nt" x="908" y="615.4" text-anchor="middle" font-size="10.3">望见石猴金光</text>
+</g>
+<g class="tile" data-group="4"><title>35 昴 · 昴日星官 · 啼死蝎子精 · 天庭</title>
+<rect x="854" y="632.8" width="108" height="108" rx="7.6" fill="#D8C4D4" stroke="#B78FC3"/>
+<text class="num" x="862.1" y="649">35</text>
+<text class="sym" x="908" y="685.1" text-anchor="middle" font-size="35.6" fill="#6C3B88">昴</text>
+<text class="nm" x="908" y="707.8" text-anchor="middle" font-size="12.1">昴日星官</text>
+<text class="nt" x="908" y="729.4" text-anchor="middle" font-size="10.3">啼死蝎子精</text>
+</g>
+<g class="tile" data-group="4"><title>36 祖 · 须菩提祖师 · 传悟空七十二变 · 天庭</title>
+<rect x="854" y="746.8" width="108" height="108" rx="7.6" fill="#D8C4D4" stroke="#B78FC3"/>
+<text class="num" x="862.1" y="763">36</text>
+<text class="sym" x="908" y="799.1" text-anchor="middle" font-size="35.6" fill="#6C3B88">祖</text>
+<text class="nm" x="908" y="821.8" text-anchor="middle" font-size="12.1">须菩提祖师</text>
+<text class="nt" x="908" y="843.4" text-anchor="middle" font-size="10.3">传悟空七十二变</text>
+</g>
+<g class="tile" data-group="4"><title>37 镇 · 镇元大仙 · 五庄观人参果 · 天庭</title>
+<rect x="854" y="860.8" width="108" height="108" rx="7.6" fill="#D8C4D4" stroke="#B78FC3"/>
+<text class="num" x="862.1" y="877">37</text>
+<text class="sym" x="908" y="913.1" text-anchor="middle" font-size="35.6" fill="#6C3B88">镇</text>
+<text class="nm" x="908" y="935.8" text-anchor="middle" font-size="12.1">镇元大仙</text>
+<text class="nt" x="908" y="957.4" text-anchor="middle" font-size="10.3">五庄观人参果</text>
+</g>
+<g class="tile" data-group="5"><title>38 佛 · 如来佛祖 · 五指化五行山 · 灵山</title>
+<rect x="968" y="518.8" width="108" height="108" rx="7.6" fill="#E7D8AA" stroke="#D8BD67"/>
+<text class="num" x="976.1" y="535">38</text>
+<text class="sym" x="1022" y="571.1" text-anchor="middle" font-size="35.6" fill="#98780B">佛</text>
+<text class="nm" x="1022" y="593.8" text-anchor="middle" font-size="12.1">如来佛祖</text>
+<text class="nt" x="1022" y="615.4" text-anchor="middle" font-size="10.3">五指化五行山</text>
+</g>
+<g class="tile" data-group="5"><title>39 观 · 观音菩萨 · 授唐僧紧箍咒 · 灵山</title>
+<rect x="968" y="632.8" width="108" height="108" rx="7.6" fill="#E7D8AA" stroke="#D8BD67"/>
+<text class="num" x="976.1" y="649">39</text>
+<text class="sym" x="1022" y="685.1" text-anchor="middle" font-size="35.6" fill="#98780B">观</text>
+<text class="nm" x="1022" y="707.8" text-anchor="middle" font-size="12.1">观音菩萨</text>
+<text class="nt" x="1022" y="729.4" text-anchor="middle" font-size="10.3">授唐僧紧箍咒</text>
+</g>
+<g class="tile" data-group="5"><title>40 灯 · 燃灯古佛 · 令白雄尊者夺经 · 灵山</title>
+<rect x="968" y="746.8" width="108" height="108" rx="7.6" fill="#E7D8AA" stroke="#D8BD67"/>
+<text class="num" x="976.1" y="763">40</text>
+<text class="sym" x="1022" y="799.1" text-anchor="middle" font-size="35.6" fill="#98780B">灯</text>
+<text class="nm" x="1022" y="821.8" text-anchor="middle" font-size="12.1">燃灯古佛</text>
+<text class="nt" x="1022" y="843.4" text-anchor="middle" font-size="10.3">令白雄尊者夺经</text>
+</g>
+<g class="tile" data-group="5"><title>41 弥 · 弥勒佛 · 人种袋的主人 · 灵山</title>
+<rect x="968" y="860.8" width="108" height="108" rx="7.6" fill="#E7D8AA" stroke="#D8BD67"/>
+<text class="num" x="976.1" y="877">41</text>
+<text class="sym" x="1022" y="913.1" text-anchor="middle" font-size="35.6" fill="#98780B">弥</text>
+<text class="nm" x="1022" y="935.8" text-anchor="middle" font-size="12.1">弥勒佛</text>
+<text class="nt" x="1022" y="957.4" text-anchor="middle" font-size="10.3">人种袋的主人</text>
+</g>
+<g class="tile" data-group="5"><title>42 文 · 文殊菩萨 · 坐骑青狮下界 · 灵山</title>
+<rect x="1082" y="518.8" width="108" height="108" rx="7.6" fill="#E7D8AA" stroke="#D8BD67"/>
+<text class="num" x="1090.1" y="535">42</text>
+<text class="sym" x="1136" y="571.1" text-anchor="middle" font-size="35.6" fill="#98780B">文</text>
+<text class="nm" x="1136" y="593.8" text-anchor="middle" font-size="12.1">文殊菩萨</text>
+<text class="nt" x="1136" y="615.4" text-anchor="middle" font-size="10.3">坐骑青狮下界</text>
+</g>
+<g class="tile" data-group="5"><title>43 普 · 普贤菩萨 · 坐骑白象下界 · 灵山</title>
+<rect x="1082" y="632.8" width="108" height="108" rx="7.6" fill="#E7D8AA" stroke="#D8BD67"/>
+<text class="num" x="1090.1" y="649">43</text>
+<text class="sym" x="1136" y="685.1" text-anchor="middle" font-size="35.6" fill="#98780B">普</text>
+<text class="nm" x="1136" y="707.8" text-anchor="middle" font-size="12.1">普贤菩萨</text>
+<text class="nt" x="1136" y="729.4" text-anchor="middle" font-size="10.3">坐骑白象下界</text>
+</g>
+<g class="tile" data-group="5"><title>44 吉 · 灵吉菩萨 · 飞龙杖擒黄风怪 · 灵山</title>
+<rect x="1082" y="746.8" width="108" height="108" rx="7.6" fill="#E7D8AA" stroke="#D8BD67"/>
+<text class="num" x="1090.1" y="763">44</text>
+<text class="sym" x="1136" y="799.1" text-anchor="middle" font-size="35.6" fill="#98780B">吉</text>
+<text class="nm" x="1136" y="821.8" text-anchor="middle" font-size="12.1">灵吉菩萨</text>
+<text class="nt" x="1136" y="843.4" text-anchor="middle" font-size="10.3">飞龙杖擒黄风怪</text>
+</g>
+<g class="tile" data-group="5"><title>45 傩 · 阿傩 · 传经索要人事 · 灵山</title>
+<rect x="1082" y="860.8" width="108" height="108" rx="7.6" fill="#E7D8AA" stroke="#D8BD67"/>
+<text class="num" x="1090.1" y="877">45</text>
+<text class="sym" x="1136" y="913.1" text-anchor="middle" font-size="35.6" fill="#98780B">傩</text>
+<text class="nm" x="1136" y="935.8" text-anchor="middle" font-size="12.1">阿傩</text>
+<text class="nt" x="1136" y="957.4" text-anchor="middle" font-size="10.3">传经索要人事</text>
+</g>
+<g class="tile" data-group="6"><title>46 袍 · 黄袍怪 · 奎木狼下界 · 有后台的妖</title>
+<rect x="1196" y="290.8" width="108" height="108" rx="7.6" fill="#C1CBD4" stroke="#819FC5"/>
+<text class="num" x="1204.1" y="307">46</text>
+<text class="sym" x="1250" y="343.1" text-anchor="middle" font-size="35.6" fill="#245089">袍</text>
+<text class="nm" x="1250" y="365.8" text-anchor="middle" font-size="12.1">黄袍怪</text>
+<text class="nt" x="1250" y="387.4" text-anchor="middle" font-size="10.3">奎木狼下界</text>
+</g>
+<g class="tile" data-group="6"><title>47 金 · 金角大王 · 老君看金炉童子 · 有后台的妖</title>
+<rect x="1196" y="404.8" width="108" height="108" rx="7.6" fill="#C1CBD4" stroke="#819FC5"/>
+<text class="num" x="1204.1" y="421">47</text>
+<text class="sym" x="1250" y="457.1" text-anchor="middle" font-size="35.6" fill="#245089">金</text>
+<text class="nm" x="1250" y="479.8" text-anchor="middle" font-size="12.1">金角大王</text>
+<text class="nt" x="1250" y="501.4" text-anchor="middle" font-size="10.3">老君看金炉童子</text>
+</g>
+<g class="tile" data-group="6"><title>48 银 · 银角大王 · 老君看银炉童子 · 有后台的妖</title>
+<rect x="1196" y="518.8" width="108" height="108" rx="7.6" fill="#C1CBD4" stroke="#819FC5"/>
+<text class="num" x="1204.1" y="535">48</text>
+<text class="sym" x="1250" y="571.1" text-anchor="middle" font-size="35.6" fill="#245089">银</text>
+<text class="nm" x="1250" y="593.8" text-anchor="middle" font-size="12.1">银角大王</text>
+<text class="nt" x="1250" y="615.4" text-anchor="middle" font-size="10.3">老君看银炉童子</text>
+</g>
+<g class="tile" data-group="6"><title>49 红 · 红孩儿 · 后为善财童子 · 有后台的妖</title>
+<rect x="1196" y="632.8" width="108" height="108" rx="7.6" fill="#C1CBD4" stroke="#819FC5"/>
+<text class="num" x="1204.1" y="649">49</text>
+<text class="sym" x="1250" y="685.1" text-anchor="middle" font-size="35.6" fill="#245089">红</text>
+<text class="nm" x="1250" y="707.8" text-anchor="middle" font-size="12.1">红孩儿</text>
+<text class="nt" x="1250" y="729.4" text-anchor="middle" font-size="10.3">后为善财童子</text>
+</g>
+<g class="tile" data-group="6"><title>50 灵 · 灵感大王 · 观音池中金鱼 · 有后台的妖</title>
+<rect x="1196" y="746.8" width="108" height="108" rx="7.6" fill="#C1CBD4" stroke="#819FC5"/>
+<text class="num" x="1204.1" y="763">50</text>
+<text class="sym" x="1250" y="799.1" text-anchor="middle" font-size="35.6" fill="#245089">灵</text>
+<text class="nm" x="1250" y="821.8" text-anchor="middle" font-size="12.1">灵感大王</text>
+<text class="nt" x="1250" y="843.4" text-anchor="middle" font-size="10.3">观音池中金鱼</text>
+</g>
+<g class="tile" data-group="6"><title>51 兕 · 独角兕大王 · 老君坐骑青牛 · 有后台的妖</title>
+<rect x="1196" y="860.8" width="108" height="108" rx="7.6" fill="#C1CBD4" stroke="#819FC5"/>
+<text class="num" x="1204.1" y="877">51</text>
+<text class="sym" x="1250" y="913.1" text-anchor="middle" font-size="35.6" fill="#245089">兕</text>
+<text class="nm" x="1250" y="935.8" text-anchor="middle" font-size="12.1">独角兕大王</text>
+<text class="nt" x="1250" y="957.4" text-anchor="middle" font-size="10.3">老君坐骑青牛</text>
+</g>
+<g class="tile" data-group="6"><title>52 眉 · 黄眉大王 · 弥勒司磬童儿 · 有后台的妖</title>
+<rect x="1310" y="290.8" width="108" height="108" rx="7.6" fill="#C1CBD4" stroke="#819FC5"/>
+<text class="num" x="1318.1" y="307">52</text>
+<text class="sym" x="1364" y="343.1" text-anchor="middle" font-size="35.6" fill="#245089">眉</text>
+<text class="nm" x="1364" y="365.8" text-anchor="middle" font-size="12.1">黄眉大王</text>
+<text class="nt" x="1364" y="387.4" text-anchor="middle" font-size="10.3">弥勒司磬童儿</text>
+</g>
+<g class="tile" data-group="6"><title>53 狮 · 青狮精 · 狮驼岭大大王 · 有后台的妖</title>
+<rect x="1310" y="404.8" width="108" height="108" rx="7.6" fill="#C1CBD4" stroke="#819FC5"/>
+<text class="num" x="1318.1" y="421">53</text>
+<text class="sym" x="1364" y="457.1" text-anchor="middle" font-size="35.6" fill="#245089">狮</text>
+<text class="nm" x="1364" y="479.8" text-anchor="middle" font-size="12.1">青狮精</text>
+<text class="nt" x="1364" y="501.4" text-anchor="middle" font-size="10.3">狮驼岭大大王</text>
+</g>
+<g class="tile" data-group="6"><title>54 象 · 白象精 · 狮驼岭二大王 · 有后台的妖</title>
+<rect x="1310" y="518.8" width="108" height="108" rx="7.6" fill="#C1CBD4" stroke="#819FC5"/>
+<text class="num" x="1318.1" y="535">54</text>
+<text class="sym" x="1364" y="571.1" text-anchor="middle" font-size="35.6" fill="#245089">象</text>
+<text class="nm" x="1364" y="593.8" text-anchor="middle" font-size="12.1">白象精</text>
+<text class="nt" x="1364" y="615.4" text-anchor="middle" font-size="10.3">狮驼岭二大王</text>
+</g>
+<g class="tile" data-group="6"><title>55 鹏 · 大鹏金翅雕 · 与如来沾亲 · 有后台的妖</title>
+<rect x="1310" y="632.8" width="108" height="108" rx="7.6" fill="#C1CBD4" stroke="#819FC5"/>
+<text class="num" x="1318.1" y="649">55</text>
+<text class="sym" x="1364" y="685.1" text-anchor="middle" font-size="35.6" fill="#245089">鹏</text>
+<text class="nm" x="1364" y="707.8" text-anchor="middle" font-size="12.1">大鹏金翅雕</text>
+<text class="nt" x="1364" y="729.4" text-anchor="middle" font-size="10.3">与如来沾亲</text>
+</g>
+<g class="tile" data-group="6"><title>56 鼠 · 老鼠精 · 李天王义女 · 有后台的妖</title>
+<rect x="1310" y="746.8" width="108" height="108" rx="7.6" fill="#C1CBD4" stroke="#819FC5"/>
+<text class="num" x="1318.1" y="763">56</text>
+<text class="sym" x="1364" y="799.1" text-anchor="middle" font-size="35.6" fill="#245089">鼠</text>
+<text class="nm" x="1364" y="821.8" text-anchor="middle" font-size="12.1">老鼠精</text>
+<text class="nt" x="1364" y="843.4" text-anchor="middle" font-size="10.3">李天王义女</text>
+</g>
+<g class="tile" data-group="6"><title>57 兔 · 玉兔精 · 广寒宫捣药玉兔 · 有后台的妖</title>
+<rect x="1310" y="860.8" width="108" height="108" rx="7.6" fill="#C1CBD4" stroke="#819FC5"/>
+<text class="num" x="1318.1" y="877">57</text>
+<text class="sym" x="1364" y="913.1" text-anchor="middle" font-size="35.6" fill="#245089">兔</text>
+<text class="nm" x="1364" y="935.8" text-anchor="middle" font-size="12.1">玉兔精</text>
+<text class="nt" x="1364" y="957.4" text-anchor="middle" font-size="10.3">广寒宫捣药玉兔</text>
+</g>
+<g class="tile" data-group="7"><title>58 混 · 混世魔王 · 悟空出师首战 · 没后台的妖</title>
+<rect x="1424" y="290.8" width="108" height="108" rx="7.6" fill="#E6BFB2" stroke="#D68478"/>
+<text class="num" x="1432.1" y="307">58</text>
+<text class="sym" x="1478" y="343.1" text-anchor="middle" font-size="35.6" fill="#962C22">混</text>
+<text class="nm" x="1478" y="365.8" text-anchor="middle" font-size="12.1">混世魔王</text>
+<text class="nt" x="1478" y="387.4" text-anchor="middle" font-size="10.3">悟空出师首战</text>
+</g>
+<g class="tile" data-group="7"><title>59 寅 · 寅将军 · 西行首遇之妖 · 没后台的妖</title>
+<rect x="1424" y="404.8" width="108" height="108" rx="7.6" fill="#E6BFB2" stroke="#D68478"/>
+<text class="num" x="1432.1" y="421">59</text>
+<text class="sym" x="1478" y="457.1" text-anchor="middle" font-size="35.6" fill="#962C22">寅</text>
+<text class="nm" x="1478" y="479.8" text-anchor="middle" font-size="12.1">寅将军</text>
+<text class="nt" x="1478" y="501.4" text-anchor="middle" font-size="10.3">西行首遇之妖</text>
+</g>
+<g class="tile" data-group="7"><title>60 骨 · 白骨夫人 · 三戏唐三藏 · 没后台的妖</title>
+<rect x="1424" y="518.8" width="108" height="108" rx="7.6" fill="#E6BFB2" stroke="#D68478"/>
+<text class="num" x="1432.1" y="535">60</text>
+<text class="sym" x="1478" y="571.1" text-anchor="middle" font-size="35.6" fill="#962C22">骨</text>
+<text class="nm" x="1478" y="593.8" text-anchor="middle" font-size="12.1">白骨夫人</text>
+<text class="nt" x="1478" y="615.4" text-anchor="middle" font-size="10.3">三戏唐三藏</text>
+</g>
+<g class="tile" data-group="7"><title>61 虎 · 虎力大仙 · 赌砍头丧命 · 没后台的妖</title>
+<rect x="1424" y="632.8" width="108" height="108" rx="7.6" fill="#E6BFB2" stroke="#D68478"/>
+<text class="num" x="1432.1" y="649">61</text>
+<text class="sym" x="1478" y="685.1" text-anchor="middle" font-size="35.6" fill="#962C22">虎</text>
+<text class="nm" x="1478" y="707.8" text-anchor="middle" font-size="12.1">虎力大仙</text>
+<text class="nt" x="1478" y="729.4" text-anchor="middle" font-size="10.3">赌砍头丧命</text>
+</g>
+<g class="tile" data-group="7"><title>62 鹿 · 鹿力大仙 · 赌剖腹剜心 · 没后台的妖</title>
+<rect x="1424" y="746.8" width="108" height="108" rx="7.6" fill="#E6BFB2" stroke="#D68478"/>
+<text class="num" x="1432.1" y="763">62</text>
+<text class="sym" x="1478" y="799.1" text-anchor="middle" font-size="35.6" fill="#962C22">鹿</text>
+<text class="nm" x="1478" y="821.8" text-anchor="middle" font-size="12.1">鹿力大仙</text>
+<text class="nt" x="1478" y="843.4" text-anchor="middle" font-size="10.3">赌剖腹剜心</text>
+</g>
+<g class="tile" data-group="7"><title>63 羊 · 羊力大仙 · 赌下滚油锅 · 没后台的妖</title>
+<rect x="1424" y="860.8" width="108" height="108" rx="7.6" fill="#E6BFB2" stroke="#D68478"/>
+<text class="num" x="1432.1" y="877">63</text>
+<text class="sym" x="1478" y="913.1" text-anchor="middle" font-size="35.6" fill="#962C22">羊</text>
+<text class="nm" x="1478" y="935.8" text-anchor="middle" font-size="12.1">羊力大仙</text>
+<text class="nt" x="1478" y="957.4" text-anchor="middle" font-size="10.3">赌下滚油锅</text>
+</g>
+<g class="tile" data-group="7"><title>64 蝎 · 蝎子精 · 曾蜇伤如来 · 没后台的妖</title>
+<rect x="1538" y="176.8" width="108" height="108" rx="7.6" fill="#E6BFB2" stroke="#D68478"/>
+<text class="num" x="1546.1" y="193">64</text>
+<text class="sym" x="1592" y="229.1" text-anchor="middle" font-size="35.6" fill="#962C22">蝎</text>
+<text class="nm" x="1592" y="251.8" text-anchor="middle" font-size="12.1">蝎子精</text>
+<text class="nt" x="1592" y="273.4" text-anchor="middle" font-size="10.3">曾蜇伤如来</text>
+</g>
+<g class="tile" data-group="7"><title>65 猕 · 六耳猕猴 · 真假美猴王 · 没后台的妖</title>
+<rect x="1538" y="290.8" width="108" height="108" rx="7.6" fill="#E6BFB2" stroke="#D68478"/>
+<text class="num" x="1546.1" y="307">65</text>
+<text class="sym" x="1592" y="343.1" text-anchor="middle" font-size="35.6" fill="#962C22">猕</text>
+<text class="nm" x="1592" y="365.8" text-anchor="middle" font-size="12.1">六耳猕猴</text>
+<text class="nt" x="1592" y="387.4" text-anchor="middle" font-size="10.3">真假美猴王</text>
+</g>
+<g class="tile" data-group="7"><title>66 牛 · 牛魔王 · 平天大圣 · 没后台的妖</title>
+<rect x="1538" y="404.8" width="108" height="108" rx="7.6" fill="#E6BFB2" stroke="#D68478"/>
+<text class="num" x="1546.1" y="421">66</text>
+<text class="sym" x="1592" y="457.1" text-anchor="middle" font-size="35.6" fill="#962C22">牛</text>
+<text class="nm" x="1592" y="479.8" text-anchor="middle" font-size="12.1">牛魔王</text>
+<text class="nt" x="1592" y="501.4" text-anchor="middle" font-size="10.3">平天大圣</text>
+</g>
+<g class="tile" data-group="7"><title>67 扇 · 铁扇公主 · 芭蕉扇主人 · 没后台的妖</title>
+<rect x="1538" y="518.8" width="108" height="108" rx="7.6" fill="#E6BFB2" stroke="#D68478"/>
+<text class="num" x="1546.1" y="535">67</text>
+<text class="sym" x="1592" y="571.1" text-anchor="middle" font-size="35.6" fill="#962C22">扇</text>
+<text class="nm" x="1592" y="593.8" text-anchor="middle" font-size="12.1">铁扇公主</text>
+<text class="nt" x="1592" y="615.4" text-anchor="middle" font-size="10.3">芭蕉扇主人</text>
+</g>
+<g class="tile" data-group="7"><title>68 虫 · 九头虫 · 盗祭赛国舍利 · 没后台的妖</title>
+<rect x="1538" y="632.8" width="108" height="108" rx="7.6" fill="#E6BFB2" stroke="#D68478"/>
+<text class="num" x="1546.1" y="649">68</text>
+<text class="sym" x="1592" y="685.1" text-anchor="middle" font-size="35.6" fill="#962C22">虫</text>
+<text class="nm" x="1592" y="707.8" text-anchor="middle" font-size="12.1">九头虫</text>
+<text class="nt" x="1592" y="729.4" text-anchor="middle" font-size="10.3">盗祭赛国舍利</text>
+</g>
+<g class="tile" data-group="7"><title>69 蛛 · 蜘蛛精 · 盘丝洞七姐妹 · 没后台的妖</title>
+<rect x="1538" y="746.8" width="108" height="108" rx="7.6" fill="#E6BFB2" stroke="#D68478"/>
+<text class="num" x="1546.1" y="763">69</text>
+<text class="sym" x="1592" y="799.1" text-anchor="middle" font-size="35.6" fill="#962C22">蛛</text>
+<text class="nm" x="1592" y="821.8" text-anchor="middle" font-size="12.1">蜘蛛精</text>
+<text class="nt" x="1592" y="843.4" text-anchor="middle" font-size="10.3">盘丝洞七姐妹</text>
+</g>
+<g class="tile" data-group="7"><title>70 黄 · 黄狮精 · 虚设钉钯宴 · 没后台的妖</title>
+<rect x="1538" y="860.8" width="108" height="108" rx="7.6" fill="#E6BFB2" stroke="#D68478"/>
+<text class="num" x="1546.1" y="877">70</text>
+<text class="sym" x="1592" y="913.1" text-anchor="middle" font-size="35.6" fill="#962C22">黄</text>
+<text class="nm" x="1592" y="935.8" text-anchor="middle" font-size="12.1">黄狮精</text>
+<text class="nt" x="1592" y="957.4" text-anchor="middle" font-size="10.3">虚设钉钯宴</text>
+</g>
+</g>
+<g class="key">
+<g class="tile keytile" data-group="0"><title>1 悟 · 孙悟空 · 齐天大圣 · 取经五众</title>
+<rect x="968" y="391.8" width="108" height="108" rx="7.6" fill="#EBCFAE" stroke="#E0A86F"/>
+<text class="num" x="976.1" y="408">1</text>
+<text class="sym" x="1022" y="444.2" text-anchor="middle" font-size="35.6" fill="#A45C16">悟</text>
+<text class="nm" x="1022" y="466.9" text-anchor="middle" font-size="12.1">孙悟空</text>
+<text class="nt" x="1022" y="488.5" text-anchor="middle" font-size="10.3">齐天大圣</text>
+</g>
+<line x1="1079" y1="403.8" x2="1088.3" y2="403.8" stroke="#7C705F" stroke-width="1" opacity=".6"/>
+<text class="ft" x="1093.3" y="408" font-size="12">序号</text>
+<line x1="1079" y1="429.2" x2="1088.3" y2="429.2" stroke="#7C705F" stroke-width="1" opacity=".6"/>
+<text class="ft" x="1093.3" y="433.4" font-size="12">符号</text>
+<line x1="1079" y1="462.7" x2="1088.3" y2="462.7" stroke="#7C705F" stroke-width="1" opacity=".6"/>
+<text class="ft" x="1093.3" y="466.9" font-size="12">名称</text>
+<line x1="1079" y1="484.3" x2="1088.3" y2="484.3" stroke="#7C705F" stroke-width="1" opacity=".6"/>
+<text class="ft" x="1093.3" y="488.5" font-size="12">注释</text>
+</g>
+<g class="legend">
+<g class="lgi" data-group="0">
+<rect x="300.2" y="182.9" width="15.8" height="15.8" rx="3.5" fill="#EBCFAE" stroke="#E0A86F" stroke-width="1.5"/>
+<text class="lgn" x="324" y="196.4" font-size="15">取经五众</text>
+<text class="lgd" x="324" y="213.5" font-size="12">师徒四人与白龙马</text>
+</g>
+<g class="lgi" data-group="1">
+<rect x="437.2" y="182.9" width="15.8" height="15.8" rx="3.5" fill="#C4D4BB" stroke="#89B48C" stroke-width="1.5"/>
+<text class="lgn" x="461" y="196.4" font-size="15">人间</text>
+<text class="lgd" x="461" y="213.5" font-size="12">大唐君臣与沿途凡人</text>
+</g>
+<g class="lgi" data-group="2">
+<rect x="586.2" y="182.9" width="15.8" height="15.8" rx="3.5" fill="#DAD3C6" stroke="#B9B2A5" stroke-width="1.5"/>
+<text class="lgn" x="610" y="196.4" font-size="15">地府</text>
+<text class="lgd" x="610" y="213.5" font-size="12">掌管生死轮回</text>
+</g>
+<g class="lgi" data-group="3">
+<rect x="699.2" y="182.9" width="15.8" height="15.8" rx="3.5" fill="#BDD7CB" stroke="#7ABAAF" stroke-width="1.5"/>
+<text class="lgn" x="723" y="196.4" font-size="15">龙宫</text>
+<text class="lgd" x="723" y="213.5" font-size="12">四海龙王与江河龙族</text>
+</g>
+<g class="lgi" data-group="4">
+<rect x="300.2" y="237.3" width="15.8" height="15.8" rx="3.5" fill="#D8C4D4" stroke="#B78FC3" stroke-width="1.5"/>
+<text class="lgn" x="324" y="250.8" font-size="15">天庭</text>
+<text class="lgd" x="324" y="267.9" font-size="12">玉帝群臣与各路神仙</text>
+</g>
+<g class="lgi" data-group="5">
+<rect x="449.2" y="237.3" width="15.8" height="15.8" rx="3.5" fill="#E7D8AA" stroke="#D8BD67" stroke-width="1.5"/>
+<text class="lgn" x="473" y="250.8" font-size="15">灵山</text>
+<text class="lgd" x="473" y="267.9" font-size="12">如来与诸佛菩萨</text>
+</g>
+<g class="lgi" data-group="6">
+<rect x="574.2" y="237.3" width="15.8" height="15.8" rx="3.5" fill="#C1CBD4" stroke="#819FC5" stroke-width="1.5"/>
+<text class="lgn" x="598" y="250.8" font-size="15">有后台的妖</text>
+<text class="lgd" x="598" y="267.9" font-size="12">神佛门下，多被领回</text>
+</g>
+<g class="lgi" data-group="7">
+<rect x="723.2" y="237.3" width="15.8" height="15.8" rx="3.5" fill="#E6BFB2" stroke="#D68478" stroke-width="1.5"/>
+<text class="lgn" x="747" y="250.8" font-size="15">没后台的妖</text>
+<text class="lgd" x="747" y="267.9" font-size="12">无人撑腰，多被打死</text>
+</g>
+</g>
+<text class="ft" x="56" y="1032.8" font-size="12">据百回本《西游记》原著整理，符号取自人物名号</text>
+<text class="ft" x="1646" y="1032.8" font-size="12" text-anchor="end" opacity="0.8">用 periodic-anything 绘制</text>
+</svg>

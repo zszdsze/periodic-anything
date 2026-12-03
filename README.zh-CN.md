@@ -64,6 +64,12 @@ npx skills add zszdsze/periodic-anything
 
 <table>
   <tr>
+    <td><a href="examples/xiyouji.svg"><img src="examples/xiyouji.png" alt="西游记人物元素周期表：70 位人物分成 8 大阵营，左边是取经五众和人间，中间从地府、龙宫、天庭到灵山，右边是有后台的妖和没后台的妖。"></a></td>
+  </tr>
+  <tr>
+    <td><sub><b>什么故事都行。</b>西游记人物元素周期表：70 位人物、8 大阵营，符号取名字里的一个字（悟、唐、猪、沙，就像 氢、氦），妖怪按“有没有后台”分成两族。<a href="examples/xiyouji.ptable">源文件</a></sub></td>
+  </tr>
+  <tr>
     <td><a href="examples/ai-agents.svg"><img src="examples/ai-agents.png" alt="The Periodic Table of AI Agents：英文版，60 个元素，classic 主题。"></a></td>
   </tr>
   <tr>
@@ -154,20 +160,20 @@ key: 年份
 
 ```text
 periodic render <table.ptable> [-o out.svg|out.html|out.png] [--theme classic|night|paper] [--png]
-periodic check  <table.ptable> [--json] [--strict]
+periodic check  <table.ptable> [--map] [--json] [--strict]
 periodic png    <table.ptable> [-o out.png] [--scale 2]
 periodic new    ai|stack|course [--lang zh]
 periodic themes
 ```
 
-`periodic check` 是 AI 的反馈回路：符号重复、名称或注释会被格子边缘截断、分组为空或大小悬殊，它都会指出来，并告诉你怎么改。
+`periodic check` 是 AI 的反馈回路：符号重复、名称或注释会被格子边缘截断、分组为空或大小悬殊，它都会指出来，并告诉你怎么改。加上 `--map` 还会用字母把整张表画出来（每组一个字母，大写是这组的第一个元素），看不了图片的 AI 也知道每组落在哪里。
 
 ## 原理
 
 1. **解析。**`.ptable` 文件被解析成分组和元素。没写符号的元素会根据名称自动生成（多个单词取首字母，否则取前两个字母或首字母加后面的辅音），保证不重复。
 2. **选形状。**渲染器会搜索一个正好装下所有元素的周期表轮廓：左边两列高柱，中间一块矮一些、上方留出空缺，右边一块，最后是一整列。它会给每种行数和区块宽度的组合打分，看浪费了多少格子、比例离海报有多近。多出来的格子从中间区块的顶部去掉，就像真正的周期表那样逐级下沉。
 3. **填充。**元素按你书写的顺序一列一列填进去，所以每个分组都是一整条色带，相邻的分组也挨在一起。
-4. **排字。**名称一行放得下就一行，放不下就在最合适的空格处折成两行，再放不下就缩小字号。还是太长就截断，`check` 会提醒你。
+4. **排字。**名称一行放得下就一行，放不下就在最合适的位置折成两行（英文在空格处，中文在字与字之间），再放不下就缩小字号。还是太长就截断，`check` 会提醒你。
 5. **图例和说明格。**空缺够大时，图例和一个说明格（把第一个元素放大，标出每个位置的含义）放在空缺里，否则放在表格下方。
 6. **检查，再看一眼。**`check` 把问题翻译成直白的修改建议；技能会让 AI 渲染出 PNG、看一眼、再迭代。
 

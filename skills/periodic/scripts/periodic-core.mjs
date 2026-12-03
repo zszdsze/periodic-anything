@@ -7,7 +7,7 @@
 //
 // MIT License · https://github.com/zszdsze/periodic-anything
 
-export const VERSION = '0.1.0';
+export const VERSION = '0.2.0';
 
 /* ========================================================================== */
 /* Themes                                                                     */
@@ -31,8 +31,8 @@ export const THEMES = {
   },
   paper: {
     label: 'Paper', bg: '#F4EEE1', ink: '#2A2520', muted: '#7C705F', font: SANS, titleFont: SERIF,
-    tileMix: 0.78, borderMix: 0.45, symbolShade: 0.25, dark: false,
-    palette: { blue: '#2C5C8F', orange: '#C9741E', green: '#3E7B4F', red: '#B8352B', purple: '#6B4E8E', teal: '#2B8984', pink: '#B5577A', yellow: '#B8900F', brown: '#8A5A34', navy: '#263A5C', lime: '#6F8F33', grey: '#857B6E' },
+    tileMix: 0.74, borderMix: 0.42, symbolShade: 0.22, dark: false,
+    palette: { blue: '#2E66B0', orange: '#D2761C', green: '#3B8A4E', red: '#C0382C', purple: '#8A4BAE', teal: '#21948B', pink: '#C2557F', yellow: '#C39A0E', brown: '#8E5A2E', navy: '#2B3F75', lime: '#6F9A2C', grey: '#8F867A' },
   },
 };
 
@@ -150,7 +150,7 @@ function parseGroup(text, ln, diag) {
       const k = t.toLowerCase();
       if (COLOR_NAMES.includes(k) || k === 'gray') color = k === 'gray' ? 'grey' : k;
       else if (/^#[0-9a-f]{3}([0-9a-f]{3})?$/i.test(t)) color = t;
-      else diag('warn', 'token', `Unknown group option "${t}". Use a colour name or a hex code.`, ln);
+      else diag('warn', 'token', `Unknown group option "${t}". Use a colour (${COLOR_NAMES.join(', ')}) or a hex code like #2F6FDB.`, ln);
     }
     return ' ';
   });
@@ -181,7 +181,13 @@ function parseElement(text, ln, diag) {
   let m;
   if ((m = /^\[([^\]]{1,4})\]\s+(.+)$/u.exec(head))) { symbol = m[1].trim(); head = m[2]; explicitSymbol = true; } // [Sy] Name
   else if ((m = SYMBOL_RE.exec(head))) {
-    if (looksLikeSymbol(m[1], m[2])) { symbol = m[1]; head = m[2]; explicitSymbol = true; }
+    if (looksLikeSymbol(m[1], m[2])) {
+      symbol = m[1]; head = m[2]; explicitSymbol = true;
+      const cjk = /[\u3400-\u9fff]/u;
+      if (cjk.test(symbol) && [...symbol].length === 2 && cjk.test(head) && ![...symbol].some((c) => head.includes(c))) {
+        diag('info', 'symbol', `Read "${symbol}" as the symbol of "${head.split('|')[0].trim()}". If "${symbol} ${head.split('|')[0].trim()}" is one name, remove the space or give it a symbol first: "- ${[...symbol][0]} ${symbol}${head.split('|')[0].trim()}".`, ln);
+      }
+    }
     else maybeSymbol = { symbol: m[1], rest: m[2] };
   }
   const name = head.replace(/\\n/g, '\n').trim();
@@ -199,8 +205,10 @@ function symbolCandidates(name) {
   const add = (s) => { if (s && !out.includes(s)) out.push(s); };
   if (/^[㐀-鿿]/u.test(clean)) {
     const chars = [...clean].filter((c) => /[㐀-鿿]/u.test(c));
-    for (const c of chars) add(c);
+    const numeral = (c) => '一二三四五六七八九十百千万亿零两'.includes(c);
+    for (const c of chars) if (!numeral(c)) add(c);
     for (let i = 1; i < chars.length; i++) add(chars[0] + chars[i]);
+    for (const c of chars) add(c); // numerals last: 唐三藏 should not become 三
     return out;
   }
   const letters = clean.replace(/[^A-Za-z0-9 ]/g, ' ').trim();
@@ -327,7 +335,7 @@ export function layout(doc, opts = {}) {
     // no middle block: take it from the top of the right-hand block instead, left to right
     for (let i = 2 + s.m; i < 2 + s.m + s.p && waste > 0; i++) { cols[i].shift(); waste--; }
     cols.forEach((col, ci) => col.forEach((r) => cells.push({ c: ci, r })));
-    shape = { kind: 'periodic', C: cols.length, R: s.R, m: s.m, p: s.p };
+    shape = { kind: 'periodic', C: cols.length, R: s.R, m: s.m, p: s.p, heights: cols.map((col) => col.length) };
   }
   if (els.length > 150) warn('size', `${els.length} elements is a lot for one table (the real one has 118). Split it into two tables or merge minor elements.`);
   else if (els.length > 118) info('size', `${els.length} elements: more than the real periodic table's 118. Fine, but the tiles get small in previews.`);
@@ -349,7 +357,7 @@ export function layout(doc, opts = {}) {
   const tableW = shape.C * STEP - GAP, tableH = shape.R * STEP - GAP;
 
   /* ---------- tile text fitting ---------- */
-  const NAME_FS = T * 0.112, NOTE_FS = T * 0.088, SYM_FS = T * 0.33;
+  const NAME_FS = T * 0.112, NOTE_FS = T * (zhDoc(doc) ? 0.095 : 0.088), SYM_FS = T * 0.33;
   const inner = T - T * 0.1;
   for (const t of tiles) {
     const el = t.el;
@@ -357,10 +365,17 @@ export function layout(doc, opts = {}) {
     let fs = NAME_FS, lines = el.name.split('\n');
     const fits = (ls, f) => ls.every((s) => textWidth(s, f, true) <= inner);
     if (lines.length === 1 && !fits(lines, fs)) {
+      const splits = [];
       const words = el.name.split(' ');
+      for (let k = 1; k < words.length; k++) splits.push([words.slice(0, k).join(' '), words.slice(k).join(' ')]);
+      // Chinese has no spaces: break between characters (never inside a Latin word)
+      const chars = [...el.name];
+      for (let i = 1; i < chars.length; i++) {
+        if (chars[i - 1] === ' ' || chars[i] === ' ' || '·、，。：；！？）》」』'.includes(chars[i]) || '（《「『·'.includes(chars[i - 1])) continue;
+        if (/[\u3400-\u9fff]/u.test(chars[i - 1]) || /[\u3400-\u9fff]/u.test(chars[i])) splits.push([chars.slice(0, i).join(''), chars.slice(i).join('')]);
+      }
       let bestSplit = null;
-      for (let k = 1; k < words.length; k++) {
-        const a = words.slice(0, k).join(' '), b = words.slice(k).join(' ');
+      for (const [a, b] of splits) {
         const w = Math.max(textWidth(a, fs, true), textWidth(b, fs, true));
         if (!bestSplit || w < bestSplit.w) bestSplit = { w, ls: [a, b] };
       }
@@ -372,6 +387,7 @@ export function layout(doc, opts = {}) {
     let cut = false;
     lines = lines.map((s) => { if (textWidth(s, fs, true) <= inner) return s; cut = true; return ellipsize(s, fs, inner, true); });
     if (cut) warn('name', `The name "${el.name.replace(/\n/g, ' ')}" is too long for its tile and is cut off. Shorten it, or break it with \\n where it should wrap.`, el.ln);
+    else if (fs < NAME_FS * 0.85) info('name', `The name "${el.name.replace(/\n/g, ' ')}" is shrunk to ${Math.round((fs / NAME_FS) * 100)}% to fit its tile. A shorter name reads better.`, el.ln);
     t.name = { lines, fs };
     // note: one line under the name (dropped when the name takes two lines and there is no room)
     t.note = null;
@@ -426,7 +442,7 @@ export function layout(doc, opts = {}) {
       legendBox = { x: gx, y: gy, w: gw, h: gh, rows: placed.rows, inside: true };
       const legendRight = Math.max(...placed.rows.flat().map((it) => it.dx + it.w)) + gx;
       const clash = keyBox && placed.h > keyBox.y - gy - T * 0.15 && legendRight > keyBox.x - T * 0.2;
-      if (keyBox && !clash) key = { ...keyBox, labels: keyLabels, valueLabel, showValue: els.some((e) => e.value) };
+      if (keyBox && !clash) key = { ...keyBox, labels: keyLabels, valueLabel, showValue: els.some((e) => e.value), tile: Math.max(0, els.findIndex((e) => e.value)) };
     }
   }
   let belowH = 0;
@@ -462,7 +478,7 @@ function ellipsize(s, fs, max, bold = false) {
 }
 
 function flowItems(items, width, colGap, rowGap) {
-  const rows = [];
+  let rows = [];
   let row = [], x = 0;
   for (const it of items) {
     if (row.length && x + it.w > width) { rows.push(row); row = []; x = 0; }
@@ -470,6 +486,17 @@ function flowItems(items, width, colGap, rowGap) {
     x += it.w + colGap;
   }
   if (row.length) rows.push(row);
+  // same number of rows, but spread evenly (7 + 1 becomes 4 + 4) when that still fits
+  if (rows.length > 1) {
+    const per = Math.ceil(items.length / rows.length);
+    const even = [];
+    for (let i = 0; i < items.length; i += per) {
+      let dx = 0;
+      even.push(items.slice(i, i + per).map((it) => { const o = { ...it, dx }; dx += it.w + colGap; return o; }));
+    }
+    const rowW = (r) => r.reduce((sum, it) => sum + it.w, 0) + colGap * (r.length - 1);
+    if (even.length === rows.length && even.every((r) => rowW(r) <= width)) rows = even;
+  }
   let y = 0;
   for (const r of rows) { const h = Math.max(...r.map((it) => it.h)); r.forEach((it) => { it.dy = y; }); r.h = h; y += h + rowGap; }
   return { rows, h: Math.max(0, y - rowGap) };
@@ -498,7 +525,7 @@ export function docLang(doc) {
 export function lint(scene) {
   const out = [];
   const els = scene.doc.elements;
-  if (els.length && els.length < 12) out.push({ level: 'info', code: 'small', message: `Only ${els.length} elements. A periodic table reads best with 24 to 90.` });
+  if (els.length && els.length < 12) out.push({ level: 'info', code: 'small', message: `Only ${els.length} elements. A periodic table reads best with 30 to 90.` });
   const counts = scene.doc.groups.map((g) => g.elements.length).filter((n) => n > 0);
   if (counts.length > 1 && Math.max(...counts) > 6 * Math.min(...counts) && Math.min(...counts) < 3) {
     const small = scene.doc.groups.filter((g) => g.elements.length > 0 && g.elements.length < 3).map((g) => `"${g.name}"`);
@@ -548,7 +575,7 @@ export function renderSVG(scene, opts = {}) {
 
   // key: the first element again, with what each field means
   if (scene.key) {
-    const k = scene.key, t = scene.tiles[0];
+    const k = scene.key, t = scene.tiles[k.tile || 0];
     o.push('<g class="key">');
     drawTile(o, scene, t, k.x, k.y, S, true);
     const lx = k.x + S + S * 0.16;
@@ -627,7 +654,7 @@ export function renderHTML(scene, svg) {
 <title>${esc(title)}</title>
 <style>
   html,body{margin:0;height:100%;background:${T.bg};color:${T.ink};font-family:${T.font};}
-  #stage{position:fixed;inset:0;overflow:hidden;cursor:grab;touch-action:none;}
+  #stage{position:fixed;top:0;left:0;right:0;bottom:56px;overflow:hidden;cursor:grab;touch-action:none;}
   #stage.drag{cursor:grabbing;}
   #stage svg{width:100%;height:100%;display:block;}
   .ptable .lgi{cursor:pointer;}
@@ -686,6 +713,26 @@ export function renderHTML(scene, svg) {
 /* One call                                                                   */
 /* ========================================================================== */
 
+// The table as text, for agents that cannot look at the PNG: one letter per group,
+// a capital where each group starts, "." for the gap.
+export function textMap(scene) {
+  const { tiles, shape } = scene;
+  const C = Math.max(...tiles.map((t) => t.c)) + 1, R = Math.max(...tiles.map((t) => t.r)) + 1;
+  const grid = Array.from({ length: R }, () => Array(C).fill('.'));
+  const letter = (g) => 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'[g] || '#';
+  const seen = new Set();
+  for (const t of tiles) {
+    const g = t.el.group;
+    grid[t.r][t.c] = seen.has(g) ? letter(g).toLowerCase() : letter(g);
+    seen.add(g);
+  }
+  const groups = scene.doc.groups.map((g, i) => `${letter(i)} ${g.name} (${g.elements.length})`);
+  const lines = grid.map((row) => row.join(' '));
+  if (shape.heights) lines.push(`columns, left to right: ${shape.heights.join(' ')}`);
+  lines.push(groups.join(' · '));
+  return lines.join('\n');
+}
+
 export function compile(src, opts = {}) {
   const doc = parse(src);
   const errors = doc.diagnostics.filter((d) => d.level === 'error');
@@ -695,6 +742,7 @@ export function compile(src, opts = {}) {
   const scene = layout(doc, opts);
   const diagnostics = scene.diagnostics.concat(lint(scene));
   const svg = renderSVG(scene, opts);
-  const stats = { groups: doc.groups.length, elements: doc.elements.length, layout: scene.shape.kind, size: { width: scene.W, height: scene.H } };
+  const rows = Math.max(...scene.tiles.map((t) => t.r)) + 1, cols = Math.max(...scene.tiles.map((t) => t.c)) + 1;
+  const stats = { groups: doc.groups.length, elements: doc.elements.length, layout: scene.shape.kind, rows, cols, columns: scene.shape.heights || null, size: { width: scene.W, height: scene.H } };
   return { ok: true, diagnostics, svg, scene, stats };
 }

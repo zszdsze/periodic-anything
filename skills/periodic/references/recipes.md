@@ -34,4 +34,4 @@ What the groups and elements stand for in different kinds of tables. `periodic n
 - Names: the word people search for, 1 to 3 words.
 - Symbols: guessable from the name (`Rg` for RAG, `Mc` for MCP); real chemistry symbols are a bonus when they fit (`Ag` for AGENTS.md).
 - Notes: what it is or does, not a slogan.
-- Same language as the user. Chinese names are about twice as wide per character as Latin letters, so keep them to about 6 characters per line.
+- Same language as the user. Chinese names are about twice as wide per character as Latin letters: about 7 fit on one line, longer ones wrap. For symbols, one character from the name reads best (`悟` for 孙悟空).

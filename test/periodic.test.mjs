@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { parse, compile, renderHTML, docLang, THEMES } from '../skills/periodic/scripts/periodic-core.mjs';
+import { parse, compile, renderHTML, docLang, textMap, THEMES } from '../skills/periodic/scripts/periodic-core.mjs';
 import { TEMPLATES } from '../skills/periodic/scripts/templates.mjs';
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
@@ -95,6 +95,69 @@ test('long notes and names are reported, short ones are not', () => {
   assert.ok(zh.diagnostics.some((d) => d.code === 'note' && /Chinese characters/.test(d.message)));
 });
 
+test('Chinese names wrap between characters and long ones are reported as shrunk', () => {
+  const res = compile('## 组\n- 盘丝洞七个蜘蛛精姐妹 | 七姐妹\n- 托塔李天王 | 降魔大元帅\n- 中华人民共和国国家发展和改革委员会\n- 《西游记》原著人物 | 书名号不拆开\n');
+  const tile = (name) => res.scene.tiles.find((t) => t.el.name === name);
+  assert.deepEqual(tile('盘丝洞七个蜘蛛精姐妹').name.lines, ['盘丝洞七个', '蜘蛛精姐妹']);
+  assert.deepEqual(tile('托塔李天王').name.lines, ['托塔李天王']);
+  for (const t of res.scene.tiles) for (const line of t.name.lines) {
+    assert.ok(!/^[》」）·，。]/u.test(line) && !/[《「（]$/u.test(line), `bad break in ${t.name.lines.join('|')}`);
+  }
+  const named = res.diagnostics.filter((d) => d.code === 'name');
+  assert.deepEqual(named.map((d) => [d.level, d.line]), [['info', 4]]);
+  assert.match(named[0].message, /shrunk to \d+%/);
+});
+
+test('Chinese symbols: numerals come last, and a space inside a name is pointed out', () => {
+  const res = compile('## 组\n- 唐 唐僧\n- 唐三藏\n- 太白 金星\n- 悟 孙悟空\n');
+  assert.deepEqual(res.scene.tiles.map((t) => t.el.symbol), ['唐', '藏', '太白', '悟']);
+  const notes = res.diagnostics.filter((d) => d.code === 'symbol');
+  assert.deepEqual(notes.map((d) => d.line), [4]);
+  assert.match(notes[0].message, /太白金星/);
+});
+
+test('check --map draws every group where it landed, with the column heights', () => {
+  const make = (sizes) => sizes.map((n, g) => `## G${g}\n` + Array.from({ length: n }, (_, i) => `- [${String.fromCharCode(65 + (g % 26))}${g}x${i}] e${g} ${i}`).join('\n')).join('\n');
+  const sizes = [5, 8, 4, 8, 12, 8, 12, 13];
+  const res = compile(make(sizes));
+  const lines = textMap(res.scene).split('\n');
+  const grid = lines.slice(0, res.stats.rows).map((l) => l.split(' '));
+  assert.equal(grid[0].length, res.stats.cols);
+  assert.equal(res.stats.columns.reduce((a, b) => a + b, 0), 70);
+  assert.equal(lines[res.stats.rows], `columns, left to right: ${res.stats.columns.join(' ')}`);
+  sizes.forEach((n, g) => {
+    const L = 'ABCDEFGH'[g];
+    const cells = grid.flat();
+    assert.equal(cells.filter((c) => c === L).length, 1, `one capital for group ${L}`);
+    assert.equal(cells.filter((c) => c.toUpperCase() === L).length, n, `group ${L} has ${n} cells`);
+  });
+  assert.equal(grid[0][0], 'A', 'element 1 is top left');
+  assert.match(lines.at(-1), /^A G0 \(5\) · B G1 \(8\)/);
+});
+
+test('the key tile shows the first element that has a value', () => {
+  const src = 'key: Year\n' + ['A', 'B', 'C', 'D'].map((g) => `## ${g}\n` + Array.from({ length: 6 }, (_, i) => `- [${g}${i}] ${g} ${i} | note${g === 'A' ? '' : ' | 2020'}`).join('\n')).join('\n');
+  const res = compile(src);
+  assert.equal(res.scene.key.tile, 6);
+  assert.match(res.svg, /Year ↴/);
+});
+
+test('legend rows are balanced instead of leaving one group alone', () => {
+  // the 西游记 test table: greedy filling gave 6 + 2
+  const groups = [['取经五众', '师徒四人与白龙马', 5], ['人间', '大唐君臣与沿途凡人', 8], ['地府', '掌管生死轮回', 4], ['龙宫', '四海龙王与江河龙族', 8],
+    ['天庭', '玉帝群臣与各路神仙', 12], ['灵山', '如来与诸佛菩萨', 8], ['有后台的妖', '神佛门下，多被领回', 12], ['没后台的妖', '无人撑腰，多被打死', 13]];
+  const src = '# 西游记人物元素周期表\n' + groups.map(([name, desc, n], g) => `## ${name} | ${desc}\n` + Array.from({ length: n }, (_, i) => `- [${g}${i}] 人物${g}${i} | 注释`).join('\n')).join('\n');
+  const rows = compile(src).scene.legend.rows.map((r) => r.length);
+  assert.ok(rows.length > 1, 'needs two rows to test anything');
+  assert.ok(Math.max(...rows) - Math.min(...rows) <= 1, rows.join('+'));
+});
+
+test('an unknown colour lists the valid ones', () => {
+  const res = compile('## G [gold]\n- Ab Abc\n');
+  const d = res.diagnostics.find((x) => x.code === 'token');
+  assert.match(d.message, /blue, orange.*grey/);
+});
+
 test('language follows the words and drives the credit and page', () => {
   const zh = compile('# 大模型\n## 模型\n- 大语言模型\n- 推理模型\n');
   assert.equal(zh.scene.lang, 'zh');
@@ -122,6 +185,13 @@ test('errors stop rendering', () => {
   assert.equal(compile('## G\n1. Ab Abc\n2) Bc Bcd\n* Cd Cde\n+ De Def\n').stats.elements, 4, 'any Markdown list marker');
 });
 
+test('the HTML page keeps its controls below the poster', () => {
+  const res = compile('# T\nfootnote: Sources\n## G\n' + Array.from({ length: 30 }, (_, i) => `- [S${i}] e ${i}`).join('\n'));
+  const html = renderHTML(res.scene, res.svg);
+  assert.match(html, /#stage\{position:fixed;top:0;left:0;right:0;bottom:56px;/);
+  assert.ok(!/#stage\{position:fixed;inset:0/.test(html));
+});
+
 test('the SVG embeds the source and escapes text', () => {
   const res = compile('# A <b> & c\n## G\n- Ab Alpha & "Beta" | x < y\n');
   assert.ok(res.svg.includes('A &lt;b&gt; &amp; c'));
@@ -134,7 +204,7 @@ test('every template passes check with no warnings', () => {
     for (const [k, src] of Object.entries(TEMPLATES[lang])) {
       const res = compile(src);
       assert.ok(res.ok, `${lang}/${k}`);
-      assert.deepEqual(res.diagnostics.filter((d) => d.level !== 'info').map((d) => d.message), [], `${lang}/${k}`);
+      assert.deepEqual(res.diagnostics.filter((d) => d.level !== 'info' || d.code === 'symbol').map((d) => d.message), [], `${lang}/${k}`);
     }
   }
 });

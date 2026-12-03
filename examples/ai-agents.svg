@@ -589,24 +589,24 @@ key: Year
 <text class="lgd" x="751.5" y="213.5" font-size="12">How it acts</text>
 </g>
 <g class="lgi" data-group="4">
-<rect x="831.9" y="182.9" width="15.8" height="15.8" rx="3.5" fill="#ECE3F6" stroke="#C5A7E4" stroke-width="1.5"/>
-<text class="lgn" x="855.6" y="196.4" font-size="15">Planning</text>
-<text class="lgd" x="855.6" y="213.5" font-size="12">How it thinks ahead</text>
+<rect x="300.2" y="237.3" width="15.8" height="15.8" rx="3.5" fill="#ECE3F6" stroke="#C5A7E4" stroke-width="1.5"/>
+<text class="lgn" x="324" y="250.8" font-size="15">Planning</text>
+<text class="lgd" x="324" y="267.9" font-size="12">How it thinks ahead</text>
 </g>
 <g class="lgi" data-group="5">
-<rect x="981.5" y="182.9" width="15.8" height="15.8" rx="3.5" fill="#D8F0EF" stroke="#87CFCD" stroke-width="1.5"/>
-<text class="lgn" x="1005.2" y="196.4" font-size="15">Multi-agent</text>
-<text class="lgd" x="1005.2" y="213.5" font-size="12">Working together</text>
+<rect x="449.8" y="237.3" width="15.8" height="15.8" rx="3.5" fill="#D8F0EF" stroke="#87CFCD" stroke-width="1.5"/>
+<text class="lgn" x="473.6" y="250.8" font-size="15">Multi-agent</text>
+<text class="lgd" x="473.6" y="267.9" font-size="12">Working together</text>
 </g>
 <g class="lgi" data-group="6">
-<rect x="300.2" y="237.3" width="15.8" height="15.8" rx="3.5" fill="#FAE4EF" stroke="#F0ABCD" stroke-width="1.5"/>
-<text class="lgn" x="324" y="250.8" font-size="15">Safety</text>
-<text class="lgd" x="324" y="267.9" font-size="12">Keeping it in bounds</text>
+<rect x="583.7" y="237.3" width="15.8" height="15.8" rx="3.5" fill="#FAE4EF" stroke="#F0ABCD" stroke-width="1.5"/>
+<text class="lgn" x="607.4" y="250.8" font-size="15">Safety</text>
+<text class="lgd" x="607.4" y="267.9" font-size="12">Keeping it in bounds</text>
 </g>
 <g class="lgi" data-group="7">
-<rect x="451.4" y="237.3" width="15.8" height="15.8" rx="3.5" fill="#FBF3D6" stroke="#F4D880" stroke-width="1.5"/>
-<text class="lgn" x="475.1" y="250.8" font-size="15">Ops</text>
-<text class="lgd" x="475.1" y="267.9" font-size="12">Running it for real</text>
+<rect x="734.8" y="237.3" width="15.8" height="15.8" rx="3.5" fill="#FBF3D6" stroke="#F4D880" stroke-width="1.5"/>
+<text class="lgn" x="758.6" y="250.8" font-size="15">Ops</text>
+<text class="lgd" x="758.6" y="267.9" font-size="12">Running it for real</text>
 </g>
 </g>
 <text class="ft" x="56" y="918.8" font-size="12">Years are when the idea was published or launched. Concepts, not products.</text>

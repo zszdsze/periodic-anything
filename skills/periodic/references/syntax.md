@@ -45,7 +45,7 @@ Unknown keys produce a warning and are ignored.
 Any Markdown list marker works (`-`, `*`, `+`, `1.`).
 
 - **Symbol:** the first word, when it looks like a symbol: a capital letter followed by up to two lowercase letters whose letters appear in the name in the same order (`Tf Transformer`, `Sk Agent Skills`, `Rag Retrieval-augmented generation`), or one or two Chinese characters. Before a Chinese name any such word counts (`Ll 大语言模型`). So `Red teaming` and `Web search` are names, not symbols. To force any other symbol, put it in brackets: `- [AI] Artificial intelligence`, `- [C#] C Sharp`. Without a symbol, one is generated from the name (initials for several words, otherwise the first letter plus a later consonant), avoiding symbols already used.
-- **Name:** long names wrap onto two lines at the best space; `\n` forces a break. A name too long for two lines is shrunk, then cut off (`check` warns).
+- **Name:** long names wrap onto two lines at the best space, or between characters in Chinese; `\n` forces a break. A name too long for two lines is shrunk (`check` notes it), then cut off (`check` warns). About 7 Chinese or 14 Latin characters fit on one line.
 - **Note:** a few words under the name. About 18 Latin or 9 Chinese characters fit at the default tile size; longer notes are cut off (`check` warns).
 - **Value:** optional, shown small in the top-right corner. Use one kind of value for the whole table and label it with `key:`.
 - Elements are numbered in the order they are listed.
@@ -59,7 +59,7 @@ Lines starting with `//` are ignored, as are `<!-- … -->` blocks and code fenc
 | Code | Level | Meaning |
 | --- | --- | --- |
 | `symbol` | warn / note | Two elements share a symbol (warn; the message suggests free ones), or a symbol-like first word such as `Au Gold` was read as part of the name (note). |
-| `name` | warn | A name is cut off at the tile edge. |
+| `name` | warn / note | A name is cut off at the tile edge (warn), or shrunk to fit (note). |
 | `note` | warn | A note is cut off at the tile edge. |
 | `value` | warn | A value is cut off in the top-right corner. |
 | `empty-group` | warn | A group has no elements. |
@@ -69,3 +69,19 @@ Lines starting with `//` are ignored, as are `<!-- … -->` blocks and code fenc
 | `small` | note | Fewer than 12 elements. |
 | `balance` | note | Some groups are tiny next to others. |
 | `option`, `token`, `syntax`, `theme` | warn | Something in the file could not be read. |
+
+## The map
+
+`check --map` prints the table as text, for an agent that cannot look at the PNG. Each group is a letter, capital where the group starts; `.` is the gap. Then the height of every column, left to right, and the groups:
+
+```text
+A . . . . . . . e
+a a . . . . c d e
+a B . . . . D d e
+a b b b c c d d e
+a b b C c c d E e
+columns, left to right: 5 4 2 2 2 2 4 4 5
+A Languages (6) · B Frameworks (6) · C Data (6) · D Infrastructure (6) · E Quality (6)
+```
+
+Groups fill whole columns when the group sizes add up to the column heights. Here the 30-element stack starter leaves one Languages tile at the top of column 2 and starts Quality at the bottom of column 8; sizes 7, 6, 6, 6, 5 would give every group clean columns. That is a matter of taste: a staircase between neighbouring groups is normal.

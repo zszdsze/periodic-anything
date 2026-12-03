@@ -1,6 +1,6 @@
 {
   "name": "periodic-anything",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Turn anything into a periodic table. An agent skill and a zero-dependency renderer for periodic-table posters (SVG, interactive HTML, PNG).",
   "type": "module",
   "bin": {

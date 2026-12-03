@@ -5,7 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
-import { compile, renderHTML, THEMES, VERSION } from './periodic-core.mjs';
+import { compile, renderHTML, THEMES, VERSION, textMap } from './periodic-core.mjs';
 import { TEMPLATES } from './templates.mjs';
 import { svgToPng } from './png.mjs';
 
@@ -13,7 +13,7 @@ const HELP = `periodic-anything ${VERSION}: turn anything into a periodic table
 
 Usage
   periodic render <table.ptable> [-o out.svg|out.html|out.png] [--theme NAME] [--png] [--scale N] [--open]
-  periodic check  <table.ptable> [--json] [--strict]
+  periodic check  <table.ptable> [--map] [--json] [--strict]
   periodic png    <table.ptable> [-o out.png] [--scale N] [--theme NAME]
   periodic new    <${Object.keys(TEMPLATES.en).join('|')}> [--lang zh] [-o table.ptable]
   periodic themes
@@ -25,6 +25,8 @@ Options
   --png            Also write <name>.png (needs a local Chrome, Edge, Brave or Chromium)
   --scale N        PNG pixel ratio, default 2
   --open           Open the HTML in your browser when done
+  --map            check also prints the table as text: one letter per group,
+                   a capital where each group starts
   --json           Machine-readable output for check
   --strict         check exits with code 1 on warnings too
 
@@ -44,6 +46,7 @@ function parseArgs(argv) {
     else if (t === '--open') a.open = true;
     else if (t === '--json') a.json = true;
     else if (t === '--strict') a.strict = true;
+    else if (t === '--map') a.map = true;
     else if (t === '--no-credit') a.credit = false;
     else if (t === '-h' || t === '--help') a.help = true;
     else if (t === '-v' || t === '--version') a.version = true;
@@ -86,7 +89,9 @@ function openFile(file) {
 }
 
 function describe(stats) {
-  return `${stats.elements} elements in ${stats.groups} groups, ${stats.layout} layout`;
+  const n = (k, word) => `${k} ${word}${k === 1 ? '' : 's'}`;
+  const size = stats.rows ? `, ${stats.rows} × ${stats.cols}` : '';
+  return `${n(stats.elements, 'element')} in ${n(stats.groups, 'group')}, ${stats.layout} layout${size}`;
 }
 
 function cmdRender(a, forcePng = false) {
@@ -125,9 +130,10 @@ function cmdRender(a, forcePng = false) {
 function cmdCheck(a) {
   const file = a._[1];
   const res = compile(readSource(file), { theme: a.theme });
-  if (a.json) process.stdout.write(`${JSON.stringify({ ok: res.ok, diagnostics: res.diagnostics, stats: res.stats }, null, 2)}\n`);
+  if (a.json) process.stdout.write(`${JSON.stringify({ ok: res.ok, diagnostics: res.diagnostics, stats: res.stats, ...(a.map && res.scene ? { map: textMap(res.scene) } : {}) }, null, 2)}\n`);
   else {
     printDiagnostics(file, res.diagnostics, process.stdout);
+    if (a.map && res.scene) process.stdout.write(`${textMap(res.scene)}\n`);
     process.stdout.write(`${res.ok ? 'ok' : 'failed'} · ${summary(res.diagnostics)}${res.stats ? ` · ${describe(res.stats)}` : ''}\n`);
   }
   const warned = res.diagnostics.some((d) => d.level === 'warn');

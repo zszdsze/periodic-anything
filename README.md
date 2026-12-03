@@ -78,6 +78,12 @@ No API keys, no `npm install`. The renderer is one zero-dependency JavaScript fi
   <tr>
     <td><sub><b>Any language.</b> The AI agents table in Chinese (AI 智能体元素周期表). Names wrap and shrink to fit; the credit and the key labels follow the language. <a href="examples/ai-agents.zh.ptable">source</a></sub></td>
   </tr>
+  <tr>
+    <td><a href="examples/xiyouji.svg"><img src="examples/xiyouji.png" alt="西游记人物元素周期表: 70 characters from Journey to the West in eight factions, from 悟 孙悟空 and the pilgrims on the left through the underworld, the dragon palaces, heaven and Vulture Peak to the demons with and without powerful patrons on the right."></a></td>
+  </tr>
+  <tr>
+    <td><sub><b>Any story.</b> Journey to the West as a periodic table: 70 characters in eight factions, each symbol one character of the name (悟 for Sun Wukong, like 氢 on the Chinese periodic table), demons split into those with a heavenly patron and those without. <a href="examples/xiyouji.ptable">source</a></sub></td>
+  </tr>
 </table>
 
 Every table is also an interactive page: scroll to zoom, drag to pan, click a group in the legend to highlight its elements, download PNG or SVG. Try them in the [playground](https://zszdsze.github.io/periodic-anything/).
@@ -157,7 +163,7 @@ Full reference: [skills/periodic/references/syntax.md](skills/periodic/reference
 
 ```text
 periodic render <table.ptable> [-o out.svg|out.html|out.png] [--theme classic|night|paper] [--png]
-periodic check  <table.ptable> [--json] [--strict]
+periodic check  <table.ptable> [--map] [--json] [--strict]
 periodic png    <table.ptable> [-o out.png] [--scale 2]
 periodic new    ai|stack|course [--lang zh]
 periodic themes
@@ -170,12 +176,14 @@ warn  table.ptable:14 "Rate limits" and "RAG" both use the symbol Ra. Give one o
       symbol, for example Rl, Rt, Rm. [symbol]
 ```
 
+`check --map` draws the table as text, one letter per group (capital where a group starts), so an agent that cannot see images still knows where every group landed.
+
 ## How it works
 
 1. **Parse.** The `.ptable` file becomes groups and elements. Missing symbols are generated from the names (initials for several words, otherwise the first two letters or the first letter and a later consonant), never repeating one already used.
 2. **Choose the shape.** The renderer searches for the periodic silhouette that holds exactly your elements: two tall columns on the left, a lower middle block with the gap above it, a block of right-hand columns and a full last column. It scores every combination of rows and block widths on wasted cells and on how close the table comes to a poster's proportions. Leftover cells come off the top of the middle block, the way the real table steps down.
 3. **Fill.** Elements fill the silhouette column by column in your order, so each group becomes a band of whole columns and neighbouring groups sit next to each other.
-4. **Fit the text.** Each name takes one line if it fits, otherwise breaks onto two at the best space, otherwise shrinks. Anything still too long is cut off, and `check` says so.
+4. **Fit the text.** Each name takes one line if it fits, otherwise breaks onto two at the best space (or between Chinese characters), otherwise shrinks. Anything still too long is cut off, and `check` says so.
 5. **Legend and key.** When the gap is big enough, the legend and a key tile (the first element again, with each field labelled) go inside it; otherwise below the table.
 6. **Lint and look.** `check` turns problems into plain-language fixes; the skill tells the agent to render a PNG, look at it and iterate.
 

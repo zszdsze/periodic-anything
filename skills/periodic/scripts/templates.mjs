@@ -79,7 +79,7 @@ const stack = `# The Periodic Table of a Web Stack
 - Cd CDN | content near users
 - Ci CI | builds every push
 - Dn DNS | names to addresses
-- Fn Serverless | functions on demand
+- [Fn] Serverless | functions on demand
 
 ## Quality [red] | Keeping it working
 - Ut Unit tests | small and fast
@@ -213,7 +213,7 @@ const stackZh = `# Web 技术栈元素周期表
 - Cd CDN | 离用户更近
 - Ci 持续集成 | 每次推送都构建
 - Dn DNS | 域名解析
-- Fn Serverless | 按需运行函数
+- [Fn] Serverless | 按需运行函数
 
 ## 质量 [red] | 让它一直能用
 - Ut 单元测试 | 小而快
@@ -230,42 +230,42 @@ const courseZh = `# 机器学习元素周期表
 key: 周
 
 ## 数学 [blue] | 基础
-- La 线性代数 | 向量与矩阵 | 1
-- Ca 微积分 | 梯度 | 1
-- Pr 概率 | 不确定性 | 2
-- St 统计 | 从数据推断 | 2
-- Op 最优化 | 找最小值 | 3
+- 线 线性代数 | 向量与矩阵 | 1
+- 微 微积分 | 梯度 | 1
+- 概 概率 | 不确定性 | 2
+- 统 统计 | 从数据推断 | 2
+- 优 最优化 | 找最小值 | 3
 
 ## 经典机器学习 [green] | 从表格学习
-- Lr 线性回归 | 拟合直线 | 3
-- Lg 逻辑回归 | 是或否 | 4
-- Dt 决策树 | 如果…那么 | 4
-- Rf 随机森林 | 很多棵树 | 5
-- Km K 均值 | 找出簇 | 5
-- Cv 交叉验证 | 诚实的分数 | 6
+- 归 线性回归 | 拟合直线 | 3
+- 逻 逻辑回归 | 是或否 | 4
+- 策 决策树 | 如果…那么 | 4
+- 森 随机森林 | 很多棵树 | 5
+- 均 K 均值 | 找出簇 | 5
+- 验 交叉验证 | 诚实的分数 | 6
 
 ## 深度学习 [orange] | 神经网络
-- Pe 感知机 | 一个神经元 | 6
-- Bp 反向传播 | 学习权重 | 7
-- Cn 卷积网络 | 处理图像 | 7
-- Rn 循环网络 | 处理序列 | 8
+- 感 感知机 | 一个神经元 | 6
+- 反 反向传播 | 学习权重 | 7
+- 卷 卷积网络 | 处理图像 | 7
+- 循 循环网络 | 处理序列 | 8
 - Do Dropout | 减少过拟合 | 8
 - Ad Adam | 默认优化器 | 8
 
 ## 语言模型 [purple] | 文本进，文本出
-- Tk 词元 | 文本的碎片 | 9
-- Em 向量嵌入 | 意义变向量 | 9
-- At 注意力 | 该看哪里 | 10
+- 词 词元 | 文本的碎片 | 9
+- 嵌 向量嵌入 | 意义变向量 | 9
+- 注 注意力 | 该看哪里 | 10
 - Tf Transformer | 堆叠注意力 | 10
-- Pt 预训练 | 预测下一个词 | 11
-- Ft 微调 | 让它专精 | 11
+- 预 预训练 | 预测下一个词 | 11
+- 调 微调 | 让它专精 | 11
 
 ## 实践 [red] | 交付上线
-- Ds 数据集 | 清洗与划分 | 12
-- Mt 指标 | 衡量关键的东西 | 12
-- Ev 评估 | 上线前测试 | 12
-- Dp 部署 | 提供服务 | 13
-- Mn 监控 | 发现漂移 | 13
+- 数 数据集 | 清洗与划分 | 12
+- 指 指标 | 衡量关键的东西 | 12
+- 评 评估 | 上线前测试 | 12
+- 部 部署 | 提供服务 | 13
+- 监 监控 | 发现漂移 | 13
 `;
 
 export const TEMPLATES = {

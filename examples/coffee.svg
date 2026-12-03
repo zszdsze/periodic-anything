@@ -87,370 +87,370 @@ footnote: Drinks and methods as most cafés and roasters use the words. Recipes 
 <text class="sub" x="56" y="135.5" font-size="18">From the bean to the cup</text>
 <g class="tiles">
 <g class="tile" data-group="0"><title>1 Ar · Arabica · sweet, complex · Beans</title>
-<rect x="56" y="176.8" width="108" height="108" rx="7.6" fill="#DDCDBB" stroke="#BA9D82"/>
+<rect x="56" y="176.8" width="108" height="108" rx="7.6" fill="#D9C8B2" stroke="#B99879"/>
 <text class="num" x="64.1" y="193">1</text>
-<text class="sym" x="110" y="229.1" text-anchor="middle" font-size="35.6" fill="#684427">Ar</text>
+<text class="sym" x="110" y="229.1" text-anchor="middle" font-size="35.6" fill="#6F4624">Ar</text>
 <text class="nm" x="110" y="251.8" text-anchor="middle" font-size="12.1">Arabica</text>
 <text class="nt" x="110" y="273.4" text-anchor="middle" font-size="9.5">sweet, complex</text>
 </g>
 <g class="tile" data-group="0"><title>2 Ro · Robusta · bold, bitter · Beans</title>
-<rect x="56" y="290.8" width="108" height="108" rx="7.6" fill="#DDCDBB" stroke="#BA9D82"/>
+<rect x="56" y="290.8" width="108" height="108" rx="7.6" fill="#D9C8B2" stroke="#B99879"/>
 <text class="num" x="64.1" y="307">2</text>
-<text class="sym" x="110" y="343.1" text-anchor="middle" font-size="35.6" fill="#684427">Ro</text>
+<text class="sym" x="110" y="343.1" text-anchor="middle" font-size="35.6" fill="#6F4624">Ro</text>
 <text class="nm" x="110" y="365.8" text-anchor="middle" font-size="12.1">Robusta</text>
 <text class="nt" x="110" y="387.4" text-anchor="middle" font-size="9.5">bold, bitter</text>
 </g>
 <g class="tile" data-group="0"><title>3 Lb · Liberica · rare, smoky · Beans</title>
-<rect x="56" y="404.8" width="108" height="108" rx="7.6" fill="#DDCDBB" stroke="#BA9D82"/>
+<rect x="56" y="404.8" width="108" height="108" rx="7.6" fill="#D9C8B2" stroke="#B99879"/>
 <text class="num" x="64.1" y="421">3</text>
-<text class="sym" x="110" y="457.1" text-anchor="middle" font-size="35.6" fill="#684427">Lb</text>
+<text class="sym" x="110" y="457.1" text-anchor="middle" font-size="35.6" fill="#6F4624">Lb</text>
 <text class="nm" x="110" y="479.8" text-anchor="middle" font-size="12.1">Liberica</text>
 <text class="nt" x="110" y="501.4" text-anchor="middle" font-size="9.5">rare, smoky</text>
 </g>
 <g class="tile" data-group="0"><title>4 Gc · Green coffee · before roasting · Beans</title>
-<rect x="56" y="518.8" width="108" height="108" rx="7.6" fill="#DDCDBB" stroke="#BA9D82"/>
+<rect x="56" y="518.8" width="108" height="108" rx="7.6" fill="#D9C8B2" stroke="#B99879"/>
 <text class="num" x="64.1" y="535">4</text>
-<text class="sym" x="110" y="571.1" text-anchor="middle" font-size="35.6" fill="#684427">Gc</text>
+<text class="sym" x="110" y="571.1" text-anchor="middle" font-size="35.6" fill="#6F4624">Gc</text>
 <text class="nm" x="110" y="593.8" text-anchor="middle" font-size="12.1">Green coffee</text>
 <text class="nt" x="110" y="615.4" text-anchor="middle" font-size="9.5">before roasting</text>
 </g>
 <g class="tile" data-group="0"><title>5 Ch · Cherry · the fruit · Beans</title>
-<rect x="56" y="632.8" width="108" height="108" rx="7.6" fill="#DDCDBB" stroke="#BA9D82"/>
+<rect x="56" y="632.8" width="108" height="108" rx="7.6" fill="#D9C8B2" stroke="#B99879"/>
 <text class="num" x="64.1" y="649">5</text>
-<text class="sym" x="110" y="685.1" text-anchor="middle" font-size="35.6" fill="#684427">Ch</text>
+<text class="sym" x="110" y="685.1" text-anchor="middle" font-size="35.6" fill="#6F4624">Ch</text>
 <text class="nm" x="110" y="707.8" text-anchor="middle" font-size="12.1">Cherry</text>
 <text class="nt" x="110" y="729.4" text-anchor="middle" font-size="9.5">the fruit</text>
 </g>
 <g class="tile" data-group="0"><title>6 Sg · Single origin · one farm or region · Beans</title>
-<rect x="56" y="746.8" width="108" height="108" rx="7.6" fill="#DDCDBB" stroke="#BA9D82"/>
+<rect x="56" y="746.8" width="108" height="108" rx="7.6" fill="#D9C8B2" stroke="#B99879"/>
 <text class="num" x="64.1" y="763">6</text>
-<text class="sym" x="110" y="799.1" text-anchor="middle" font-size="35.6" fill="#684427">Sg</text>
+<text class="sym" x="110" y="799.1" text-anchor="middle" font-size="35.6" fill="#6F4624">Sg</text>
 <text class="nm" x="110" y="821.8" text-anchor="middle" font-size="12.1">Single origin</text>
 <text class="nt" x="110" y="843.4" text-anchor="middle" font-size="9.5">one farm or region</text>
 </g>
 <g class="tile" data-group="1"><title>7 Wa · Washed · clean and bright · Processing</title>
-<rect x="170" y="290.8" width="108" height="108" rx="7.6" fill="#EBD3B6" stroke="#DCAB76"/>
+<rect x="170" y="290.8" width="108" height="108" rx="7.6" fill="#EBCFAE" stroke="#E0A86F"/>
 <text class="num" x="178.1" y="307">7</text>
-<text class="sym" x="224" y="343.1" text-anchor="middle" font-size="35.6" fill="#975717">Wa</text>
+<text class="sym" x="224" y="343.1" text-anchor="middle" font-size="35.6" fill="#A45C16">Wa</text>
 <text class="nm" x="224" y="365.8" text-anchor="middle" font-size="12.1">Washed</text>
 <text class="nt" x="224" y="387.4" text-anchor="middle" font-size="9.5">clean and bright</text>
 </g>
 <g class="tile" data-group="1"><title>8 Na · Natural · dried in the fruit · Processing</title>
-<rect x="170" y="404.8" width="108" height="108" rx="7.6" fill="#EBD3B6" stroke="#DCAB76"/>
+<rect x="170" y="404.8" width="108" height="108" rx="7.6" fill="#EBCFAE" stroke="#E0A86F"/>
 <text class="num" x="178.1" y="421">8</text>
-<text class="sym" x="224" y="457.1" text-anchor="middle" font-size="35.6" fill="#975717">Na</text>
+<text class="sym" x="224" y="457.1" text-anchor="middle" font-size="35.6" fill="#A45C16">Na</text>
 <text class="nm" x="224" y="479.8" text-anchor="middle" font-size="12.1">Natural</text>
 <text class="nt" x="224" y="501.4" text-anchor="middle" font-size="9.5">dried in the fruit</text>
 </g>
 <g class="tile" data-group="1"><title>9 Ho · Honey · some fruit left on · Processing</title>
-<rect x="170" y="518.8" width="108" height="108" rx="7.6" fill="#EBD3B6" stroke="#DCAB76"/>
+<rect x="170" y="518.8" width="108" height="108" rx="7.6" fill="#EBCFAE" stroke="#E0A86F"/>
 <text class="num" x="178.1" y="535">9</text>
-<text class="sym" x="224" y="571.1" text-anchor="middle" font-size="35.6" fill="#975717">Ho</text>
+<text class="sym" x="224" y="571.1" text-anchor="middle" font-size="35.6" fill="#A45C16">Ho</text>
 <text class="nm" x="224" y="593.8" text-anchor="middle" font-size="12.1">Honey</text>
 <text class="nt" x="224" y="615.4" text-anchor="middle" font-size="9.5">some fruit left on</text>
 </g>
 <g class="tile" data-group="1"><title>10 An · Anaerobic · sealed fermentation · Processing</title>
-<rect x="170" y="632.8" width="108" height="108" rx="7.6" fill="#EBD3B6" stroke="#DCAB76"/>
+<rect x="170" y="632.8" width="108" height="108" rx="7.6" fill="#EBCFAE" stroke="#E0A86F"/>
 <text class="num" x="178.1" y="649">10</text>
-<text class="sym" x="224" y="685.1" text-anchor="middle" font-size="35.6" fill="#975717">An</text>
+<text class="sym" x="224" y="685.1" text-anchor="middle" font-size="35.6" fill="#A45C16">An</text>
 <text class="nm" x="224" y="707.8" text-anchor="middle" font-size="12.1">Anaerobic</text>
 <text class="nt" x="224" y="729.4" text-anchor="middle" font-size="9.5">sealed fermentation</text>
 </g>
 <g class="tile" data-group="1"><title>11 Dc · Decaf · caffeine removed · Processing</title>
-<rect x="170" y="746.8" width="108" height="108" rx="7.6" fill="#EBD3B6" stroke="#DCAB76"/>
+<rect x="170" y="746.8" width="108" height="108" rx="7.6" fill="#EBCFAE" stroke="#E0A86F"/>
 <text class="num" x="178.1" y="763">11</text>
-<text class="sym" x="224" y="799.1" text-anchor="middle" font-size="35.6" fill="#975717">Dc</text>
+<text class="sym" x="224" y="799.1" text-anchor="middle" font-size="35.6" fill="#A45C16">Dc</text>
 <text class="nm" x="224" y="821.8" text-anchor="middle" font-size="12.1">Decaf</text>
 <text class="nt" x="224" y="843.4" text-anchor="middle" font-size="9.5">caffeine removed</text>
 </g>
 <g class="tile" data-group="2"><title>12 Lr · Light roast · fruity, acidic · Roast</title>
-<rect x="284" y="518.8" width="108" height="108" rx="7.6" fill="#E7C5B9" stroke="#D3887D"/>
+<rect x="284" y="518.8" width="108" height="108" rx="7.6" fill="#E6BFB2" stroke="#D68478"/>
 <text class="num" x="292.1" y="535">12</text>
-<text class="sym" x="338" y="571.1" text-anchor="middle" font-size="35.6" fill="#8A2820">Lr</text>
+<text class="sym" x="338" y="571.1" text-anchor="middle" font-size="35.6" fill="#962C22">Lr</text>
 <text class="nm" x="338" y="593.8" text-anchor="middle" font-size="12.1">Light roast</text>
 <text class="nt" x="338" y="615.4" text-anchor="middle" font-size="9.5">fruity, acidic</text>
 </g>
 <g class="tile" data-group="2"><title>13 Mr · Medium roast · balanced · Roast</title>
-<rect x="284" y="632.8" width="108" height="108" rx="7.6" fill="#E7C5B9" stroke="#D3887D"/>
+<rect x="284" y="632.8" width="108" height="108" rx="7.6" fill="#E6BFB2" stroke="#D68478"/>
 <text class="num" x="292.1" y="649">13</text>
-<text class="sym" x="338" y="685.1" text-anchor="middle" font-size="35.6" fill="#8A2820">Mr</text>
+<text class="sym" x="338" y="685.1" text-anchor="middle" font-size="35.6" fill="#962C22">Mr</text>
 <text class="nm" x="338" y="707.8" text-anchor="middle" font-size="12.1">Medium roast</text>
 <text class="nt" x="338" y="729.4" text-anchor="middle" font-size="9.5">balanced</text>
 </g>
 <g class="tile" data-group="2"><title>14 Dr · Dark roast · smoky, bitter · Roast</title>
-<rect x="284" y="746.8" width="108" height="108" rx="7.6" fill="#E7C5B9" stroke="#D3887D"/>
+<rect x="284" y="746.8" width="108" height="108" rx="7.6" fill="#E6BFB2" stroke="#D68478"/>
 <text class="num" x="292.1" y="763">14</text>
-<text class="sym" x="338" y="799.1" text-anchor="middle" font-size="35.6" fill="#8A2820">Dr</text>
+<text class="sym" x="338" y="799.1" text-anchor="middle" font-size="35.6" fill="#962C22">Dr</text>
 <text class="nm" x="338" y="821.8" text-anchor="middle" font-size="12.1">Dark roast</text>
 <text class="nt" x="338" y="843.4" text-anchor="middle" font-size="9.5">smoky, bitter</text>
 </g>
 <g class="tile" data-group="2"><title>15 Fc · First crack · the beans pop · Roast</title>
-<rect x="398" y="518.8" width="108" height="108" rx="7.6" fill="#E7C5B9" stroke="#D3887D"/>
+<rect x="398" y="518.8" width="108" height="108" rx="7.6" fill="#E6BFB2" stroke="#D68478"/>
 <text class="num" x="406.1" y="535">15</text>
-<text class="sym" x="452" y="571.1" text-anchor="middle" font-size="35.6" fill="#8A2820">Fc</text>
+<text class="sym" x="452" y="571.1" text-anchor="middle" font-size="35.6" fill="#962C22">Fc</text>
 <text class="nm" x="452" y="593.8" text-anchor="middle" font-size="12.1">First crack</text>
 <text class="nt" x="452" y="615.4" text-anchor="middle" font-size="9.5">the beans pop</text>
 </g>
 <g class="tile" data-group="2"><title>16 Rd · Roast date · brew within weeks · Roast</title>
-<rect x="398" y="632.8" width="108" height="108" rx="7.6" fill="#E7C5B9" stroke="#D3887D"/>
+<rect x="398" y="632.8" width="108" height="108" rx="7.6" fill="#E6BFB2" stroke="#D68478"/>
 <text class="num" x="406.1" y="649">16</text>
-<text class="sym" x="452" y="685.1" text-anchor="middle" font-size="35.6" fill="#8A2820">Rd</text>
+<text class="sym" x="452" y="685.1" text-anchor="middle" font-size="35.6" fill="#962C22">Rd</text>
 <text class="nm" x="452" y="707.8" text-anchor="middle" font-size="12.1">Roast date</text>
 <text class="nt" x="452" y="729.4" text-anchor="middle" font-size="9.5">brew within weeks</text>
 </g>
 <g class="tile" data-group="3"><title>17 Po · Pour-over · slow and clear · Brewing</title>
-<rect x="398" y="746.8" width="108" height="108" rx="7.6" fill="#CCD5C1" stroke="#90AF91"/>
+<rect x="398" y="746.8" width="108" height="108" rx="7.6" fill="#C4D4BB" stroke="#89B48C"/>
 <text class="num" x="406.1" y="763">17</text>
-<text class="sym" x="452" y="799.1" text-anchor="middle" font-size="35.6" fill="#2F5C3B">Po</text>
+<text class="sym" x="452" y="799.1" text-anchor="middle" font-size="35.6" fill="#2E6C3D">Po</text>
 <text class="nm" x="452" y="821.8" text-anchor="middle" font-size="12.1">Pour-over</text>
 <text class="nt" x="452" y="843.4" text-anchor="middle" font-size="9.5">slow and clear</text>
 </g>
 <g class="tile" data-group="3"><title>18 Fp · French press · full-bodied · Brewing</title>
-<rect x="512" y="518.8" width="108" height="108" rx="7.6" fill="#CCD5C1" stroke="#90AF91"/>
+<rect x="512" y="518.8" width="108" height="108" rx="7.6" fill="#C4D4BB" stroke="#89B48C"/>
 <text class="num" x="520.1" y="535">18</text>
-<text class="sym" x="566" y="571.1" text-anchor="middle" font-size="35.6" fill="#2F5C3B">Fp</text>
+<text class="sym" x="566" y="571.1" text-anchor="middle" font-size="35.6" fill="#2E6C3D">Fp</text>
 <text class="nm" x="566" y="593.8" text-anchor="middle" font-size="12.1">French press</text>
 <text class="nt" x="566" y="615.4" text-anchor="middle" font-size="9.5">full-bodied</text>
 </g>
 <g class="tile" data-group="3"><title>19 Ae · AeroPress · quick, forgiving · Brewing</title>
-<rect x="512" y="632.8" width="108" height="108" rx="7.6" fill="#CCD5C1" stroke="#90AF91"/>
+<rect x="512" y="632.8" width="108" height="108" rx="7.6" fill="#C4D4BB" stroke="#89B48C"/>
 <text class="num" x="520.1" y="649">19</text>
-<text class="sym" x="566" y="685.1" text-anchor="middle" font-size="35.6" fill="#2F5C3B">Ae</text>
+<text class="sym" x="566" y="685.1" text-anchor="middle" font-size="35.6" fill="#2E6C3D">Ae</text>
 <text class="nm" x="566" y="707.8" text-anchor="middle" font-size="12.1">AeroPress</text>
 <text class="nt" x="566" y="729.4" text-anchor="middle" font-size="9.5">quick, forgiving</text>
 </g>
 <g class="tile" data-group="3"><title>20 Mk · Moka pot · stovetop strength · Brewing</title>
-<rect x="512" y="746.8" width="108" height="108" rx="7.6" fill="#CCD5C1" stroke="#90AF91"/>
+<rect x="512" y="746.8" width="108" height="108" rx="7.6" fill="#C4D4BB" stroke="#89B48C"/>
 <text class="num" x="520.1" y="763">20</text>
-<text class="sym" x="566" y="799.1" text-anchor="middle" font-size="35.6" fill="#2F5C3B">Mk</text>
+<text class="sym" x="566" y="799.1" text-anchor="middle" font-size="35.6" fill="#2E6C3D">Mk</text>
 <text class="nm" x="566" y="821.8" text-anchor="middle" font-size="12.1">Moka pot</text>
 <text class="nt" x="566" y="843.4" text-anchor="middle" font-size="9.5">stovetop strength</text>
 </g>
 <g class="tile" data-group="3"><title>21 Cb · Cold brew · steeped for hours · Brewing</title>
-<rect x="626" y="518.8" width="108" height="108" rx="7.6" fill="#CCD5C1" stroke="#90AF91"/>
+<rect x="626" y="518.8" width="108" height="108" rx="7.6" fill="#C4D4BB" stroke="#89B48C"/>
 <text class="num" x="634.1" y="535">21</text>
-<text class="sym" x="680" y="571.1" text-anchor="middle" font-size="35.6" fill="#2F5C3B">Cb</text>
+<text class="sym" x="680" y="571.1" text-anchor="middle" font-size="35.6" fill="#2E6C3D">Cb</text>
 <text class="nm" x="680" y="593.8" text-anchor="middle" font-size="12.1">Cold brew</text>
 <text class="nt" x="680" y="615.4" text-anchor="middle" font-size="9.5">steeped for hours</text>
 </g>
 <g class="tile" data-group="3"><title>22 Sp · Siphon · vacuum theatre · Brewing</title>
-<rect x="626" y="632.8" width="108" height="108" rx="7.6" fill="#CCD5C1" stroke="#90AF91"/>
+<rect x="626" y="632.8" width="108" height="108" rx="7.6" fill="#C4D4BB" stroke="#89B48C"/>
 <text class="num" x="634.1" y="649">22</text>
-<text class="sym" x="680" y="685.1" text-anchor="middle" font-size="35.6" fill="#2F5C3B">Sp</text>
+<text class="sym" x="680" y="685.1" text-anchor="middle" font-size="35.6" fill="#2E6C3D">Sp</text>
 <text class="nm" x="680" y="707.8" text-anchor="middle" font-size="12.1">Siphon</text>
 <text class="nt" x="680" y="729.4" text-anchor="middle" font-size="9.5">vacuum theatre</text>
 </g>
 <g class="tile" data-group="3"><title>23 Tu · Turkish coffee · unfiltered, fine · Brewing</title>
-<rect x="626" y="746.8" width="108" height="108" rx="7.6" fill="#CCD5C1" stroke="#90AF91"/>
+<rect x="626" y="746.8" width="108" height="108" rx="7.6" fill="#C4D4BB" stroke="#89B48C"/>
 <text class="num" x="634.1" y="763">23</text>
-<text class="sym" x="680" y="799.1" text-anchor="middle" font-size="35.6" fill="#2F5C3B">Tu</text>
+<text class="sym" x="680" y="799.1" text-anchor="middle" font-size="35.6" fill="#2E6C3D">Tu</text>
 <text class="nm" x="680" y="821.8" text-anchor="middle" font-size="12.1">Turkish coffee</text>
 <text class="nt" x="680" y="843.4" text-anchor="middle" font-size="9.5">unfiltered, fine</text>
 </g>
 <g class="tile" data-group="3"><title>24 Dp · Drip machine · the office classic · Brewing</title>
-<rect x="740" y="518.8" width="108" height="108" rx="7.6" fill="#CCD5C1" stroke="#90AF91"/>
+<rect x="740" y="518.8" width="108" height="108" rx="7.6" fill="#C4D4BB" stroke="#89B48C"/>
 <text class="num" x="748.1" y="535">24</text>
-<text class="sym" x="794" y="571.1" text-anchor="middle" font-size="35.6" fill="#2F5C3B">Dp</text>
+<text class="sym" x="794" y="571.1" text-anchor="middle" font-size="35.6" fill="#2E6C3D">Dp</text>
 <text class="nm" x="794" y="593.8" text-anchor="middle" font-size="12.1">Drip machine</text>
 <text class="nt" x="794" y="615.4" text-anchor="middle" font-size="9.5">the office classic</text>
 </g>
 <g class="tile" data-group="4"><title>25 Es · Espresso · the base shot · Espresso drinks</title>
-<rect x="740" y="632.8" width="108" height="108" rx="7.6" fill="#D6CBCF" stroke="#A996B3"/>
+<rect x="740" y="632.8" width="108" height="108" rx="7.6" fill="#D8C4D4" stroke="#B78FC3"/>
 <text class="num" x="748.1" y="649">25</text>
-<text class="sym" x="794" y="685.1" text-anchor="middle" font-size="35.6" fill="#503B6B">Es</text>
+<text class="sym" x="794" y="685.1" text-anchor="middle" font-size="35.6" fill="#6C3B88">Es</text>
 <text class="nm" x="794" y="707.8" text-anchor="middle" font-size="12.1">Espresso</text>
 <text class="nt" x="794" y="729.4" text-anchor="middle" font-size="9.5">the base shot</text>
 </g>
 <g class="tile" data-group="4"><title>26 Ri · Ristretto · shorter, sweeter · Espresso drinks</title>
-<rect x="740" y="746.8" width="108" height="108" rx="7.6" fill="#D6CBCF" stroke="#A996B3"/>
+<rect x="740" y="746.8" width="108" height="108" rx="7.6" fill="#D8C4D4" stroke="#B78FC3"/>
 <text class="num" x="748.1" y="763">26</text>
-<text class="sym" x="794" y="799.1" text-anchor="middle" font-size="35.6" fill="#503B6B">Ri</text>
+<text class="sym" x="794" y="799.1" text-anchor="middle" font-size="35.6" fill="#6C3B88">Ri</text>
 <text class="nm" x="794" y="821.8" text-anchor="middle" font-size="12.1">Ristretto</text>
 <text class="nt" x="794" y="843.4" text-anchor="middle" font-size="9.5">shorter, sweeter</text>
 </g>
 <g class="tile" data-group="4"><title>27 Lu · Lungo · longer pull · Espresso drinks</title>
-<rect x="854" y="290.8" width="108" height="108" rx="7.6" fill="#D6CBCF" stroke="#A996B3"/>
+<rect x="854" y="290.8" width="108" height="108" rx="7.6" fill="#D8C4D4" stroke="#B78FC3"/>
 <text class="num" x="862.1" y="307">27</text>
-<text class="sym" x="908" y="343.1" text-anchor="middle" font-size="35.6" fill="#503B6B">Lu</text>
+<text class="sym" x="908" y="343.1" text-anchor="middle" font-size="35.6" fill="#6C3B88">Lu</text>
 <text class="nm" x="908" y="365.8" text-anchor="middle" font-size="12.1">Lungo</text>
 <text class="nt" x="908" y="387.4" text-anchor="middle" font-size="9.5">longer pull</text>
 </g>
 <g class="tile" data-group="4"><title>28 Am · Americano · espresso and water · Espresso drinks</title>
-<rect x="854" y="404.8" width="108" height="108" rx="7.6" fill="#D6CBCF" stroke="#A996B3"/>
+<rect x="854" y="404.8" width="108" height="108" rx="7.6" fill="#D8C4D4" stroke="#B78FC3"/>
 <text class="num" x="862.1" y="421">28</text>
-<text class="sym" x="908" y="457.1" text-anchor="middle" font-size="35.6" fill="#503B6B">Am</text>
+<text class="sym" x="908" y="457.1" text-anchor="middle" font-size="35.6" fill="#6C3B88">Am</text>
 <text class="nm" x="908" y="479.8" text-anchor="middle" font-size="12.1">Americano</text>
 <text class="nt" x="908" y="501.4" text-anchor="middle" font-size="9.5">espresso and water</text>
 </g>
 <g class="tile" data-group="4"><title>29 Mc · Macchiato · marked with foam · Espresso drinks</title>
-<rect x="854" y="518.8" width="108" height="108" rx="7.6" fill="#D6CBCF" stroke="#A996B3"/>
+<rect x="854" y="518.8" width="108" height="108" rx="7.6" fill="#D8C4D4" stroke="#B78FC3"/>
 <text class="num" x="862.1" y="535">29</text>
-<text class="sym" x="908" y="571.1" text-anchor="middle" font-size="35.6" fill="#503B6B">Mc</text>
+<text class="sym" x="908" y="571.1" text-anchor="middle" font-size="35.6" fill="#6C3B88">Mc</text>
 <text class="nm" x="908" y="593.8" text-anchor="middle" font-size="12.1">Macchiato</text>
 <text class="nt" x="908" y="615.4" text-anchor="middle" font-size="9.5">marked with foam</text>
 </g>
 <g class="tile" data-group="4"><title>30 Co · Cortado · equal milk · Espresso drinks</title>
-<rect x="854" y="632.8" width="108" height="108" rx="7.6" fill="#D6CBCF" stroke="#A996B3"/>
+<rect x="854" y="632.8" width="108" height="108" rx="7.6" fill="#D8C4D4" stroke="#B78FC3"/>
 <text class="num" x="862.1" y="649">30</text>
-<text class="sym" x="908" y="685.1" text-anchor="middle" font-size="35.6" fill="#503B6B">Co</text>
+<text class="sym" x="908" y="685.1" text-anchor="middle" font-size="35.6" fill="#6C3B88">Co</text>
 <text class="nm" x="908" y="707.8" text-anchor="middle" font-size="12.1">Cortado</text>
 <text class="nt" x="908" y="729.4" text-anchor="middle" font-size="9.5">equal milk</text>
 </g>
 <g class="tile" data-group="4"><title>31 Fw · Flat white · thin microfoam · Espresso drinks</title>
-<rect x="854" y="746.8" width="108" height="108" rx="7.6" fill="#D6CBCF" stroke="#A996B3"/>
+<rect x="854" y="746.8" width="108" height="108" rx="7.6" fill="#D8C4D4" stroke="#B78FC3"/>
 <text class="num" x="862.1" y="763">31</text>
-<text class="sym" x="908" y="799.1" text-anchor="middle" font-size="35.6" fill="#503B6B">Fw</text>
+<text class="sym" x="908" y="799.1" text-anchor="middle" font-size="35.6" fill="#6C3B88">Fw</text>
 <text class="nm" x="908" y="821.8" text-anchor="middle" font-size="12.1">Flat white</text>
 <text class="nt" x="908" y="843.4" text-anchor="middle" font-size="9.5">thin microfoam</text>
 </g>
 <g class="tile" data-group="4"><title>32 Cp · Cappuccino · foam on top · Espresso drinks</title>
-<rect x="968" y="290.8" width="108" height="108" rx="7.6" fill="#D6CBCF" stroke="#A996B3"/>
+<rect x="968" y="290.8" width="108" height="108" rx="7.6" fill="#D8C4D4" stroke="#B78FC3"/>
 <text class="num" x="976.1" y="307">32</text>
-<text class="sym" x="1022" y="343.1" text-anchor="middle" font-size="35.6" fill="#503B6B">Cp</text>
+<text class="sym" x="1022" y="343.1" text-anchor="middle" font-size="35.6" fill="#6C3B88">Cp</text>
 <text class="nm" x="1022" y="365.8" text-anchor="middle" font-size="12.1">Cappuccino</text>
 <text class="nt" x="1022" y="387.4" text-anchor="middle" font-size="9.5">foam on top</text>
 </g>
 <g class="tile" data-group="4"><title>33 La · Latte · mostly milk · Espresso drinks</title>
-<rect x="968" y="404.8" width="108" height="108" rx="7.6" fill="#D6CBCF" stroke="#A996B3"/>
+<rect x="968" y="404.8" width="108" height="108" rx="7.6" fill="#D8C4D4" stroke="#B78FC3"/>
 <text class="num" x="976.1" y="421">33</text>
-<text class="sym" x="1022" y="457.1" text-anchor="middle" font-size="35.6" fill="#503B6B">La</text>
+<text class="sym" x="1022" y="457.1" text-anchor="middle" font-size="35.6" fill="#6C3B88">La</text>
 <text class="nm" x="1022" y="479.8" text-anchor="middle" font-size="12.1">Latte</text>
 <text class="nt" x="1022" y="501.4" text-anchor="middle" font-size="9.5">mostly milk</text>
 </g>
 <g class="tile" data-group="4"><title>34 Mo · Mocha · with chocolate · Espresso drinks</title>
-<rect x="968" y="518.8" width="108" height="108" rx="7.6" fill="#D6CBCF" stroke="#A996B3"/>
+<rect x="968" y="518.8" width="108" height="108" rx="7.6" fill="#D8C4D4" stroke="#B78FC3"/>
 <text class="num" x="976.1" y="535">34</text>
-<text class="sym" x="1022" y="571.1" text-anchor="middle" font-size="35.6" fill="#503B6B">Mo</text>
+<text class="sym" x="1022" y="571.1" text-anchor="middle" font-size="35.6" fill="#6C3B88">Mo</text>
 <text class="nm" x="1022" y="593.8" text-anchor="middle" font-size="12.1">Mocha</text>
 <text class="nt" x="1022" y="615.4" text-anchor="middle" font-size="9.5">with chocolate</text>
 </g>
 <g class="tile" data-group="4"><title>35 Af · Affogato · over ice cream · Espresso drinks</title>
-<rect x="968" y="632.8" width="108" height="108" rx="7.6" fill="#D6CBCF" stroke="#A996B3"/>
+<rect x="968" y="632.8" width="108" height="108" rx="7.6" fill="#D8C4D4" stroke="#B78FC3"/>
 <text class="num" x="976.1" y="649">35</text>
-<text class="sym" x="1022" y="685.1" text-anchor="middle" font-size="35.6" fill="#503B6B">Af</text>
+<text class="sym" x="1022" y="685.1" text-anchor="middle" font-size="35.6" fill="#6C3B88">Af</text>
 <text class="nm" x="1022" y="707.8" text-anchor="middle" font-size="12.1">Affogato</text>
 <text class="nt" x="1022" y="729.4" text-anchor="middle" font-size="9.5">over ice cream</text>
 </g>
 <g class="tile" data-group="5"><title>36 Gr · Grinder · burrs, not blades · Gear</title>
-<rect x="968" y="746.8" width="108" height="108" rx="7.6" fill="#C8CECF" stroke="#869EB4"/>
+<rect x="968" y="746.8" width="108" height="108" rx="7.6" fill="#C1CBD4" stroke="#819FC5"/>
 <text class="num" x="976.1" y="763">36</text>
-<text class="sym" x="1022" y="799.1" text-anchor="middle" font-size="35.6" fill="#21456B">Gr</text>
+<text class="sym" x="1022" y="799.1" text-anchor="middle" font-size="35.6" fill="#245089">Gr</text>
 <text class="nm" x="1022" y="821.8" text-anchor="middle" font-size="12.1">Grinder</text>
 <text class="nt" x="1022" y="843.4" text-anchor="middle" font-size="9.5">burrs, not blades</text>
 </g>
 <g class="tile" data-group="5"><title>37 Sc · Scale · weigh everything · Gear</title>
-<rect x="1082" y="290.8" width="108" height="108" rx="7.6" fill="#C8CECF" stroke="#869EB4"/>
+<rect x="1082" y="290.8" width="108" height="108" rx="7.6" fill="#C1CBD4" stroke="#819FC5"/>
 <text class="num" x="1090.1" y="307">37</text>
-<text class="sym" x="1136" y="343.1" text-anchor="middle" font-size="35.6" fill="#21456B">Sc</text>
+<text class="sym" x="1136" y="343.1" text-anchor="middle" font-size="35.6" fill="#245089">Sc</text>
 <text class="nm" x="1136" y="365.8" text-anchor="middle" font-size="12.1">Scale</text>
 <text class="nt" x="1136" y="387.4" text-anchor="middle" font-size="9.5">weigh everything</text>
 </g>
 <g class="tile" data-group="5"><title>38 Kt · Gooseneck kettle · steady pour · Gear</title>
-<rect x="1082" y="404.8" width="108" height="108" rx="7.6" fill="#C8CECF" stroke="#869EB4"/>
+<rect x="1082" y="404.8" width="108" height="108" rx="7.6" fill="#C1CBD4" stroke="#819FC5"/>
 <text class="num" x="1090.1" y="421">38</text>
-<text class="sym" x="1136" y="457.1" text-anchor="middle" font-size="35.6" fill="#21456B">Kt</text>
+<text class="sym" x="1136" y="457.1" text-anchor="middle" font-size="35.6" fill="#245089">Kt</text>
 <text class="nm" x="1136" y="475.5" text-anchor="middle" font-size="12.1">Gooseneck</text>
 <text class="nm" x="1136" y="489" text-anchor="middle" font-size="12.1">kettle</text>
 <text class="nt" x="1136" y="501.4" text-anchor="middle" font-size="9.5">steady pour</text>
 </g>
 <g class="tile" data-group="5"><title>39 Ta · Tamper · press the puck · Gear</title>
-<rect x="1082" y="518.8" width="108" height="108" rx="7.6" fill="#C8CECF" stroke="#869EB4"/>
+<rect x="1082" y="518.8" width="108" height="108" rx="7.6" fill="#C1CBD4" stroke="#819FC5"/>
 <text class="num" x="1090.1" y="535">39</text>
-<text class="sym" x="1136" y="571.1" text-anchor="middle" font-size="35.6" fill="#21456B">Ta</text>
+<text class="sym" x="1136" y="571.1" text-anchor="middle" font-size="35.6" fill="#245089">Ta</text>
 <text class="nm" x="1136" y="593.8" text-anchor="middle" font-size="12.1">Tamper</text>
 <text class="nt" x="1136" y="615.4" text-anchor="middle" font-size="9.5">press the puck</text>
 </g>
 <g class="tile" data-group="5"><title>40 Pf · Portafilter · holds the coffee · Gear</title>
-<rect x="1082" y="632.8" width="108" height="108" rx="7.6" fill="#C8CECF" stroke="#869EB4"/>
+<rect x="1082" y="632.8" width="108" height="108" rx="7.6" fill="#C1CBD4" stroke="#819FC5"/>
 <text class="num" x="1090.1" y="649">40</text>
-<text class="sym" x="1136" y="685.1" text-anchor="middle" font-size="35.6" fill="#21456B">Pf</text>
+<text class="sym" x="1136" y="685.1" text-anchor="middle" font-size="35.6" fill="#245089">Pf</text>
 <text class="nm" x="1136" y="707.8" text-anchor="middle" font-size="12.1">Portafilter</text>
 <text class="nt" x="1136" y="729.4" text-anchor="middle" font-size="9.5">holds the coffee</text>
 </g>
 <g class="tile" data-group="5"><title>41 Fi · Filter paper · catches the oils · Gear</title>
-<rect x="1082" y="746.8" width="108" height="108" rx="7.6" fill="#C8CECF" stroke="#869EB4"/>
+<rect x="1082" y="746.8" width="108" height="108" rx="7.6" fill="#C1CBD4" stroke="#819FC5"/>
 <text class="num" x="1090.1" y="763">41</text>
-<text class="sym" x="1136" y="799.1" text-anchor="middle" font-size="35.6" fill="#21456B">Fi</text>
+<text class="sym" x="1136" y="799.1" text-anchor="middle" font-size="35.6" fill="#245089">Fi</text>
 <text class="nm" x="1136" y="821.8" text-anchor="middle" font-size="12.1">Filter paper</text>
 <text class="nt" x="1136" y="843.4" text-anchor="middle" font-size="9.5">catches the oils</text>
 </g>
 <g class="tile" data-group="6"><title>42 Rt · Ratio · coffee to water · Craft</title>
-<rect x="1196" y="176.8" width="108" height="108" rx="7.6" fill="#C8D8CD" stroke="#85B6AE"/>
+<rect x="1196" y="176.8" width="108" height="108" rx="7.6" fill="#BDD7CB" stroke="#7ABAAF"/>
 <text class="num" x="1204.1" y="193">42</text>
-<text class="sym" x="1250" y="229.1" text-anchor="middle" font-size="35.6" fill="#206763">Rt</text>
+<text class="sym" x="1250" y="229.1" text-anchor="middle" font-size="35.6" fill="#1A736C">Rt</text>
 <text class="nm" x="1250" y="251.8" text-anchor="middle" font-size="12.1">Ratio</text>
 <text class="nt" x="1250" y="273.4" text-anchor="middle" font-size="9.5">coffee to water</text>
 </g>
 <g class="tile" data-group="6"><title>43 Gs · Grind size · fine to coarse · Craft</title>
-<rect x="1196" y="290.8" width="108" height="108" rx="7.6" fill="#C8D8CD" stroke="#85B6AE"/>
+<rect x="1196" y="290.8" width="108" height="108" rx="7.6" fill="#BDD7CB" stroke="#7ABAAF"/>
 <text class="num" x="1204.1" y="307">43</text>
-<text class="sym" x="1250" y="343.1" text-anchor="middle" font-size="35.6" fill="#206763">Gs</text>
+<text class="sym" x="1250" y="343.1" text-anchor="middle" font-size="35.6" fill="#1A736C">Gs</text>
 <text class="nm" x="1250" y="365.8" text-anchor="middle" font-size="12.1">Grind size</text>
 <text class="nt" x="1250" y="387.4" text-anchor="middle" font-size="9.5">fine to coarse</text>
 </g>
 <g class="tile" data-group="6"><title>44 Bt · Brew time · when to stop · Craft</title>
-<rect x="1196" y="404.8" width="108" height="108" rx="7.6" fill="#C8D8CD" stroke="#85B6AE"/>
+<rect x="1196" y="404.8" width="108" height="108" rx="7.6" fill="#BDD7CB" stroke="#7ABAAF"/>
 <text class="num" x="1204.1" y="421">44</text>
-<text class="sym" x="1250" y="457.1" text-anchor="middle" font-size="35.6" fill="#206763">Bt</text>
+<text class="sym" x="1250" y="457.1" text-anchor="middle" font-size="35.6" fill="#1A736C">Bt</text>
 <text class="nm" x="1250" y="479.8" text-anchor="middle" font-size="12.1">Brew time</text>
 <text class="nt" x="1250" y="501.4" text-anchor="middle" font-size="9.5">when to stop</text>
 </g>
 <g class="tile" data-group="6"><title>45 Wt · Water temperature · just off the boil · Craft</title>
-<rect x="1196" y="518.8" width="108" height="108" rx="7.6" fill="#C8D8CD" stroke="#85B6AE"/>
+<rect x="1196" y="518.8" width="108" height="108" rx="7.6" fill="#BDD7CB" stroke="#7ABAAF"/>
 <text class="num" x="1204.1" y="535">45</text>
-<text class="sym" x="1250" y="571.1" text-anchor="middle" font-size="35.6" fill="#206763">Wt</text>
+<text class="sym" x="1250" y="571.1" text-anchor="middle" font-size="35.6" fill="#1A736C">Wt</text>
 <text class="nm" x="1250" y="589.5" text-anchor="middle" font-size="12.1">Water</text>
 <text class="nm" x="1250" y="603" text-anchor="middle" font-size="12.1">temperature</text>
 <text class="nt" x="1250" y="615.4" text-anchor="middle" font-size="9.5">just off the boil</text>
 </g>
 <g class="tile" data-group="6"><title>46 Bl · Bloom · let the gas out · Craft</title>
-<rect x="1196" y="632.8" width="108" height="108" rx="7.6" fill="#C8D8CD" stroke="#85B6AE"/>
+<rect x="1196" y="632.8" width="108" height="108" rx="7.6" fill="#BDD7CB" stroke="#7ABAAF"/>
 <text class="num" x="1204.1" y="649">46</text>
-<text class="sym" x="1250" y="685.1" text-anchor="middle" font-size="35.6" fill="#206763">Bl</text>
+<text class="sym" x="1250" y="685.1" text-anchor="middle" font-size="35.6" fill="#1A736C">Bl</text>
 <text class="nm" x="1250" y="707.8" text-anchor="middle" font-size="12.1">Bloom</text>
 <text class="nt" x="1250" y="729.4" text-anchor="middle" font-size="9.5">let the gas out</text>
 </g>
 <g class="tile" data-group="6"><title>47 Ex · Extraction · sour to bitter · Craft</title>
-<rect x="1196" y="746.8" width="108" height="108" rx="7.6" fill="#C8D8CD" stroke="#85B6AE"/>
+<rect x="1196" y="746.8" width="108" height="108" rx="7.6" fill="#BDD7CB" stroke="#7ABAAF"/>
 <text class="num" x="1204.1" y="763">47</text>
-<text class="sym" x="1250" y="799.1" text-anchor="middle" font-size="35.6" fill="#206763">Ex</text>
+<text class="sym" x="1250" y="799.1" text-anchor="middle" font-size="35.6" fill="#1A736C">Ex</text>
 <text class="nm" x="1250" y="821.8" text-anchor="middle" font-size="12.1">Extraction</text>
 <text class="nt" x="1250" y="843.4" text-anchor="middle" font-size="9.5">sour to bitter</text>
 </g>
 </g>
 <g class="legend">
 <g class="lgi" data-group="0">
-<rect x="300.2" y="182.9" width="15.8" height="15.8" rx="3.5" fill="#DDCDBB" stroke="#BA9D82" stroke-width="1.5"/>
+<rect x="300.2" y="182.9" width="15.8" height="15.8" rx="3.5" fill="#D9C8B2" stroke="#B99879" stroke-width="1.5"/>
 <text class="lgn" x="324" y="196.4" font-size="15">Beans</text>
 <text class="lgd" x="324" y="213.5" font-size="12">The plant</text>
 </g>
 <g class="lgi" data-group="1">
-<rect x="392.8" y="182.9" width="15.8" height="15.8" rx="3.5" fill="#EBD3B6" stroke="#DCAB76" stroke-width="1.5"/>
+<rect x="392.8" y="182.9" width="15.8" height="15.8" rx="3.5" fill="#EBCFAE" stroke="#E0A86F" stroke-width="1.5"/>
 <text class="lgn" x="416.6" y="196.4" font-size="15">Processing</text>
 <text class="lgd" x="416.6" y="213.5" font-size="12">From fruit to bean</text>
 </g>
 <g class="lgi" data-group="2">
-<rect x="533" y="182.9" width="15.8" height="15.8" rx="3.5" fill="#E7C5B9" stroke="#D3887D" stroke-width="1.5"/>
+<rect x="533" y="182.9" width="15.8" height="15.8" rx="3.5" fill="#E6BFB2" stroke="#D68478" stroke-width="1.5"/>
 <text class="lgn" x="556.8" y="196.4" font-size="15">Roast</text>
 <text class="lgd" x="556.8" y="213.5" font-size="12">Heat and time</text>
 </g>
 <g class="lgi" data-group="3">
-<rect x="650.1" y="182.9" width="15.8" height="15.8" rx="3.5" fill="#CCD5C1" stroke="#90AF91" stroke-width="1.5"/>
+<rect x="650.1" y="182.9" width="15.8" height="15.8" rx="3.5" fill="#C4D4BB" stroke="#89B48C" stroke-width="1.5"/>
 <text class="lgn" x="673.9" y="196.4" font-size="15">Brewing</text>
 <text class="lgd" x="673.9" y="213.5" font-size="12">Water meets coffee</text>
 </g>
 <g class="lgi" data-group="4">
-<rect x="300.2" y="237.3" width="15.8" height="15.8" rx="3.5" fill="#D6CBCF" stroke="#A996B3" stroke-width="1.5"/>
+<rect x="300.2" y="237.3" width="15.8" height="15.8" rx="3.5" fill="#D8C4D4" stroke="#B78FC3" stroke-width="1.5"/>
 <text class="lgn" x="324" y="250.8" font-size="15">Espresso drinks</text>
 <text class="lgd" x="324" y="267.9" font-size="12">Built on a shot</text>
 </g>
 <g class="lgi" data-group="5">
-<rect x="459.5" y="237.3" width="15.8" height="15.8" rx="3.5" fill="#C8CECF" stroke="#869EB4" stroke-width="1.5"/>
+<rect x="459.5" y="237.3" width="15.8" height="15.8" rx="3.5" fill="#C1CBD4" stroke="#819FC5" stroke-width="1.5"/>
 <text class="lgn" x="483.2" y="250.8" font-size="15">Gear</text>
 <text class="lgd" x="483.2" y="267.9" font-size="12">Tools of the trade</text>
 </g>
 <g class="lgi" data-group="6">
-<rect x="598" y="237.3" width="15.8" height="15.8" rx="3.5" fill="#C8D8CD" stroke="#85B6AE" stroke-width="1.5"/>
+<rect x="598" y="237.3" width="15.8" height="15.8" rx="3.5" fill="#BDD7CB" stroke="#7ABAAF" stroke-width="1.5"/>
 <text class="lgn" x="621.8" y="250.8" font-size="15">Craft</text>
 <text class="lgd" x="621.8" y="267.9" font-size="12">Getting it right</text>
 </g>
