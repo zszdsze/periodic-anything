@@ -272,6 +272,8 @@ function chooseSilhouette(n) {
         let score = waste * 3 + Math.abs(nc / R - 2.5) * 10;
         if (n > 24 && m < 4) score += 15;
         score += Math.abs(p - Math.max(2, Math.round(m / 2))) * 1.5;
+        // without a right-hand block of at least two columns the outline stops reading as a periodic table
+        if (n >= 12) score += p === 0 ? 6 : p === 1 ? 3 : 0;
         if (!best || score < best.score) best = { R, m, p, cols, waste, score };
       }
     }
@@ -320,6 +322,8 @@ export function layout(doc, opts = {}) {
     // drop the waste from the top of the middle block, right to left
     let waste = s.waste;
     for (let i = 2 + s.m - 1; i >= 2 && waste > 0; i--) { cols[i].shift(); waste--; }
+    // no middle block: take it from the top of the right-hand block instead, left to right
+    for (let i = 2 + s.m; i < 2 + s.m + s.p && waste > 0; i++) { cols[i].shift(); waste--; }
     cols.forEach((col, ci) => col.forEach((r) => cells.push({ c: ci, r })));
     shape = { kind: 'periodic', C: cols.length, R: s.R, m: s.m, p: s.p };
   }
@@ -402,7 +406,7 @@ export function layout(doc, opts = {}) {
   const keyLabels = [zhDoc(doc) ? '序号' : 'Number', zhDoc(doc) ? '符号' : 'Symbol', zhDoc(doc) ? '名称' : 'Name', zhDoc(doc) ? '注释' : 'Note'];
   const keyLabelW = Math.max(...keyLabels.map((t) => textWidth(t, NFS)), els.some((e) => e.value) ? textWidth(valueLabel, NFS) + NFS * 1.6 : 0);
   const keyW = T + T * 0.16 + keyLabelW;
-  if (showLegend && shape.kind === 'periodic' && shape.m >= 4 && shape.R >= 5) {
+  if (showLegend && shape.kind === 'periodic' && shape.m >= 4 && shape.R >= 4) {
     const gx = tableX + 2 * STEP + T * 0.15, gy = tableY + T * 0.05;
     const gw = shape.m * STEP - GAP - T * 0.3, gh = 3 * STEP - GAP - T * 0.2;
     // the key tile sits on a grid column, just above the middle block, as far right as its labels allow

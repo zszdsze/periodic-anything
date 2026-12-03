@@ -1,0 +1,28 @@
+# The Periodic Table of LLM Apps
+> What you build with
+
+## Models [blue] | The engine
+- Ll LLM | large language model
+- Em Embeddings | text as vectors
+- Rm Reasoning model | thinks first
+- Ft Fine-tuning | adapt the weights
+- Lo LoRA | low-rank adapters | 2021
+
+## Prompting [orange] | What to do
+- Sp System prompt | sets the role
+- Fs Few-shot | learn from examples | 2020
+- Ct Chain of thought | step by step | 2022
+- So Structured output | answers as JSON
+
+## Memory [green] | What it knows
+- Rg RAG | retrieve, then write | 2020
+- Vd Vector database | nearest neighbours
+- Rr Reranking | best results first
+- Cw Context window | working memory
+
+## Tools [red] | How it acts
+- Fc Function calling | typed tool use | 2023
+- Mc MCP | plug in any tool | 2024
+- Cu Computer use | sees and clicks | 2024
+- Sk Agent Skills | folders of know-how | 2025
+- Ce Code execution | runs code safely

@@ -59,6 +59,22 @@ test('the periodic shape fits every element, with the iconic gap', () => {
   }
 });
 
+test('every outline keeps a right-hand block, and small tables look like the top of the real one', () => {
+  const shapeOf = (n) => compile('## A\n' + Array.from({ length: n }, (_, i) => `- [E${i}] e${i}`).join('\n')).scene.shape;
+  for (let n = 12; n <= 150; n++) assert.ok(shapeOf(n).p >= 2, `n=${n} has p=${shapeOf(n).p}`);
+  assert.deepEqual((({ R, m, p }) => ({ R, m, p }))(shapeOf(18)), { R: 3, m: 0, p: 5 }, 'H to Ar: three rows, no middle block');
+  const res = compile('## A\n' + Array.from({ length: 17 }, (_, i) => `- [E${i}] e${i}`).join('\n'));
+  const last = res.scene.tiles.filter((t) => t.c === res.scene.shape.C - 1);
+  assert.equal(last.length, 3, 'a leftover cell never leaves a hole in the last column');
+});
+
+test('mid-sized tables put the legend and key in the gap', () => {
+  const res = compile('key: Year\n' + ['A', 'B', 'C', 'D'].map((g) => `## ${g}\n` + Array.from({ length: 6 }, (_, i) => `- [${g}${i}] ${g} ${i} | note | 2020`).join('\n')).join('\n'));
+  assert.equal(res.scene.shape.R, 4);
+  assert.ok(res.scene.legend.inside, 'legend inside the gap');
+  assert.ok(res.scene.key, 'key tile shown');
+});
+
 test('groups become contiguous column bands in listing order', () => {
   const src = ['## A', ...Array.from({ length: 12 }, (_, i) => `- [A${i}] a${i}`), '## B', ...Array.from({ length: 12 }, (_, i) => `- [B${i}] b${i}`), '## C', ...Array.from({ length: 12 }, (_, i) => `- [C${i}] c${i}`)].join('\n');
   const res = compile(src);

@@ -36,11 +36,16 @@ AI concepts, tool stacks, courses, teams, fandoms and coffee become classic peri
 
 Ask your agent for a periodic table of anything. It researches the topic, picks the 40 to 90 things people should know, sorts them into families and gives each one a symbol, a short note and, if you like, a year. The bundled renderer does the layout: the classic silhouette sized to fit, every group a band of colour, numbering, a legend and a key tile in the famous gap. Then the agent lints the table, looks at the PNG and fixes what it sees.
 
+<p align="center">
+  <img src="assets/demo.gif" width="760" alt="Animation: a .ptable text file is typed line by line (Models, Prompting, Memory and Tools groups with elements such as LLM, Few-shot, RAG and MCP) while the table below it grows from a small grid into the classic periodic-table shape.">
+  <br><sub>The agent writes a few lines of text. periodic-anything lays out the table.</sub>
+</p>
+
 ```text
 /periodic the building blocks of AI agents
 ```
 
-The table above is [`examples/ai-agents.ptable`](examples/ai-agents.ptable): 81 lines of text in, a poster out. Click it for the full-size SVG. In dark mode you are looking at the `night` theme.
+The table at the top is [`examples/ai-agents.ptable`](examples/ai-agents.ptable): 81 lines of text in, a poster out. Click it for the full-size SVG. In dark mode you are looking at the `night` theme.
 
 ## Quick start
 
