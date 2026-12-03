@@ -116,7 +116,7 @@ export function parse(src) {
       doc.groups.push(group);
       return;
     }
-    if ((m = /^[-*•]\s+(.*)$/.exec(s))) {
+    if ((m = /^(?:[-*•+]|\d{1,3}[.)])\s+(.*)$/.exec(s))) { // bullets, or a numbered list
       if (!group) { diag('error', 'orphan', 'Elements must come after a "## Group name" heading.', ln); return; }
       const el = parseElement(m[1], ln, diag);
       if (el) { el.group = doc.groups.length - 1; group.elements.push(el); doc.elements.push(el); }
@@ -131,9 +131,11 @@ export function parse(src) {
       else doc.options[key] = val;
       return;
     }
-    diag('warn', 'syntax', `Skipped a line I could not read: "${s.length > 60 ? `${s.slice(0, 57)}…` : s}"`, ln);
+    diag('warn', 'syntax', `Skipped a line I could not read: "${s.length > 60 ? `${s.slice(0, 57)}…` : s}". Groups are "## Name [colour] | description", elements are "- Sy Name | note | value", settings are "key: value".`, ln);
   });
   if (!doc.groups.length) diag('error', 'empty', 'No groups yet. Start one with "## Group name [color]" followed by "- Sy Element name | note" items.', 1);
+  else if (!doc.elements.length) diag('error', 'empty', 'No elements yet. Add "- Sy Element name | note" items under a group.', doc.groups[0].ln);
+  doc.groups.forEach((g, i) => { if (!g.name) { g.name = `Group ${i + 1}`; diag('warn', 'group-name', `This group has no name, so the legend calls it "${g.name}". Write "## Name [colour]".`, g.ln); } });
   for (const g of doc.groups) if (!g.elements.length) diag('warn', 'empty-group', `Group "${g.name}" has no elements. Add "- Sy Name" items under it or remove it.`, g.ln);
   return doc;
 }

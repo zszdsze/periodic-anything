@@ -117,6 +117,9 @@ test('themes and settings', () => {
 test('errors stop rendering', () => {
   assert.equal(compile('- Ab Alpha\n').ok, false);
   assert.equal(compile('# Only a title\n').ok, false);
+  const none = compile('## G\n');
+  assert.ok(!none.ok && none.diagnostics.some((d) => d.level === 'error' && /No elements yet/.test(d.message)));
+  assert.equal(compile('## G\n1. Ab Abc\n2) Bc Bcd\n* Cd Cde\n+ De Def\n').stats.elements, 4, 'any Markdown list marker');
 });
 
 test('the SVG embeds the source and escapes text', () => {

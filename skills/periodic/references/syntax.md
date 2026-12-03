@@ -42,6 +42,8 @@ Unknown keys produce a warning and are ignored.
 - Symbol Name | note | value
 ```
 
+Any Markdown list marker works (`-`, `*`, `+`, `1.`).
+
 - **Symbol:** the first word, when it looks like a symbol: a capital letter followed by up to two lowercase letters whose letters appear in the name in the same order (`Tf Transformer`, `Sk Agent Skills`, `Rag Retrieval-augmented generation`), or one or two Chinese characters. Before a Chinese name any such word counts (`Ll 大语言模型`). So `Red teaming` and `Web search` are names, not symbols. To force any other symbol, put it in brackets: `- [AI] Artificial intelligence`, `- [C#] C Sharp`. Without a symbol, one is generated from the name (initials for several words, otherwise the first letter plus a later consonant), avoiding symbols already used.
 - **Name:** long names wrap onto two lines at the best space; `\n` forces a break. A name too long for two lines is shrunk, then cut off (`check` warns).
 - **Note:** a few words under the name. About 18 Latin or 9 Chinese characters fit at the default tile size; longer notes are cut off (`check` warns).
@@ -61,6 +63,7 @@ Lines starting with `//` are ignored, as are `<!-- … -->` blocks and code fenc
 | `note` | warn | A note is cut off at the tile edge. |
 | `value` | warn | A value is cut off in the top-right corner. |
 | `empty-group` | warn | A group has no elements. |
+| `group-name` | warn | A `##` heading has no name. |
 | `groups` | warn / note | More than 12 groups, or only one. |
 | `size` | warn / note | More than 118 (note) or 150 (warn) elements. |
 | `small` | note | Fewer than 12 elements. |
