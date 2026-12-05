@@ -203,6 +203,8 @@ periodic themes
 
 ## 同一作者的其他项目
 
+整个系列和全部作品都在 **[zszdsze.github.io](https://zszdsze.github.io/?lang=zh)**。
+
 <table>
   <tr>
     <td width="42%"><a href="https://github.com/zszdsze/metro-anything"><img src="https://raw.githubusercontent.com/zszdsze/metro-anything/main/examples/journey-to-the-west.zh.png" alt="用 metro-anything 绘制的西游记取经线路图。"></a></td>
